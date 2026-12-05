@@ -13,15 +13,15 @@ p = parent material, and
 t = time.
 
 The factors are grouped into two categories:
-- **Active factors:** supply the energy that acts on the material `co` (climate, vegetation and organisms).
-- **Passive factors:** provide the source material and conditions `prt` (parent material, relief, time).
+- **Active factors:** supply the energy that acts on the material `cl o` (climate, vegetation and organisms).
+- **Passive factors:** provide the source material and conditions `rpt` (parent material, relief, time).
 
 </md></sn>
   <config>
     <tags>#01.soil forming factors</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 05 2026 20:00:13 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 05 2026 20:00:37 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-DJv8fmfVOI</id>
     <duration></duration>
   </config>
