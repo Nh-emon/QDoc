@@ -1,10 +1,34 @@
 
-  <sn></sn>
+  <sn><md>### Overview
+
+Soil formation (**pedogenesis**) is the result of weathering and biological activity acting on a parent material over time. 
+
+:::
+**S = f (cl, o, r, p, t, …)** {.box .border}
+
++++ where 
+S = soil, 
+cl = climate, 
+o = organisms, 
+r = relief (topography), 
+p = parent material, 
+t = time. 
+The **dots** stand for other `local factors` (e.g., human activity, fire, volcanic ash fall).
+:::
+
+- `Hans Jenny` (1941) expressed this in his classic **climofunction equation** given above
+
+- Earlier, `Dokuchaev` (1883) had proposed: Soil = f (parent material, climate, organisms, relief, time), `pcort` laying the foundation of modern pedology.
+- **Classification of factors**
+  - `Passive` factors : Parent material, relief, time (they supply the material and set the stage).
+  - `Active` factors : Climate and organisms (they drive the changes).
+
+</md></sn>
   <config>
     <tags>#01.soil forming factors</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 05 2026 08:35:34 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 05 2026 08:52:03 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-DJv8fmfVOI</id>
     <duration></duration>
   </config>
