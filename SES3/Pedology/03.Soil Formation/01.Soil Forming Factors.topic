@@ -1,34 +1,70 @@
 
-  <sn><md>### Overview
+  <sn><md>### Soil-Forming Factors
 
-Soil formation (**pedogenesis**) is the result of weathering and biological activity acting on a parent material over time. 
+Soil is the `end product of five soil-forming factors` acting simultaneously on the ++parent material++ (regolith). 
 
-:::
-**S = f (cl, o, r, p, t, …)** {.box .border}
-
-+++ where 
-S = soil, 
+- Dokuchaev (1900) expressed this as **S = f(p, cl, o)**, and 
+- Jenny (1941) extended it to **S = f(cl, o, r, p, t…)**, 
+where S = soil, 
 cl = climate, 
 o = organisms, 
-r = relief (topography), 
-p = parent material, 
-t = time. 
-The **dots** stand for other `local factors` (e.g., human activity, fire, volcanic ash fall).
-:::
+r = relief, 
+p = parent material, and 
+t = time.
 
-- `Hans Jenny` (1941) expressed this in his classic **climofunction equation** given above
-
-- Earlier, `Dokuchaev` (1883) had proposed: Soil = f (parent material, climate, organisms, relief, time), `pcort` laying the foundation of modern pedology.
-- **Classification of factors**
-  - `Passive` factors : Parent material, relief, time (they supply the material and set the stage).
-  - `Active` factors : Climate and organisms (they drive the changes).
+The factors are grouped into two categories:
+- **Active factors:** supply the energy that acts on the material `co` (climate, vegetation and organisms).
+- **Passive factors:** provide the source material and conditions `prt` (parent material, relief, time).
 
 </md></sn>
   <config>
     <tags>#01.soil forming factors</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 05 2026 08:52:03 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 05 2026 20:00:13 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-DJv8fmfVOI</id>
     <duration></duration>
   </config>
+<sn><md>### Climate
+
+- Climate is the most `predominant factor` in soil formation. `Rainfall and temperature` control the water balance and the rate of chemical reactions.
+- **Temperature** follows Vant Hoff's law: reaction rates roughly `double or triple for every 10°C rise`.
+- **Rainfall** drives leaching, clay translocation and acidification. Soil pH falls and clay content rises as rainfall increases
+- **Arid climates** cause `salt accumulation`, producing `saline` soils. 
+   **Humid tropics** produce `deep, red, acidic` soils (Ultisols and Oxisols). 
+   **Cool humid climates** produce `Podzols and Alfisols` with a Bt horizon.
+</md></sn><sn><md>### Vegetation and Organisms
+- **Vegetation** adds `organic matter` and determines `soil reaction`. 
+  **Coniferous** forests produce `acidic litter and Podzols`. 
+  **Grasslands** return `bases and produce dark`, neutral Mollisols with high organic matter.
+- **Macro-organisms** such as **earthworms, termites and rodents** mix the soil, form `krotovinas and termitaria`, and interrupt horizon differentiation.
+- **Micro-organisms** (bacteria, fungi, actinomycetes and algae) `decompose` organic matter, `fix nitrogen and release nutrients`.
+- **Man** acts as a factor too. `Cultivation, irrigation and deforestation` can accelerate erosion or cause salinization.
+</md></sn><sn><md>### Parent Material
+- It is the `initial mass` from which soil forms and largely controls the bulk of the soil.
+- It determines `physical properties` such as texture. 
+  **Siliceous** rocks like sandstone give `sandy` soils, 
+  while **basic** rocks and fine-grained sediments give `fine-textured soils`.
+- It determines `chemical and mineralogical` properties. 
+  **Basalt** gives `Vertisols` (black cotton soils), 
+  **granite** gives `Alfisols`, and 
+  **alluvium** gives `Inceptisols`.
+- Its influence is strongest in `young soils` and weakens with advanced weathering and leaching.
+</md></sn><sn><md>### Relief or Topography
+- Relief is the `configuration of the land surface`. It affects `drainage, erosion, moisture and temperature`.
+- **Flat lands** have `deep soils` with distinct horizons. 
+  **Steep slopes** have `shallow, stony soils` because erosion removes surface material.
+- **Depressions** receive `extra water`, which favours hydromorphic soils and dark, organic-rich Mollisols.
+- **Slope aspect** matters: 
+  **north-facing** slopes in the `Himalayas` are cooler and more humid, with better-developed soils than south-facing slopes.
+</md></sn><sn><md>### Time
+- Soil formation is `slow`. It may take `hundreds of years to form 1 cm of soil`, and a **mature** profile can take `thousands of years`.
+- `Spodosols` can develop within a `few centuries`, 
+  whereas `Alfisols` take a `few thousand years` (Jenny's age–property curves).
+- `Sandy parent material matures faster` than clayey material, and 
+  young `alluvial and aeolian` soils remain immature while flooding or erosion continues.
+- `Nitrogen and organic` matter ++increase with time++, while `CaCO₃` may be `leached` out.
+
+</md></sn><sn><md>### Conclusion
+
+Soil properties cannot be attributed to a single factor because the `five factors operate simultaneously` and interact. Differences among soils reflect a particular combination of these factors.</md></sn>
