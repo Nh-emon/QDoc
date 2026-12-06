@@ -1,10 +1,45 @@
 
-  <sn></sn>
+  <sn><md>#### Laterization 
+
+**Laterization** (also called **ferralitization** or **desilication**) is the process of `intense chemical weathering` in hot, humid tropical climates. It `removes silica and bases` (Ca, Mg, K, Na) by leaching, leaving the soil enriched in **iron and aluminium sesquioxides** (Fe₂O₃, Al₂O₃) and **kaolinite** clay.
+
+The name comes from the Latin *later*, meaning "brick". Francis Buchanan coined it in 1807 for the red material in Malabar (Kerala), which hardens on exposure and was cut into building bricks.
+
+---
+
+#### Process
+
+1. **Intense weathering:** High temperature and heavy rainfall rapidly hydrolyse primary minerals such as feldspars and micas.
+2. **Leaching of bases and silica:** `Ca, Mg, K, Na and silica` (**desilication**) are dissolved and `washed down out` of the profile.
+3. **Residual accumulation:** `Fe and Al oxides are very insoluble`, so they remain and concentrate (relative accumulation). Clay minerals shift from `2:1` types to kaolinite and then to gibbsite.
+4. **Oxidation and colouring:** `Iron` oxidises to `hematite and goethite`, giving the typical `red and yellow` colours.
+5. **Hardening:** Where there is a fluctuating water table and alternate wetting and drying, iron-rich material (**plinthite**) forms and hardens irreversibly into **laterite** crust.
+
+
+---
+
+#### Resulting Features
+
+- Deep, strongly weathered profile with weak horizon differentiation
+- **Red or yellowish-red colour** from iron oxides
+- Silica-sesquioxide ratio (SiO₂/R₂O₃) **below 1.33** in true laterite
+- Dominance of kaolinite, gibbsite, hematite, and goethite
+- Low cation exchange capacity, strong acidity, and low base saturation
+- Possible hard **laterite crust (duricrust)** on drying
+
+---
+
+#### Significance
+
+- Explains the formation of **laterite**, used as building stone and as an ore of aluminium (bauxite) and iron
+- Produces soils of low natural fertility that need liming and fertilisers
+- Irreversible hardening on drying makes the soil difficult to cultivate
+</md></sn>
   <config>
     <tags>#laterization</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 06 2026 22:47:16 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 06 2026 22:53:30 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-trI2TKJZqV</id>
     <duration></duration>
   </config>
