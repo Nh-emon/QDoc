@@ -1,10 +1,23 @@
 
-  <sn></sn>
+  <sn><md>### Lessivage
+
+**Lessivage** (French, from *lessiver*, "to wash out") is the process of `mechanical migration of fine clay particles` from the upper soil horizons (A and E) to the lower horizon (B), `without the clay being chemically broken down`. It is also called **clay illuviation** or **argilluviation**.
+
+Unlike **leaching**, which removes `dissolved substances` in solution, **lessivage** `moves solid clay particles` carried in suspension by percolating water.
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Pedology/Pedogenesis/lessivage_diagram.jpeg)
+
+#### Process
+
+1. **Dispersion:** Clay particles in the surface horizon become dispersed (separated from aggregates), usually after carbonates and free calcium are removed and the soil becomes slightly acidic.
+2. **Eluviation:** Percolating water carries the dispersed clay downward in suspension, leaving the upper horizon (E or A2) depleted of clay and lighter in texture.
+3. **Illuviation:** The clay is deposited in the subsoil (B horizon) when water slows, dries out, or meets a flocculating environment (higher calcium, lower pH, or finer pores).
+4. **Clay skins formation:** Deposited clay coats ped surfaces, root channels, and pores, forming **clay skins** (also called cutans, clay films, or argillans).</md></sn>
   <config>
     <tags>#lessivage</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 06 2026 21:30:11 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 06 2026 21:31:41 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-T5D2YsafiL</id>
     <duration></duration>
   </config>
