@@ -1,10 +1,41 @@
 
-  <sn></sn>
+  <sn><md>### Podzolization
+
+**Podzolization** is the process in which **iron, aluminium, and organic compounds** are `chemically dissolved and removed from the upper horizons` (O, A, and E) and `deposited in the lower horizon` (**Bs/Bhs**). It leaves behind a pale, bleached, silica-rich **E horizon** (albic horizon).
+
+The name comes from the Russian `pod` ("under") and *zola* ("ash"), describing the `ash-grey layer` found beneath the surface in these soils.
+
+---
+
+### Process
+
+1. **Acid litter formation:** Coniferous needles, heath plants, and moss produce acidic, slowly decomposing litter (raw humus or mor).
+2. **Formation of organic acids:** Decomposition releases strong organic acids, such as fulvic acid and other low-molecular-weight acids, which make percolating water highly acidic.
+3. **Chelation and complexation:** These acids form soluble **organo-metal complexes** with Fe and Al released from minerals.
+4. **Eluviation:** Water carries the complexes downward, leaving behind quartz and silica grains. This creates the bleached, ash-grey **E horizon**.
+5. **Illuviation:** In the subsoil, the complexes precipitate as the pH rises, as the metal-to-organic ratio increases, or as the microbial activity changes. Humus accumulates in the **Bh** and Fe/Al oxides in the **Bs**, sometimes cemented as a hard **ortstein** (hardpan).
+
+
+---
+
+### Resulting Profile Features
+
+| Horizon | Features |
+|---|---|
+| **O** | Thick layer of raw acid humus (mor) |
+| **A** | Thin, dark, organic-stained mineral layer |
+| **E (albic)** | Light grey to white, bleached, sandy, depleted of Fe, Al, and humus |
+| **Bh** | Dark brown to black, humus accumulation |
+| **Bs** | Reddish-brown, Fe and Al oxide accumulation |
+| **C** | Parent material |
+
+The sharp, wavy boundary between the E and B horizons is typical.
+</md></sn>
   <config>
     <tags>#podzolization</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 06 2026 23:26:20 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 07 2026 00:09:02 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-ufc7nPmrp7</id>
     <duration></duration>
   </config>
