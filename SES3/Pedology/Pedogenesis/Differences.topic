@@ -1,10 +1,23 @@
 
-  <sn></sn>
+  <sn><md>### Lessivage vs. Pedoturbation
+
+| Feature | Lessivage | Pedoturbation |
+|---|---|---|
+| **Definition** | `Mechanical downward migration` of fine clay particles from the A and E horizons to the B horizon | `Mixing, churning, and disturbance` of soil material within the profile |
+| **Nature of movement** | Directional: `one-way`, top to bottom | Non-directional: `random`, in all directions (up, down, sideways) |
+| **Material moved** | Mainly `fine clay particles` | `All` soil materials (mineral grains, organic matter, clay, etc.) |
+| **Agent or driving force** | `Percolating water` carrying clay in suspension | `Animals, plants, freeze-thaw, swell-shrink clays` |
+| **Effect on horizons** | **Creates** `horizon differentiation` (clay-poor E, clay-rich Bt) | `Destroys or blurs` horizon boundaries by mixing layers |
+| **Resulting features** | `Clay skins` (cutans, argillans), argillic horizon | Animal burrows, tree-throw pits and mounds, cracks, mixed layers |
+| **Typical conditions** | `Humid to sub-humid` climate, stable landscapes, decalcified parent material | Occurs in all soils to some extent; strong in swell-shrink clay soils, cold regions, biologically active soils |
+| **Types** | `Single process` (also called argilluviation or clay illuviation) | Faunal, floral, argillipedoturbation, cryoturbation, etc. |
+| **Soil examples** | `Alfisols, Luvisols` | `Vertisols` (Black Cotton Soils), `Mollisols` with heavy faunal activity |
+</md></sn>
   <config>
     <tags>#differences</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 06 2026 22:00:36 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 06 2026 22:04:47 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-sRVJzqVpBW</id>
     <duration></duration>
   </config>
