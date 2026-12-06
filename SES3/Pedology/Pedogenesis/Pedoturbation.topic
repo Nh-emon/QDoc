@@ -1,10 +1,30 @@
 
-  <sn></sn>
+  <sn><md>### Pedoturbation
+
+It is the process of `mixing of soil`. Mixing, to a certain extent, takes place in all soils.
+
+The Most Common Types of Pedoturbation
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Pedology/Pedogenesis/pedoturbation_example.jpeg)
+
+| Type | Description | Examples |
+|---|---|---|
+| Faunal | The mixing of soil by `animals` | Ants,earthworms, moles, rodents, and man himself |
+| Floral | The mixing of soil by `plants` | Tree tipping, which forms `pits and mounds` |
+| Argilli | The mixing of materials in the solum by the `churning process caused by swell-shrink clays` | Deep Black Cotton Soils of central India (Plate 16) |
+
+
+#### Key Points
+
+- **Pedoturbation** is the process of mixing of soil.
+- It occurs, to `some extent`, in all soils.
+- It has three common types: **faunal** (animals), **floral** (plants), and **argillipedoturbation** (swell-shrink clays).
+</md></sn>
   <config>
     <tags>#pedoturbation</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 06 2026 20:35:21 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 06 2026 20:46:10 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-XYz5Bl0idz</id>
     <duration></duration>
   </config>
