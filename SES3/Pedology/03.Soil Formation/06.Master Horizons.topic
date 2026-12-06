@@ -1,10 +1,67 @@
 
-  <sn></sn>
+  <sn><md>### Master Horizons in Soil
+
+Master horizons are the `major layers` that make up a soil profile. They're labeled with `capital letters`, and each `forms through different processes`. Together they show `how a soil has developed over time`.
+
+![img](https://upload.wikimedia.org/wikipedia/commons/6/69/Soil_Horizons_Diagram.jpg?utm_source=rw.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original)
+</md></sn>
   <config>
     <tags>#06.master horizons</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 05 2026 08:37:02 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 06 2026 09:35:59 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-gHrUk5c03V</id>
     <duration></duration>
   </config>
+<sn><md>### The Main Master Horizons
+
+**O horizon (Organic)**
+The **surface layer** dominated by `organic material`: 
+fresh and partly decomposed leaves, 
+twigs, and 
+plant residues. 
+It's common in **forests and wetlands** and is `dark`, loose, and `rich in nutrients`.
+
+
+**A horizon (Topsoil)**
+A **mineral layer** mixed with `humus`, so it's usually `dark`. It's the `zone of` greatest `biological activity` (roots, microbes, earthworms) and is the most `fertile layer` for crops.
+
+**E horizon (Eluviation)**
+A **pale, leached** layer where `water has washed out` clay, iron, aluminum, and organic matter (eluviation). It's often `light-colored and sandy`, and is most visible in **forest soils** such as Spodosols.
+
+**B horizon (Subsoil)**
+The **zone of accumulation** (illuviation), where materials leached from above collect, including clay, iron oxides, and carbonates. It's typically `denser`, with more clay, and often shows `stronger or redder colors`. Roots are fewer here.
+
+**C horizon (Parent material)**
+`Partly weathered rock` or sediment that shows little influence from soil-forming processes. It retains characteristics of the original material.
+
+**R horizon (Bedrock)**
+`Hard, continuous rock` beneath the soil, such as **granite or limestone**. It can't be dug with a spade.
+
+
+</md></sn><sn><md>### Typical Order from Top to Bottom
+
+&gt; O → A → E → B → C → R
+
+Not every soil has all of them. **Young soils** may have `only A–C`, and **E horizons** are often `absent`.
+
+**Other Horizons You May See**
+
+- **L horizon**: Limnic material, deposited in water (e.g., marl, diatomaceous earth)
+- **W horizon**: A layer of water in permanently submerged soils
+- **Transitional horizons**: Combine two masters, such as AB or BC, when the properties are mixed
+- **Combination horizons**: Written with a slash, such as E/B, when distinct parts of each horizon are interspersed
+
+</md></sn><sn><md>### Lowercase Suffixes
+
+Master horizons are refined with *lowercase letters* that describe `special features`:
+
+| Suffix | Meaning | Example |
+|--------|---------|---------|
+| p | Plowed or disturbed | Ap |
+| t | Accumulation of clay | Bt |
+| g | Gleying (waterlogged) | Bg |
+| k | Carbonate accumulation | Bk |
+| h | Humus accumulation | Bh |
+| s | Sesquioxide accumulation | Bs |
+| w | Weak color/structure development | Bw |</md></sn>
