@@ -16,7 +16,7 @@ Below the order come suborder, great group, subgroup, family, and series.
     <tags>#01.overview</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 07 2026 18:37:59 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 07 2026 20:11:35 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-6KtqKg1Fj3</id>
     <duration></duration>
   </config>
@@ -90,6 +90,35 @@ highly weathered.
   often reddish-yellow from iron oxides.
 - **Use:** Need `lime and fertilizer` for good crop yields; good for `forestry`.
 - **Found in:** `Warm, humid regions` such as the southeastern US and parts of South and Southeast Asia.
+</md></sn><sn><md>#### Alfisols vs Ultisols
+
+Both soil orders have an `argillic horizon` (a subsurface layer where clay has accumulated), and both form mostly `under forest`. The key difference is ++base saturation++, which reflects `how strongly the soil has been weathered` and leached.
+
+- **Alfisols** are `moderately leached` soils that still hold plenty of nutrient cations (Ca, Mg, K).
+- **Ultisols** are `strongly leached`, highly weathered soils that have lost most of their nutrient cations.
+
+---
+
+#### Comparison
+
+| Feature | Alfisols | Ultisols |
+|---|---|---|
+| **Name origin** | "Alf" from Al-Fe (aluminum and iron) | Latin *ultimus*, "last" (the most leached) |
+| **Base saturation** (sum of cations) | **35% or more** in the lower part of the profile | **Less than 35%** |
+| **Argillic horizon** | Present | Present |
+| **Degree of weathering** | Moderate | Strong, advanced |
+| **Fertility** | Moderate to high, naturally fertile | Low, nutrient-poor without amendments |
+| **Soil pH** | Slightly acidic to neutral | Strongly acidic (often 4.5 to 5.5) |
+| **Color** | Brown to gray-brown | Red, reddish-yellow, or yellow (iron oxides) |
+| **Clay minerals** | Mixed, including more 2:1 clays | Mostly kaolinite and Fe/Al oxides (low activity clays) |
+| **Cation exchange capacity** | Moderate to high | Low |
+| **Aluminum** | Less aluminum toxicity | Aluminum toxicity is common |
+| **Climate** | Cool to warm, semi-arid to humid (temperate) | Warm, humid, with high rainfall (humid subtropics and tropics) |
+| **Vegetation** | Deciduous or mixed forest, savanna | Humid-climate forest |
+| **Age of landscape** | Younger or less intensely weathered | Older, stable surfaces |
+| **Water availability** | Good in most settings | Generally adequate rainfall, but nutrient limitation is the problem |
+| **World coverage** | About 10 to 14% of ice-free land | About 8% of ice-free land |
+| **Major regions** | Midwestern and eastern USA, Europe, northern India, parts of Africa and Australia | Southeastern USA, southern China, Southeast Asia, Brazil, parts of Africa |
 </md></sn><sn><md>### Oxisols
 
 ![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Pedology/Soil%20Orders/oxisols.jpeg)
