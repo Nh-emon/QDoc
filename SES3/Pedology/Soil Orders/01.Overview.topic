@@ -16,7 +16,7 @@ Below the order come suborder, great group, subgroup, family, and series.
     <tags>#01.overview</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 07 2026 17:36:52 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 07 2026 18:12:29 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-6KtqKg1Fj3</id>
     <duration></duration>
   </config>
@@ -76,4 +76,47 @@ Soft, grassland soils
   with a clay-enriched subsurface horizon (`argillic horizon`) and 
 - **Use:** `Fertile and productive` with good management; widely used for `crops and forestry`.
 - **Found in:** Temperate humid and subhumid regions, often under deciduous forests.
+</md></sn><sn><md>### Ultisols
+
+highly weathered.
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Pedology/Soil%20Orders/ultisos.jpeg)
+
+- **Meaning:** From Latin *"ultimus"*, ++last++ 
+- **Characteristics:** 
+  More `strongly weathered and leached` than Alfisols, 
+  low base saturation (below 35%), acidic, and 
+  with a clay-rich argillic horizon, 
+  often reddish-yellow from iron oxides.
+- **Use:** Need `lime and fertilizer` for good crop yields; good for `forestry`.
+- **Found in:** `Warm, humid regions` such as the southeastern US and parts of South and Southeast Asia.
+</md></sn><sn><md>### Oxisols
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Pedology/Soil%20Orders/oxisols.jpeg)
+
+- **Meaning:** From ++oxide++
+- **Characteristics:** 
+  The most `intensely weathered` soils. 
+  Rich in `iron and aluminum` oxides and kaolinite clay, 
+  low in nutrients and cation exchange capacity, 
+  deep, red or yellow, with 
+  very weak horizon differences.
+- **Use:** 
+  Naturally `infertile`; 
+  *nutrients* are held mostly in `vegetation`. 
+  Need `heavy fertilization` if farmed.
+- **Found in:** Tropical rainforest regions (Amazon, Congo basin).
+</md></sn><sn><md>### Histosols 
+
+Organic soils
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Pedology/Soil%20Orders/histosols.jpeg)
+
+- **Meaning:** From Greek *"histos"*, ++tissue++
+- **Characteristics:** 
+  Composed mainly of organic material (peat, muck), at least `20-30% organic matter` by weight. 
+  Typically `waterlogged, acidic, and dark`.
+- **Use:** Used for `peat extraction`, and for vegetables when drained, 
+  though **drainage causes** `subsidence and carbon loss`.
+- **Found in:** Bogs, marshes, swamps, and cold, wet areas.
 </md></sn>
