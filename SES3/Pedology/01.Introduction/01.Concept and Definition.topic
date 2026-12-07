@@ -1,10 +1,62 @@
 
-  <sn></sn>
+  <sn><md>### Concept of Soil
+
+The term *soil* comes from the Latin word *solum*, meaning ++floor++. The concept `has changed as knowledge has accumulated`, and it differs by `viewpoint`:
+
+| Viewpoint | Concept |
+|---|---|
+| **Layman / urban-bred** | Dirt or debris on the earth's surface; an inert, uniform yellow, brown, grey or red material in which plants find a foothold |
+| **Agriculturist** | A natural medium for plant growth; the "mother-earth" that gives livelihood and the means to survive |
+| **Whitney (1892)** | Soil as a **nutrient bin**: all soils are naturally rich enough in nutrients for satisfactory plant growth. He held that soil texture directly indicates the moisture and temperature conditions important for plants |
+| **Geologist** (early 19th century) | A product of rock weathering; a superficial, unconsolidated material of the earth's crust that must be quarried before reaching the material of interest |
+| **Engineer** | Regolith, or any unconsolidated material removed in excavation and used for filling or as a foundation for structures. In engineering, soil generally includes the whole regolith, regardless of depth or mode of formation |
+
+---
+
+#### Definitions of Soil
+
+**Early definitions**
+
+- **Ruffin (quoted by Simonson, 1968):** A mixture of the earth's uppermost mantle of weathered rock and organic matter. The deeper parts of the mantle (regolith) were not considered soil.
+  *Limitation:* it fails to show that soil is a distinct object in nature with its own existence and individuality.
+- **Hilgard (1892):** Soil is a more or less loose and friable material in which plants, by means of their roots, find a foothold and nourishment, as well as other conditions of growth.
+  *Limitation:* it stresses soil only as a medium for crop growth, which is not always true. Some soils (highly sodic or severely acidic) cannot produce anything, yet they are still soils.
+
+**Pedological definitions** (soil as an organized natural body)
+- **Dokuchaiev (1900):** A natural body composed of mineral and organic constituents, with a definite genesis and a distinct nature of its own.
+- **Jenny (1941):** A naturally occurring body evolved through the combined influence of **climate and organisms**, acting on **parent material**, as conditioned by **relief**, over a period of **time**. (This is the well-known five-factor concept: cl, o, r, p, t.)
+
+**Soil Science Society of America (Glossary of Soil Science Terms, 1970)**
+1. The unconsolidated mineral material on the immediate surface of the earth that serves as a natural medium for the growth of land plants.
+2. The unconsolidated mineral matter on the earth's surface that has been subjected to and influenced by genetic and environmental factors (parent material, climate including moisture and temperature, macro- and micro-organisms, and topography), all acting over a period of time. The product differs from the material it derives from in many physical, chemical, biological and morphological properties and characteristics.
+
+---
+
+
+#### Common Characteristics of Soils (from the definitions)
+- All soils are `three-phase open systems` to which substances may be added and from which they may be lost.
+- All have `profiles`, some with more distinct horizons (layers) than others.
+- Soils are `3-dimensional natural bodies` with length, breadth (area) and depth.
+- They form a `continuum` over the land surface and differ gradually from one kind to another.
+
+---
+
+#### Extent and Nature of Soil
+Soil lies at the `interface between the atmosphere and lithosphere`.
+- **Upper limit:** air or water.
+- **Lateral margins:** it grades to deep water or to barren areas of rock, ice, salt or shifting sand dunes.
+- **Lower limit:** the hardest to define. It commonly grades to `hard rock` or earthy material essentially devoid of roots. The boundary is diffuse, shallow in deserts and mountains and very deep in alluvial and humid tropical regions.
+  Soils contain **more living organisms per unit volume** than any other part of the biosphere, though most are invisible to the naked eye.
+  Soils appear uniform mainly because of cultivation; most show marked variation with depth, reflecting the soil-forming factors and processes.
+
+#### Soil vs. Land
+Students often confuse the two as synonyms, which is **not true**. `Land includes not only soil but also all living organisms, the air and the water`.
+</md></sn>
   <config>
     <tags>#01.concept and definition</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 08 2026 05:34:26 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 08 2026 05:34:42 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-HJs7EHX8iH</id>
     <duration></duration>
   </config>
