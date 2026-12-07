@@ -1,10 +1,50 @@
 
-  <sn></sn>
+  <sn><md>### Entisols
+
+**Concept**
+
+Entisols (from "recent") are young mineral soils with `little or no horizon development`. They are not defined by a particular horizon but by the `absence` of the diagnostic horizons found in other orders. They cover about `16%` of the world's ice-free land, making them among the most extensive orders.
+
+---
+
+**Properties**
+- Weak or no horizon differentiation, often just an A horizon over parent material (A-C profile)
+- Properties are inherited largely from the **parent material**
+- Organic matter is usually low, and the soils are often shallow on slopes
+- Texture varies widely, from sand (Psamments) to clay in recent alluvium
+- Variable fertility: high on fresh alluvium, very low on quartz sand
+- Only an `ochric` (light-colored, thin) epipedon, or none
+
+**Pedogenic processes**
+Entisols are not so much a product of processes as of their **absence or interruption**:
+- **Recent deposition** (flooding, wind, volcanic ash) keeps burying the surface and restarting development
+- **Continuous erosion** on steep slopes removes developing horizons
+- **Short time**, since the soil is too young to have developed
+- **Resistant parent material**, such as quartz sand that weathers very slowly
+- **Constant wetness or dryness** that slows weathering and translocation
+
+**Uses**
+- **Fluvents** on floodplains are excellent for rice, wheat, jute, vegetables and sugarcane
+- **Psamments** (sands) suit irrigated crops, melons, groundnuts, plantation forestry and sometimes recreation
+- **Orthents** on slopes are used for grazing, forestry and wildlife
+- **Aquents** are used for rice paddies when drained or managed
+- **Arents** (disturbed or mixed soils) are used for reclaimed land and construction sites
+
+**Suborders (6)**
+| Suborder | Key feature |
+|---|---|
+| **Wassents** | Permanently submerged under water (subaqueous) |
+| **Aquents** | Wet, with aquic conditions (saturation) |
+| **Arents** | Mixed by human activity, with fragments of diagnostic horizons |
+| **Psamments** | Sandy texture (loamy fine sand or coarser) |
+| **Fluvents** | Formed on floodplains, with irregular organic carbon decrease with depth |
+| **Orthents** | "Typical" Entisols, often shallow or eroded, on slopes |
+</md></sn>
   <config>
     <tags>#entisols</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 07 2026 20:35:35 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 07 2026 20:39:37 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-NnINI4kmKw</id>
     <duration></duration>
   </config>
