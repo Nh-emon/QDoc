@@ -1,10 +1,35 @@
 
-  <sn></sn>
+  <sn><md>### Soil Orders
+
+**Soil order** is the `highest category` in the USDA Soil Taxonomy, the ++classification system++ that `groups soils by their properties and how they formed`. There are `12` orders in total. 
+
+The order is decided by the soil's dominant characteristics, such as 
+horizon development, 
+weathering degree ,
+organic matter content, 
+clay type, 
+base saturation. 
+
+Below the order come suborder, great group, subgroup, family, and series.
+</md></sn>
   <config>
     <tags>#01.overview</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 07 2026 16:10:28 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 07 2026 16:17:59 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-6KtqKg1Fj3</id>
     <duration></duration>
   </config>
+<sn><md>### Entisols 
+
+Recent soils
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Pedology/Soil%20Orders/entisols.jpeg)
+
+- **Meaning:** "Ent" from ++recent.++
+- **Characteristics:** Very *young soils* with `little or no horizon` development. Parent material has not had time to weather.
+- **Found in:** River floodplains, steep slopes, sand dunes, recent volcanic or alluvial deposits.
+- **Use:** Often 
+  - **fertile** where ++alluvial++ (e.g., river delta areas), but 
+  - **poor** on ++sandy++ or steep sites.
+</md></sn>
