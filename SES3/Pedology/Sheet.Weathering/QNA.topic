@@ -1,10 +1,54 @@
 
-  <sn></sn>
+  <sn><md>**What is weathering and differentiate between physical and chemcial weathering?**
+
+#### Weathering
+
+**Weathering** is the breakdown of rocks, minerals, and soil at or near Earth's surface through exposure to air, water, temperature changes, and living organisms. It happens in place, meaning the broken material isn't carried away during the process. (When material is moved, that's called erosion.) Weathering is the first step in forming soil and sediment.
+
+---
+
+There are two main types:
+
+### Physical (Mechanical) Weathering
+Rock is broken into smaller pieces **without changing its chemical composition**. The fragments are the same material, just smaller.
+
+Common processes:
+- **Frost wedging:** water seeps into cracks, freezes, expands, and pries the rock apart.
+- **Thermal expansion and contraction:** repeated heating by day and cooling at night stresses and cracks rock, common in deserts.
+- **Exfoliation:** outer layers peel off like onion skins when pressure is released from overlying rock.
+- **Abrasion:** rocks are worn down by wind, water, or ice carrying sediment.
+- **Biological activity:** plant roots grow into cracks and widen them; burrowing animals break up rock.
+
+---
+
+### Chemical Weathering
+Rock is broken down by **chemical reactions that change its composition**, forming new minerals or dissolved substances.
+
+Common processes:
+- **Oxidation:** oxygen reacts with iron-bearing minerals, producing rust-colored material.
+- **Hydrolysis:** water reacts with minerals, such as feldspar turning into clay.
+- **Carbonation/dissolution:** carbon dioxide dissolved in rainwater forms weak carbonic acid, which dissolves limestone and creates caves.
+- **Acid rain:** pollutants make rain more acidic, speeding up the breakdown of rocks and buildings.
+- **Biological action:** lichens and organisms release acids that dissolve minerals.
+
+---
+
+#### Key Differences
+
+| Feature | Physical Weathering | Chemical Weathering |
+|---|---|---|
+| Composition of rock | Unchanged | Changed |
+| Main effect | Breaks rock into smaller pieces | Decomposes or dissolves rock |
+| Main agents | Ice, temperature change, wind, roots | Water, oxygen, acids, carbon dioxide |
+| Favored climate | Cold and dry regions | Warm and wet regions |
+| Example | Frost wedging | Rusting of iron-rich rock |
+
+The two types often work together: physical weathering creates more surface area by cracking rock, which gives chemical reactions more area to act on and speeds up the overall breakdown.</md></sn>
   <config>
     <tags>#qna</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 07 2026 13:10:37 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 07 2026 13:14:00 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-nUQvgS3We0</id>
     <duration></duration>
   </config>
