@@ -1,10 +1,45 @@
 
-  <sn></sn>
+  <sn><md>#### Vertisols
+
+**Concept**
+
+Vertisols (from Latin *vertere*, "to turn") are **dark, clay-rich soils that `swell when wet and shrink and crack when dry`, so they constantly mix themselves. They cover only about `2.5%` of ice-free land but are agriculturally important. They are known as **black cotton soils** or **regur** in India, and *Grumusols* or *black clays* elsewhere.
+
+**Properties**
+
+- Very sticky and plastic when wet, and very hard when dry
+- Very low permeability when wet but rapid water entry through cracks when dry
+- **30% or more clay** in all horizons to at least 50 cm depth
+- **Deep, wide cracks** (at least 1 cm wide at 50 cm depth) that open in the dry season in most years
+- **Slickensides** (polished, grooved shear surfaces) and wedge-shaped aggregates in the subsoil
+- Dominated by **smectite (montmorillonite)**, a high-shrink, high-swell 2:1 clay
+- **Gilgai microrelief**, an irregular surface of small mounds and depressions
+- Dark color (from clay-organic complexes, not necessarily high organic matter)
+- High cation exchange capacity and high base saturation, often with Ca and Mg dominant
+- Neutral to alkaline pH, sometimes with carbonate or gypsum accumulation
+
+**Pedogenic processes**
+- **Argilliturbation** (self-mixing by shrink-swell action) is the dominant process. Surface material falls into cracks and is pushed back up during swelling, so horizons do not form.
+- **Formation or inheritance of smectite** from basic parent rocks (basalt), limestone or alluvium, under conditions of poor drainage and high base supply
+- **Seasonal wet-dry cycles**, needed for repeated cracking and swelling
+- **Calcification and accumulation of salts** in drier settings
+- **Dark color development** from the interaction of organic matter with clay
+
+**Suborders (6)**
+| Suborder | Key feature |
+|---|---|
+| **Aquerts** | Wet, with aquic conditions (poorly drained) |
+| **Cryerts** | Cold (cryic) temperature regime |
+| **Xererts** | Mediterranean climate; cracks open and close within a year, with a long dry period |
+| **Torrerts** | Arid climate; cracks stay open most of the year |
+| **Usterts** | Semi-arid to sub-humid; cracks open and close more than once or for long periods |
+| **Uderts** | Humid climate; cracks open only for short periods |
+</md></sn>
   <config>
     <tags>#vertisols</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 07 2026 22:02:35 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 07 2026 22:02:48 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-ZQBZ5yCUjH</id>
     <duration></duration>
   </config>
