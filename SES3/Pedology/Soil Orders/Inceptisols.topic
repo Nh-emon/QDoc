@@ -1,10 +1,43 @@
 
-  <sn></sn>
+  <sn><md>#### Inceptisols
+
+**Concept**
+Inceptisols (from Latin *inceptum*, "beginning") are soils in the `early stage of profile development`. They are `more developed than Entisols` but have not formed the strongly expressed horizons of Alfisols, Ultisols or Mollisols. They cover about `17%` of ice-free land, one of the largest shares.
+
+**Properties**
+- Characteristic horizon: the ++cambic horizon++, a subsurface layer with altered color, structure or texture but `little clay accumulation`
+- Often found on steep slopes, young land surfaces and alluvial plains
+- Moderate weathering, with some weatherable minerals still present
+- Moderate organic matter and moderate to good fertility
+- Wide range of climates, from tundra to tropics, and from wet to dry
+- May have an `ochric or umbric epipedon`
+
+**Pedogenic processes**
+- **Weathering and alteration** of primary minerals, releasing iron and producing color changes (brownification)
+- **Hydrolysis and oxidation** of minerals, forming some clay and iron oxides in place
+- **Structure development**, with blocky or granular aggregates replacing the original rock structure
+- **Removal of carbonates** (leaching) in some profiles
+- **Gleization** (reduction of iron under waterlogging) in wet Inceptisols
+- **Organic matter accumulation** in cold or wet environments
+
+Development is slowed by cold, wetness, steep slopes, resistant parent material, or youthful age.
+
+**Suborders (7)**
+| Suborder | Key feature |
+|---|---|
+| **Aquepts** | Wet, poorly drained, with gleying |
+| **Anthrepts** | Altered by long human use (e.g., irrigation, terracing) |
+| **Cryepts** | Cold (cryic) temperature regime |
+| **Gelepts** | Very cold, with permafrost |
+| **Udepts** | Humid climates |
+| **Ustepts** | Semi-arid to sub-humid climates |
+| **Xerepts** | Mediterranean climates (dry summers, moist winters) |
+</md></sn>
   <config>
     <tags>#inceptisols</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 07 2026 21:45:23 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 07 2026 21:45:52 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-JNdNqUJCq6</id>
     <duration></duration>
   </config>
