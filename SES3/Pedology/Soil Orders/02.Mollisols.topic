@@ -1,10 +1,72 @@
 
-  <sn></sn>
+  <sn><md>### What are Mollisols?
+
+- Mollisols are `one of the 12 soil orders` in the USDA Soil Taxonomy. The name comes from the Latin word *mollis*, meaning `soft` .
+- They are `dark-colored`, `fertile soils` that formed mainly under **grassland vegetation** in `semi-arid to semi-humid` climates. 
+- Their defining feature is a `thick, dark, organic-rich` surface layer called the ++mollic epipedon++.
+- They cover about `7% of the world's ice-free land`. 
+
+---
+
+### Why Mollisols Are So Productive
+
+1. **High organic matter:** Deep grass `roots die and decompose` every year, building a thick, humus-rich topsoil (often 60 cm or more) that stores nutrients and water.
+2. **High base saturation (above 50%):** The soil is `rich in calcium, magnesium, and potassium`, which are essential plant nutrients. Low rainfall means these are not leached away.
+3. **Good soil structure:** Calcium-rich humus `binds particles into stable granular` or crumb aggregates, giving good aeration, root penetration, and drainage.
+4. **High water-holding capacity:** Organic matter and loamy texture `retain moisture` for crops.
+5. **Near-neutral pH:** Typically `pH 6 to 7.5`, which suits most crops and supports active microbial life.
+6. **Active biology:** Earthworms and microbes keep `nutrient cycling efficient`.
+7. **Favorable landscape:** They occur on flat to gently rolling plains, which suits large-scale mechanized farming.
+
+For these reasons, Mollisols are the "breadbasket" soils, producing much of the world's wheat, corn, soybeans, barley, and sunflower.
+
+---
+
+### Properties
+
+| Property | Description |
+|---|---|
+| **Diagnostic horizon** | Mollic epipedon: dark, thick (at least 18 to 25 cm), soft when dry |
+| **Color** | `Dark brown to black` (low Munsell value and chroma, ≤3.5 moist and ≤5.5 dry) |
+| **Organic carbon** | At least `0.6%` in the mollic epipedon |
+| **Base saturation** | `50% or more` throughout the epipedon |
+| **Structure** | `Granular or fine crumb`, not massive or hard when dry |
+| **Texture** | Mostly `loam to silt loam`, sometimes clay loam |
+| **Cation exchange capacity** | `Moderate to high` |
+| **pH** | Slightly acidic to mildly alkaline (6 to 7.5) |
+| **Subsurface layers** | Often have an argillic (clay-rich), cambic, or calcic (lime accumulation) horizon |
+| **Climate** | `Semi-arid to sub-humid`, with moist spring and dry summer |
+| **Vegetation** | Tall and mixed grasses (prairie, steppe, pampas) |
+| **Parent material** | Loess, glacial till, alluvium, and other base-rich materials |
+| **Weaknesses** | Prone to wind and water erosion if left bare, loss of organic matter under intensive farming, and drought risk in drier areas |
+
+---
+
+### Suborders of Mollisols
+
+Mollisols have **7 suborders** in USDA Soil Taxonomy:
+
+| Suborder | Meaning / Key Feature | Typical Setting |
+|---|---|---|
+| **Albolls** | Albic (bleached, light-colored) horizon over a slowly permeable layer; poorly drained | Flat, wet areas with periodic waterlogging |
+| **Aquolls** | Wet soils with aquic conditions (saturated with water, poorly drained) | Depressions, floodplains, wet prairies |
+| **Cryolls** | Cold soils (cryic temperature regime) | Cool regions and high altitudes |
+| **Gelolls** | Very cold soils with permafrost (gelic materials) | Arctic and subarctic regions, high mountains |
+| **Rendolls** | Formed over highly calcareous parent material (such as limestone or marl) | Calcareous uplands, humid to sub-humid areas |
+| **Udolls** | Humid climate, with moisture present most of the year | Eastern US prairies (Iowa, Illinois), eastern Pampas |
+| **Ustolls** | Semi-arid to sub-humid climate, with a dry period in summer | Central and western Great Plains, drier steppes |
+| **Xerolls** | Mediterranean-type climate with dry summers and moist winters | Pacific Northwest US, parts of the Mediterranean |
+
+---
+
+#### Summary
+
+Mollisols are dark, deep, grassland-formed soils with a thick organic-rich mollic epipedon, high base saturation, and excellent structure. These traits make them among the most naturally fertile and agriculturally valuable soils on Earth, supporting a large share of global grain production.</md></sn>
   <config>
     <tags>#02.mollisols</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 07 2026 18:39:35 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 07 2026 18:57:05 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-4AVp61Cx60</id>
     <duration></duration>
   </config>
