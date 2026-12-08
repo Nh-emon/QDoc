@@ -1,10 +1,77 @@
 
-  <sn></sn>
+  <sn><md>## মৃত্তিকা গঠনে পডজোলাইজেশন (Podzolization) ও ল্যাটারাইজেশন (Laterization)
+
+### ১. পডজোলাইজেশন (Podzolization)
+
+১। পডজোলাইজেশন হলো মৃত্তিকা গঠনের একটি প্রক্রিয়া, যেখানে মাটির উপরিস্তর থেকে জৈব পদার্থ, লৌহ ও অ্যালুমিনিয়াম ধৌত হয়ে নিচের স্তরে জমা হয়।
+
+২। এ প্রক্রিয়া সাধারণত শীতল ও আর্দ্র জলবায়ু অঞ্চলে ঘটে।
+
+৩। অধিক বৃষ্টিপাতের ফলে মাটির উপরিস্তর থেকে দ্রবণীয় পদার্থ নিচের দিকে স্থানান্তরিত হয়।
+
+৪। পডজোলাইজেশন প্রক্রিয়ায় জৈব অ্যাসিড গুরুত্বপূর্ণ ভূমিকা পালন করে।
+
+৫। জৈব অ্যাসিড লৌহ ও অ্যালুমিনিয়ামের সঙ্গে বিক্রিয়া করে দ্রবণীয় যৌগ তৈরি করে।
+
+৬। এ যৌগগুলো মাটির উপরিস্তর থেকে নিচের স্তরে চলে যায়।
+
+৭। ফলে A ও E স্তরে পুষ্টি উপাদান কমে যায় এবং E স্তর ধূসর বা ছাই রঙের হয়।
+
+৮। স্থানান্তরিত লৌহ, অ্যালুমিনিয়াম ও জৈব পদার্থ B স্তরে জমা হয়।
+
+৯। এর ফলে B স্তরে বাদামি বা কালচে রঙের সঞ্চয় স্তর তৈরি হয়।
+
+১০। পডজোলাইজেশনের ফলে সাধারণত অম্লীয় ও কম উর্বর মাটি সৃষ্টি হয়।
+
+### ২. ল্যাটারাইজেশন (Laterization)
+
+১১। ল্যাটারাইজেশন হলো মৃত্তিকা গঠনের একটি প্রক্রিয়া, যেখানে অধিক বৃষ্টিপাত ও উচ্চ তাপমাত্রার কারণে মাটি থেকে সিলিকা ও ক্ষারীয় উপাদান ধৌত হয়ে যায়।
+
+১২। এ প্রক্রিয়া সাধারণত উষ্ণ ও আর্দ্র ক্রান্তীয় অঞ্চলে ঘটে।
+
+১৩। অধিক বৃষ্টিপাতের ফলে মাটির দ্রবণীয় পদার্থ নিচের দিকে ধৌত হয়ে অপসারিত হয়।
+
+১৪। এ প্রক্রিয়ায় সিলিকা, ক্যালসিয়াম, ম্যাগনেসিয়াম ও পটাশিয়াম অপসারিত হয়।
+
+১৫। অন্যদিকে লৌহ ও অ্যালুমিনিয়ামের অক্সাইড মাটিতে অবশিষ্ট থাকে।
+
+১৬। এসব অক্সাইডের আধিক্যের কারণে মাটির রং লাল, হলুদ বা বাদামি হয়।
+
+১৭। ল্যাটারাইজেশনের ফলে ল্যাটেরাইট (Laterite) নামক শক্ত মাটির স্তর তৈরি হতে পারে।
+
+১৮। এ ধরনের মাটিতে সাধারণত জৈব পদার্থ ও উদ্ভিদের জন্য প্রয়োজনীয় পুষ্টি উপাদান কম থাকে।
+
+১৯। ভারতের দক্ষিণাঞ্চল, বাংলাদেশ ও আফ্রিকার কিছু উষ্ণ আর্দ্র অঞ্চলে ল্যাটারাইজেশন দেখা যায়।
+
+২০। পডজোলাইজেশন ও ল্যাটারাইজেশন উভয়ই পেডোজেনেসিসের গুরুত্বপূর্ণ প্রক্রিয়া, যা মাটির গঠন, রং ও উর্বরতার পরিবর্তন ঘটায়।</md></sn>
   <config>
     <tags>#podzolization and laterization</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 08 2026 08:59:11 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 08 2026 09:00:35 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-ILw13ZgJxv</id>
     <duration></duration>
   </config>
+<sn><md>| Feature | **Podzolization** | **Laterization** |
+|---|---|---|
+| **Also called** | Podsolization | Ferralitization, Desilication |
+| **Definition** | Downward leaching of Fe, Al and organic matter from the upper horizon and their accumulation in the lower horizon | Intense weathering that removes silica and bases and leaves behind a residue rich in Fe and Al oxides |
+| **Climate** | Cool to cold, humid (temperate, boreal) | Hot and humid (tropical, subtropical) |
+| **Temperature** | Low | High |
+| **Rainfall** | High, with excess of precipitation over evaporation | Very high, with alternating wet and dry seasons |
+| **Vegetation** | Coniferous forest, heath | Tropical rainforest, savanna |
+| **Organic matter** | Acidic raw humus (mor), slow decomposition | Rapid decomposition, so little humus accumulates |
+| **Main agent** | Organic acids (fulvic acid) forming chelates | Water, heat and hydrolysis |
+| **Nature of process** | Eluviation and illuviation (translocation) of sesquioxides | Residual accumulation of sesquioxides |
+| **What is removed** | Fe, Al and organic matter from the E horizon | Silica and bases (Ca, Mg, K, Na) |
+| **What accumulates** | Fe, Al and humus in the B horizon (Bhs) | Fe and Al oxides throughout the profile |
+| **Silica** | Stays in the upper horizon as a bleached layer | Leached out (desilication) |
+| **Parent material** | Acidic, sandy and coarse-textured, poor in bases | Basalt, granite, gneiss and other rocks rich in Fe-bearing minerals |
+| **Soil reaction** | Strongly acidic (pH 3.5 to 5) | Acidic (pH 4.5 to 6) |
+| **Clay minerals** | Few clays, mostly amorphous Al-Fe-organic complexes | Kaolinite, gibbsite, goethite, hematite |
+| **Colour** | Ashy grey E horizon over a dark brown to reddish-brown B | Red, reddish-brown or yellowish-red throughout |
+| **Characteristic horizons** | O, A, **E (albic)**, **Bhs (spodic)**, C | Oxic (Bo) horizon; hard plinthite or laterite crust |
+| **Soil fertility** | Low | Low (nutrient poor, though structurally stable) |
+| **Typical soils** | Podzols, Spodosols | Laterites, Oxisols, Ultisols |
+| **Examples of regions** | Northern Europe, Canada, Siberia | Parts of India, Bangladesh (Madhupur and Barind tracts), Brazil, Africa |
+</md></sn>
