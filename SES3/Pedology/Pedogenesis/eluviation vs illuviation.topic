@@ -1,10 +1,46 @@
 
-  <sn></sn>
+  <sn><md>## মূল ধারণা (Overview)
+
+**ইলুভিয়েশন (Eluviation):** মাটির উপরের স্তর (A বা E হরাইজন) থেকে পানি, জৈব অ্যাসিড ও অন্যান্য কারকের মাধ্যমে মাটির উপাদান, যেমন কাদামাটির কণা, আয়রন ও অ্যালুমিনিয়াম অক্সাইড, জৈব পদার্থ এবং দ্রবণীয় লবণ **ধুয়ে বা সরিয়ে নেওয়ার** প্রক্রিয়াকে ইলুভিয়েশন বলে। এর ফলে ওপরের স্তরটি উপাদান হারিয়ে **হালকা রঙের, বালুময় ও দরিদ্র** হয়ে যায়। এই স্তরকে **ইলুভিয়েশন স্তর (zone of eluviation / leaching)** বলে।
+
+**ইলুভিয়েশন (Illuviation):** ওপর থেকে ধুয়ে আসা এসব উপাদান নিচের স্তরে (B হরাইজন) **জমা বা সঞ্চিত হওয়ার** প্রক্রিয়াকে ইলুভিয়েশন বলে। ফলে নিচের স্তরটি উপাদান লাভ করে **ঘন, ভারী গঠনের ও গাঢ় রঙের** হয়। এই স্তরকে **অ্যাকিউমুলেশন স্তর (zone of illuviation / accumulation)** বলে।
+
+দুটি প্রক্রিয়া একই চলমান ধারার দুই দিক: একটি স্তরের **ক্ষতি (loss)** হলো ইলুভিয়েশন, আর অন্য স্তরের **লাভ (gain)** হলো ইলুভিয়েশন। তাই এ দুটি সবসময় একসঙ্গে ঘটে এবং মাটির প্রস্থচ্ছেদে স্তর গঠনে প্রধান ভূমিকা রাখে।
+
+*(নোট: বানান মিল থাকায় সহজে গুলিয়ে যায়। মনে রাখার উপায়: **E**luviation = **E**xit (বেরিয়ে যাওয়া), **I**lluviation = **I**nput (জমা হওয়া)।)*
+
+---
+
+## তুলনামূলক পার্থক্য (Table)
+
+| Feature | **Eluviation** | **Illuviation** |
+|---|---|---|
+| **Meaning of term** | Latin *e/ex* = out; "washing out" | Latin *il/in* = into; "washing in" |
+| **Definition** | Removal of soil materials from an upper horizon by percolating water | Deposition or accumulation of the materials, washed down from above, in a lower horizon |
+| **Nature of process** | Loss or removal | Gain or accumulation |
+| **Direction of movement** | Material moves **out of** the layer | Material moves **into** the layer |
+| **Horizon involved** | A horizon (A2 or **E horizon**) | B horizon (**Bt, Bhs, Bs, Bk**) |
+| **Zone name** | Zone of eluviation (leaching) | Zone of illuviation (accumulation) |
+| **Materials involved** | Silicate clay, Fe and Al oxides, humus, carbonates, soluble salts | The same materials, deposited in the B horizon |
+| **Effect on texture** | Becomes coarser, light textured (sandy or silty) | Becomes finer, heavy textured (clayey) |
+| **Effect on colour** | Lighter, bleached or pale (ashy grey in podzols) | Darker: brown, reddish-brown or black |
+| **Effect on fertility** | Becomes poorer in nutrients | Richer in clay, nutrients and water-holding capacity |
+| **Structure and density** | Loose, porous, lower bulk density | Compact, dense, blocky or prismatic, higher bulk density |
+| **Evidence** | Depletion of clay, Fe, Al or organic matter | Clay skins (cutans), humus or sesquioxide coatings |
+| **Main agents** | Percolating rainwater, organic acids, chelation | Decrease in water movement, change in pH, flocculation, drying, which cause precipitation |
+| **Favoured by** | High rainfall, good drainage, coarse texture, acidic conditions | Reduced percolation at depth, higher pH, presence of electrolytes |
+| **Related processes** | Leaching, lessivage, podzolization | Clay and humus accumulation, formation of argillic, spodic, calcic horizons |
+| **Typical soils** | Podzols, Alfisols, Ultisols (E horizon) | Same soils (Bt, Bhs horizons), also Mollisols and Aridisols (Bk, Bt) |
+| **Relation** | Cause: the source of the material | Result: the sink of the material |
+
+**Key point:** eluviation is the **removal** of materials from an upper layer, leaving it light and coarse, while illuviation is the **accumulation** of those same materials in the layer below, making it dense and fine-textured.
+
+Would you like me to combine all five tables (pedon vs polypedon, brunification vs gleization, podzolization vs laterization, eluviation vs illuviation) into one Word or PDF study file?</md></sn>
   <config>
     <tags>#eluviation vs illuviation</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 08 2026 09:13:39 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 08 2026 09:13:56 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-L6MCgz2Zoy</id>
     <duration></duration>
   </config>
