@@ -1,10 +1,154 @@
 
-  <sn></sn>
+  <sn><md><pre class="d-none data no-print">+++ মূল ধারণা
+
+**পেডোজেনিক প্রক্রিয়া** হলো সেই সব প্রক্রিয়া, যার মাধ্যমে মাতৃপদার্থ (parent material) থেকে মাটি গঠিত হয় এবং মাটির প্রস্থচ্ছেদে (profile) বিভিন্ন স্তর বা হরাইজন তৈরি হয়। মাটির **রং** এই প্রক্রিয়াগুলোর একটি গুরুত্বপূর্ণ ফল, আর রং মূলত নির্ভর করে মাটিতে **আয়রনের (লৌহ) অবস্থার** ওপর। ব্রুনিফিকেশন ও গ্লেইজেশন, দুটিই আয়রনের রূপান্তরের সঙ্গে জড়িত, কিন্তু পরিবেশ সম্পূর্ণ বিপরীত।
+
+**ব্রুনিফিকেশন (Brunification / বাদামিকরণ):** সুনিষ্কাশিত ও বায়ুচলাচলযুক্ত (aerobic) মাটিতে প্রাথমিক খনিজ (যেমন বায়োটাইট, অগাইট, হর্নব্লেন্ড) আবহবিকারের ফলে ভেঙে আয়রন মুক্ত হয়। এই আয়রন জারিত (oxidised) হয়ে ফেরিক অক্সাইড ও হাইড্রক্সাইডে পরিণত হয় এবং মাটির কণার ওপর আস্তরণ তৈরি করে। এতে মাটি **বাদামি বা হলদে-বাদামি** রং ধারণ করে। এটি সাধারণত আর্দ্র ও নাতিশীতোষ্ণ অঞ্চলের বনভূমির মাটিতে দেখা যায়।
+
+**গ্লেইজেশন (Gleization / ধূসরকরণ):** জলাবদ্ধ, নিষ্কাশনহীন ও অক্সিজেনের অভাবযুক্ত (anaerobic) পরিবেশে অণুজীব জৈব পদার্থ ভেঙে অক্সিজেন ব্যবহার করে ফেলে। ফলে ফেরিক আয়রন (Fe³⁺) বিজারিত (reduced) হয়ে ফেরাস আয়রনে (Fe²⁺) পরিণত হয়, যা দ্রবণীয় ও চলনশীল। এর ফলে মাটি **ধূসর, নীলচে-ধূসর বা সবুজাভ-ধূসর** হয় এবং মরিচা রঙের দাগ (mottling) দেখা যায়। ধানক্ষেত, জলাভূমি ও নিচু এলাকার মাটিতে এটি বেশি ঘটে।
+
++++
+
+---
+
+### Difference
+
+| Feature | **Brunification** | **Gleization** |
+|---|---|---|
+| **Also called** | Browning | Gleying |
+| **Definition** | Release of iron from primary minerals and its oxidation to iron oxides and hydroxides, which coat soil particles and give a brown colour | Reduction of iron (and manganese) under waterlogged, oxygen-deficient conditions, giving a grey to bluish-green colour |
+| **Drainage** | Well drained | Poorly drained or waterlogged |
+| **Aeration / oxygen** | Good aeration (aerobic) | Oxygen deficient (anaerobic) |
+| **Nature of reaction** | **Oxidation** | **Reduction** |
+| **Form of iron** | Ferric (Fe³⁺): insoluble oxides and hydroxides such as goethite and hematite | Ferrous (Fe²⁺): soluble, mobile compounds |
+| **Mobility of iron** | Iron stays in place as coatings on particles | Iron is mobile and can leach out or segregate as mottles |
+| **Soil colour** | Brown, yellowish-brown, reddish-brown | Grey, bluish-grey, greenish-grey, with rusty mottles |
+| **Microbial role** | Aerobic decomposition of organic matter | Anaerobic microbes use Fe³⁺ as an electron acceptor |
+| **Climate / region** | Humid temperate to subtropical; forest vegetation | Humid regions with high water table, depressions, floodplains, paddy fields, marshes |
+| **Diagnostic horizon** | Cambic (Bw) horizon, a weakly developed B horizon | Gley horizon (Bg or Cg) |
+| **Typical soils** | Brown forest soils, Cambisols, Inceptisols | Gleysols, Aquic suborders, paddy soils |
+| **Key control** | Weathering of Fe-bearing minerals and aerobic conditions | Water saturation and absence of oxygen |
+
+**Key point:** brunification is **oxidation of iron in well-aerated soil** giving a **brown** colour, whereas gleization is **reduction of iron in waterlogged soil** giving a **grey** colour.</pre><temp><dl>
+<p><strong>পেডোজেনিক প্রক্রিয়া</strong> হলো সেই সব প্রক্রিয়া, যার মাধ্যমে মাতৃপদার্থ (parent material) থেকে মাটি গঠিত হয় এবং মাটির প্রস্থচ্ছেদে (profile) বিভিন্ন স্তর বা হরাইজন তৈরি হয়। মাটির <strong>রং</strong> এই প্রক্রিয়াগুলোর একটি গুরুত্বপূর্ণ ফল, আর রং মূলত নির্ভর করে মাটিতে <strong>আয়রনের (লৌহ) অবস্থার</strong> ওপর। ব্রুনিফিকেশন ও গ্লেইজেশন, দুটিই আয়রনের রূপান্তরের সঙ্গে জড়িত, কিন্তু পরিবেশ সম্পূর্ণ বিপরীত।</p>
+<p><strong>ব্রুনিফিকেশন (Brunification / বাদামিকরণ):</strong> সুনিষ্কাশিত ও বায়ুচলাচলযুক্ত (aerobic) মাটিতে প্রাথমিক খনিজ (যেমন বায়োটাইট, অগাইট, হর্নব্লেন্ড) আবহবিকারের ফলে ভেঙে আয়রন মুক্ত হয়। এই আয়রন জারিত (oxidised) হয়ে ফেরিক অক্সাইড ও হাইড্রক্সাইডে পরিণত হয় এবং মাটির কণার ওপর আস্তরণ তৈরি করে। এতে মাটি <strong>বাদামি বা হলদে-বাদামি</strong> রং ধারণ করে। এটি সাধারণত আর্দ্র ও নাতিশীতোষ্ণ অঞ্চলের বনভূমির মাটিতে দেখা যায়।</p>
+<p><strong>গ্লেইজেশন (Gleization / ধূসরকরণ):</strong> জলাবদ্ধ, নিষ্কাশনহীন ও অক্সিজেনের অভাবযুক্ত (anaerobic) পরিবেশে অণুজীব জৈব পদার্থ ভেঙে অক্সিজেন ব্যবহার করে ফেলে। ফলে ফেরিক আয়রন (Fe³⁺) বিজারিত (reduced) হয়ে ফেরাস আয়রনে (Fe²⁺) পরিণত হয়, যা দ্রবণীয় ও চলনশীল। এর ফলে মাটি <strong>ধূসর, নীলচে-ধূসর বা সবুজাভ-ধূসর</strong> হয় এবং মরিচা রঙের দাগ (mottling) দেখা যায়। ধানক্ষেত, জলাভূমি ও নিচু এলাকার মাটিতে এটি বেশি ঘটে।</p>
+</dl>
+<hr>
+<h3>Difference</h3>
+<tb class="d-block scroll scroll-both scroll-min scroll-on-hover"><table class="table table-bordered mx-auto">
+<thead>
+<tr>
+<th>Feature</th>
+<th><strong>Brunification</strong></th>
+<th><strong>Gleization</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Also called</strong></td>
+<td>Browning</td>
+<td>Gleying</td>
+</tr>
+<tr>
+<td><strong>Definition</strong></td>
+<td>Release of iron from primary minerals and its oxidation to iron oxides and hydroxides, which coat soil particles and give a brown colour</td>
+<td>Reduction of iron (and manganese) under waterlogged, oxygen-deficient conditions, giving a grey to bluish-green colour</td>
+</tr>
+<tr>
+<td><strong>Drainage</strong></td>
+<td>Well drained</td>
+<td>Poorly drained or waterlogged</td>
+</tr>
+<tr>
+<td><strong>Aeration / oxygen</strong></td>
+<td>Good aeration (aerobic)</td>
+<td>Oxygen deficient (anaerobic)</td>
+</tr>
+<tr>
+<td><strong>Nature of reaction</strong></td>
+<td><strong>Oxidation</strong></td>
+<td><strong>Reduction</strong></td>
+</tr>
+<tr>
+<td><strong>Form of iron</strong></td>
+<td>Ferric (Fe³⁺): insoluble oxides and hydroxides such as goethite and hematite</td>
+<td>Ferrous (Fe²⁺): soluble, mobile compounds</td>
+</tr>
+<tr>
+<td><strong>Mobility of iron</strong></td>
+<td>Iron stays in place as coatings on particles</td>
+<td>Iron is mobile and can leach out or segregate as mottles</td>
+</tr>
+<tr>
+<td><strong>Soil colour</strong></td>
+<td>Brown, yellowish-brown, reddish-brown</td>
+<td>Grey, bluish-grey, greenish-grey, with rusty mottles</td>
+</tr>
+<tr>
+<td><strong>Microbial role</strong></td>
+<td>Aerobic decomposition of organic matter</td>
+<td>Anaerobic microbes use Fe³⁺ as an electron acceptor</td>
+</tr>
+<tr>
+<td><strong>Climate / region</strong></td>
+<td>Humid temperate to subtropical; forest vegetation</td>
+<td>Humid regions with high water table, depressions, floodplains, paddy fields, marshes</td>
+</tr>
+<tr>
+<td><strong>Diagnostic horizon</strong></td>
+<td>Cambic (Bw) horizon, a weakly developed B horizon</td>
+<td>Gley horizon (Bg or Cg)</td>
+</tr>
+<tr>
+<td><strong>Typical soils</strong></td>
+<td>Brown forest soils, Cambisols, Inceptisols</td>
+<td>Gleysols, Aquic suborders, paddy soils</td>
+</tr>
+<tr>
+<td><strong>Key control</strong></td>
+<td>Weathering of Fe-bearing minerals and aerobic conditions</td>
+<td>Water saturation and absence of oxygen</td>
+</tr>
+</tbody>
+</table></tb>
+<p><strong>Key point:</strong> brunification is <strong>oxidation of iron in well-aerated soil</strong> giving a <strong>brown</strong> colour, whereas gleization is <strong>reduction of iron in waterlogged soil</strong> giving a <strong>grey</strong> colour.</p>
+</temp>++ মূল ধারণা
+
+**পেডোজেনিক প্রক্রিয়া** হলো সেই সব প্রক্রিয়া, যার মাধ্যমে মাতৃপদার্থ (parent material) থেকে মাটি গঠিত হয় এবং মাটির প্রস্থচ্ছেদে (profile) বিভিন্ন স্তর বা হরাইজন তৈরি হয়। মাটির **রং** এই প্রক্রিয়াগুলোর একটি গুরুত্বপূর্ণ ফল, আর রং মূলত নির্ভর করে মাটিতে **আয়রনের (লৌহ) অবস্থার** ওপর। ব্রুনিফিকেশন ও গ্লেইজেশন, দুটিই আয়রনের রূপান্তরের সঙ্গে জড়িত, কিন্তু পরিবেশ সম্পূর্ণ বিপরীত।
+
+**ব্রুনিফিকেশন (Brunification / বাদামিকরণ):** সুনিষ্কাশিত ও বায়ুচলাচলযুক্ত (aerobic) মাটিতে প্রাথমিক খনিজ (যেমন বায়োটাইট, অগাইট, হর্নব্লেন্ড) আবহবিকারের ফলে ভেঙে আয়রন মুক্ত হয়। এই আয়রন জারিত (oxidised) হয়ে ফেরিক অক্সাইড ও হাইড্রক্সাইডে পরিণত হয় এবং মাটির কণার ওপর আস্তরণ তৈরি করে। এতে মাটি **বাদামি বা হলদে-বাদামি** রং ধারণ করে। এটি সাধারণত আর্দ্র ও নাতিশীতোষ্ণ অঞ্চলের বনভূমির মাটিতে দেখা যায়।
+
+**গ্লেইজেশন (Gleization / ধূসরকরণ):** জলাবদ্ধ, নিষ্কাশনহীন ও অক্সিজেনের অভাবযুক্ত (anaerobic) পরিবেশে অণুজীব জৈব পদার্থ ভেঙে অক্সিজেন ব্যবহার করে ফেলে। ফলে ফেরিক আয়রন (Fe³⁺) বিজারিত (reduced) হয়ে ফেরাস আয়রনে (Fe²⁺) পরিণত হয়, যা দ্রবণীয় ও চলনশীল। এর ফলে মাটি **ধূসর, নীলচে-ধূসর বা সবুজাভ-ধূসর** হয় এবং মরিচা রঙের দাগ (mottling) দেখা যায়। ধানক্ষেত, জলাভূমি ও নিচু এলাকার মাটিতে এটি বেশি ঘটে।
+
++++
+
+---
+
+### Difference
+
+| Feature | **Brunification** | **Gleization** |
+|---|---|---|
+| **Also called** | Browning | Gleying |
+| **Definition** | Release of iron from primary minerals and its oxidation to iron oxides and hydroxides, which coat soil particles and give a brown colour | Reduction of iron (and manganese) under waterlogged, oxygen-deficient conditions, giving a grey to bluish-green colour |
+| **Drainage** | Well drained | Poorly drained or waterlogged |
+| **Aeration / oxygen** | Good aeration (aerobic) | Oxygen deficient (anaerobic) |
+| **Nature of reaction** | **Oxidation** | **Reduction** |
+| **Form of iron** | Ferric (Fe³⁺): insoluble oxides and hydroxides such as goethite and hematite | Ferrous (Fe²⁺): soluble, mobile compounds |
+| **Mobility of iron** | Iron stays in place as coatings on particles | Iron is mobile and can leach out or segregate as mottles |
+| **Soil colour** | Brown, yellowish-brown, reddish-brown | Grey, bluish-grey, greenish-grey, with rusty mottles |
+| **Microbial role** | Aerobic decomposition of organic matter | Anaerobic microbes use Fe³⁺ as an electron acceptor |
+| **Climate / region** | Humid temperate to subtropical; forest vegetation | Humid regions with high water table, depressions, floodplains, paddy fields, marshes |
+| **Diagnostic horizon** | Cambic (Bw) horizon, a weakly developed B horizon | Gley horizon (Bg or Cg) |
+| **Typical soils** | Brown forest soils, Cambisols, Inceptisols | Gleysols, Aquic suborders, paddy soils |
+| **Key control** | Weathering of Fe-bearing minerals and aerobic conditions | Water saturation and absence of oxygen |
+
+**Key point:** brunification is **oxidation of iron in well-aerated soil** giving a **brown** colour, whereas gleization is **reduction of iron in waterlogged soil** giving a **grey** colour.</md></sn>
   <config>
     <tags>#gleization vs braunification</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 08 2026 08:15:31 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 08 2026 08:15:55 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-UsH0hPDXOK</id>
     <duration></duration>
   </config>
