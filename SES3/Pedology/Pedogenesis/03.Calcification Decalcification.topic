@@ -27,7 +27,7 @@ The `vegetation` particularly grasses is very important in the `process of calci
     <tags>#03.calcification decalcification</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Jul 19 2026 11:32:59 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 08 2026 11:33:04 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-EQv8puc21g</id>
     <duration></duration>
   </config>
@@ -40,4 +40,68 @@ The general reaction involve:
 
 $$\underset{\text{(Insoluble)}}{\text{CaCO}_3} + \text{CO}_2 + \text{H}_2\text{O} \longrightarrow \underset{\text{(Soluble)}}{\text{Ca(HCO}_3)_2} + \text{heat}$$
 
-The process of decalcification can occur `when carbon dioxide and water are present in the system` and the reaction proceeds with the formation of soluble bicarbonates.</md></sn>
+The process of decalcification can occur `when carbon dioxide and water are present in the system` and the reaction proceeds with the formation of soluble bicarbonates.</md></sn><sn><md>### Calcification vs. Decalcification in Pedogenesis
+
++++ concept
+
+
+## Calcification and Decalcification in Pedogenesis (মৃত্তিকা গঠন প্রক্রিয়া)
+
+১. Calcification (ক্যালসিফিকেশন):
+
+1. মৃত্তিকা গঠনের সময় মাটিতে ক্যালসিয়াম কার্বনেট (CaCO₃) জমা হওয়ার প্রক্রিয়াকে Calcification বলে।
+2. এটি সাধারণত শুষ্ক ও অর্ধশুষ্ক অঞ্চলে ঘটে।
+3. বৃষ্টিপাত কম হওয়ায় মাটি থেকে ক্যালসিয়াম সহজে ধুয়ে যায় না।
+4. বাষ্পীভবনের ফলে মাটির জল উপরের দিকে ওঠে।
+5. জলের সঙ্গে দ্রবীভূত ক্যালসিয়াম উপরের বা নিচের মাটির স্তরে স্থানান্তরিত হয়।
+6. জল বাষ্পীভূত হলে ক্যালসিয়াম কার্বনেট মাটিতে জমা হয়।
+7. ফলে মাটির B horizon-এ ক্যালসিয়ামের স্তর তৈরি হতে পারে।
+8. এই প্রক্রিয়ায় Caliche বা Kankar স্তর গঠিত হয়।
+9. এটি সাধারণত তৃণভূমি ও শুষ্ক অঞ্চলের মাটিতে দেখা যায়।
+10. Calcification মাটিতে ক্যালসিয়ামের পরিমাণ বৃদ্ধি করে।
+
+২. Decalcification (ডিক্যালসিফিকেশন):
+
+11. মাটি থেকে ক্যালসিয়াম কার্বনেট অপসারিত হওয়ার প্রক্রিয়াকে Decalcification বলে।
+12. এটি সাধারণত আর্দ্র ও অধিক বৃষ্টিপাতযুক্ত অঞ্চলে ঘটে।
+13. বৃষ্টির জল মাটির ক্যালসিয়াম কার্বনেট দ্রবীভূত করে।
+14. দ্রবীভূত ক্যালসিয়াম মাটির নিচের স্তরে চলে যায়।
+15. অতিরিক্ত বৃষ্টিপাতের কারণে ক্যালসিয়াম মাটি থেকে বেরিয়ে যেতে পারে।
+16. ফলে মাটির উপরের স্তরে ক্যালসিয়ামের পরিমাণ কমে যায়।
+17. মাটির ক্ষারত্ব কমতে পারে।
+18. এই প্রক্রিয়ায় মাটি ধীরে ধীরে Calcium-poor হয়ে যায়।
+19. Decalcification সাধারণত আর্দ্র জলবায়ুর মাটিতে বেশি দেখা যায়।
+20. Calcification ও Decalcification হলো Pedogenesis-এর দুটি গুরুত্বপূর্ণ রাসায়নিক প্রক্রিয়া।
+
+মূল পার্থক্য:
+
+| Calcification | Decalcification |
+| --- | --- |
+| মাটিতে ক্যালসিয়াম জমা হয় | মাটি থেকে ক্যালসিয়াম অপসারিত হয় |
+| শুষ্ক জলবায়ুতে বেশি ঘটে | আর্দ্র জলবায়ুতে বেশি ঘটে |
+| Caliche স্তর তৈরি হতে পারে | ক্যালসিয়াম কমে যায় |
+
++++
+
+
+| Feature | **Calcification** | **Decalcification** |
+|---|---|---|
+| **Definition** | Accumulation and precipitation of calcium carbonate (CaCO₃) in the soil profile | Removal (leaching) of calcium carbonate from the soil profile |
+| **Direction of process** | Precipitation, deposition, accumulation | Dissolution, translocation, loss |
+| **Key reaction** | Ca(HCO₃)₂ → CaCO₃ ↓ + H₂O + CO₂ ↑ | CaCO₃ + H₂O + CO₂ → Ca(HCO₃)₂ (soluble, leached) |
+| **Climate** | Arid to semi-arid, sub-humid | Humid to per-humid |
+| **Water balance** | Evapotranspiration ≥ precipitation, so limited leaching | Precipitation &gt; evapotranspiration, so strong downward percolation |
+| **Water movement** | Limited downward movement and capillary rise; water evaporates at depth, depositing carbonates | Deep, continuous percolation carries bicarbonates out of the solum |
+| **Typical vegetation** | Grassland, steppe, shrubs | Forest, humid grassland |
+| **Soil pH** | Neutral to alkaline (about 7.5–8.5+) | Becomes progressively acidic as carbonates are lost |
+| **Base saturation** | High; exchange complex dominated by Ca²⁺ | Declines as Ca²⁺ and other bases are replaced by H⁺ and Al³⁺ |
+| **Profile feature** | Carbonate-enriched horizon (Bk, Ck, calcic horizon, caliche/calcrete) at depth | Carbonate-free upper horizons; carbonates absent or pushed far below |
+| **Forms of CaCO₃** | Pseudomycelia, soft powdery masses, nodules, concretions, hardpan | Not present in the leached zone; remnants only deep in the profile |
+| **Depth of carbonate zone** | Shallower with lower rainfall, deeper with higher rainfall | Deepens as leaching intensifies |
+| **Stage in soil development** | Characteristic of mature soils in dry regions | Often an early stage in humid regions, followed by clay migration (lessivage), podzolization or acidification |
+| **Parent material** | Calcareous or Ca-rich materials (limestone, loess, marl) | Initially calcareous materials that gradually lose carbonates |
+| **Biological activity** | High in the surface horizon, with abundant humus and Ca-humus complexes (e.g., Mollisols) | Plant respiration supplies CO₂, forming carbonic acid that drives dissolution |
+| **Typical soils** | Chernozems, Kastanozems, Calcisols, Aridisols, Mollisols | Alfisols, Ultisols, Luvisols, Podzols (after decalcification) |
+| **Agricultural implication** | Alkalinity, possible P and micronutrient (Fe, Zn) deficiency, hardpan limiting roots | Acidity, nutrient loss, and often a need for liming |
+
+**Summary:** Calcification is the accumulation of carbonates under dry conditions with limited leaching. Decalcification is the removal of carbonates under humid conditions with strong leaching. The two are essentially opposite ends of one reversible carbonate equilibrium, controlled mainly by the balance between rainfall and evapotranspiration.</md></sn>
