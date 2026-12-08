@@ -4,7 +4,7 @@
     <tags>#definition</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Jul 21 2026 07:46:09 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 08 2026 07:05:26 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-26S6tpbasW</id>
     <duration></duration>
   </config>
@@ -135,4 +135,18 @@ ground - natural unit - area - real physical body - classify
 ![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Pedology/Sheet.Definition/resources/polypedon-diagram.png)
 :::
 :::
+</md></sn><sn><md>### Pedon vs Polypedon
+
+| Feature | **Pedon** | **Polypedon** |
+|---|---|---|
+| **Definition** | The smallest, three-dimensional unit of soil that still shows all the horizons of a soil profile | A group of contiguous, similar pedons that together form an individual soil body |
+| **Meaning of the term** | *Pedo* (Greek, "soil"); a single sampling unit | *Poly* (many) + *pedon*; many pedons together |
+| **Concept** | Basic unit of soil sampling and study | Basic unit of soil classification (the individual soil) |
+| **Size** | Roughly 1 to 10 m² in surface area, depending on the variability of the soil | Minimum area of about 1 m²; the maximum has no fixed limit and can cover many hectares |
+| **Shape** | Roughly hexagonal | Irregular, as it is the sum of many pedons |
+| **Depth** | Extends from the surface down to the lower limit of the soil (the C horizon or hard rock), usually about 1.5 to 2 m | Same as its component pedons |
+| **Lateral boundaries** | Arbitrary, set to include the full range of horizon variability | Bounded by non-soil (rock, water) or by adjoining polypedons that differ from it |
+| **Homogeneity** | A single unit | Pedons within it are similar in properties, and it is bordered by unlike soils |
+| **Use** | Describing, sampling and analysing the soil profile | Mapping and classifying soils (e.g., a soil series or individual soil) |
+| **Analogy** | One tile | A whole floor of matching tiles |
 </md></sn>
