@@ -1,10 +1,62 @@
 
-  <sn></sn>
+  <sn><md>### Oxidation State?
+
+Oxidation state (oxidation number) is the **hypothetical charge** assigned to an `atom` in a compound or `ion` according to a set of electron-assignment rules.
+
+It helps us `identify whether oxidation or reduction` has occurred based on changes oxidation state or those number.
+
+**For example:**
+$$
+Fe^{2+} \rightarrow Fe^{3+}
+$$
+
+Here:
+- Initial oxidation state = +2
+- Final oxidation state = +3
+- Change = +1
+
+Therefore, iron undergoes oxidation.
+
+---
+
+##### Common Oxidation State Rules
+
+| Element or Species | Oxidation State |
+|---|---|
+| Free elements (Fe, O₂, H₂, Zn) | 0 |
+| Oxygen (usually) | −2 |
+| Hydrogen (usually) | +1 |
+| Group 1 metals (Na, K) | +1 |
+| Group 2 metals (Mg, Ca) | +2 |
+| Fluorine | −1 |
+| Simple ions | Equal to ionic charge |
+
+---
+
++++ Example: 
+
+Calculate the Oxidation State of Sulfur in H₂SO₄
+
+We know:
+- Hydrogen = +1
+- Oxygen = −2
+- Sulfur = x
+- Total oxidation state of a neutral compound = 0
+
+Therefore:
+
+- 2(+1) + x + 4(-2) = 0
+- 2 + x - 8 = 0
+- x = +6
+
+So, the oxidation state of sulfur in H₂SO₄ is **+6**.
+
++++</md></sn>
   <config>
     <tags>#pre concept</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 09 2026 18:04:09 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 09 2026 18:12:13 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-LmizixTRjX</id>
     <duration></duration>
   </config>
