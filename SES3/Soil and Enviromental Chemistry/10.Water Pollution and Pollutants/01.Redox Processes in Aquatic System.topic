@@ -16,7 +16,7 @@ Redox reactions play an important role in:
     <tags>#01.redox processes in aquatic system</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 09 2026 19:03:09 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 09 2026 19:08:52 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-cYfS8aIyNy</id>
     <duration></duration>
   </config>
@@ -86,4 +86,31 @@ Examples:
 **2. Sulfate reduction** $SO_4^{2-} + 8e^- + 10H^+ \rightarrow H_2S + 4H_2O$
 
 These reactions are important in oxygen-deficient aquatic environments.
-</md></sn><sn></sn><sn></sn>
+</md></sn><sn><md>### Sequence of Redox Processes in Aquatic Systems
+
+When *dissolved oxygen* becomes `depleted`, microorganisms generally use `alternative electron acceptors` in a particular sequence.
+The general sequence is:
+
+![img](https://images.openai.com/static-rsc-4/uZNTwTJdrXnh9zD9zRIo3bRzIvpbP7hX1432fr7spQagjTdVUfysGAv-VOFLuGKQnbYh65S1Hc6vhYZGFayy6R1ixzNE6SWEoMiTMWInhVOWGpUZk1-PJwpZBrKe9x560ec3OVBiMA_YjnMOtcEFSeQLOBMLMuGYGYu2ExJ31Ys?purpose=inline)
+
+1. **Oxygen reduction:** Oxygen is used first because it provides `high energy` for microorganisms.
+2. **Nitrate reduction:** After oxygen depletion, `nitrate` is used as an electron acceptor.
+3. **Manganese reduction:** Manganese oxides are reduced to dissolved Mn²⁺.
+4. **Iron reduction:** Ferric iron (Fe³⁺) is reduced to ferrous iron (Fe²⁺).
+5. **Sulfate reduction:** Sulfate is reduced to hydrogen sulfide (H₂S).
+6. **Methanogenesis:** Carbon dioxide is reduced to methane (CH₄).
+
++++ table
+| # | Process | Electron Acceptor | Reduced Product |
+|---|---------|-------------------|-----------------|
+| 1 | Oxygen reduction | O₂ | H₂O |
+| 2 | Nitrate reduction | NO₃⁻ | N₂ / NH₄⁺ |
+| 3 | Manganese reduction | Mn(IV) oxides | Mn²⁺ |
+| 4 | Iron reduction | Fe³⁺ | Fe²⁺ |
+| 5 | Sulfate reduction | SO₄²⁻ | H₂S |
+| 6 | Methanogenesis | CO₂ | CH₄ |
++++
+
+This sequence is known as the ++redox ladder++.
+**Note:** The sequence reflects the thermodynamic energy yield — oxygen yields the most energy, methane the least.
+</md></sn><sn></sn>
