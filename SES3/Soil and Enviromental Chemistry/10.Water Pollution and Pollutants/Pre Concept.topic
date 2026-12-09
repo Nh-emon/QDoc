@@ -56,7 +56,57 @@ So, the oxidation state of sulfur in H₂SO₄ is **+6**.
     <tags>#pre concept</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 09 2026 18:12:13 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 09 2026 18:24:10 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-LmizixTRjX</id>
     <duration></duration>
   </config>
+<sn><md>### Oxidation
+
+$$
+A - 3e^{-} \rightarrow A^{+3}
+$$
+
+**Consider:**
+- Money : Electron
+- Aura : Oxidation state
+
+**Analogy:**
+- If you give money, you lose money but gain respect.
+- If you give electrons, you lose electrons but gain oxidation state.
+
+**Explanation:**
+- A donates electrons and gains oxidation state.
+- A is oxidized/improved to \(A^{+3}\).
+- Oxidation generally occurs with oxygen, where oxygen gets electrons from the donor.</md></sn><sn><md>### Reduction
+
+$$B + 3e^{-} \rightarrow B^{-3}$$
+
+**Analogy:**
+- If you take money, you gain money but lose respect (aura decreases).
+- If you take electrons, you gain electrons but lose oxidation state.
+
+**Explanation:**
+- B accepts electrons and its oxidation state decreases.
+- B is reduced to \(B^{-3}\).Aura reduce
+
++++ **Example with Oxygen:**
+
+$$
+O_2 + 4e^{-} \rightarrow 2O^{2-}
+$$
+
+- Oxygen gains electrons.
+- Oxidation state of oxygen goes from **0** (in \(O_2\)) to **−2** (in \(O^{2-}\)).
+- Since the oxidation state decreases, oxygen is **reduced**.Aura lost
+
+In a reaction such as:
+
+$$
+2Mg + O_2 \rightarrow 2MgO
+$$
+
+- Magnesium loses electrons (oxidized): \(Mg \rightarrow Mg^{2+} + 2e^{-}\)
+- Oxygen gains electrons (reduced): \(O_2 + 4e^{-} \rightarrow 2O^{2-}\)
+- Oxygen is the **electron acceptor** and undergoes reduction.
+
++++</md></sn>
