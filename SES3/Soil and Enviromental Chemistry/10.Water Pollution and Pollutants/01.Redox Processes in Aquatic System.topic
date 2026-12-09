@@ -16,7 +16,7 @@ Redox reactions play an important role in:
     <tags>#01.redox processes in aquatic system</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 09 2026 19:08:52 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 09 2026 19:21:21 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-cYfS8aIyNy</id>
     <duration></duration>
   </config>
@@ -113,4 +113,58 @@ The general sequence is:
 
 This sequence is known as the ++redox ladder++.
 **Note:** The sequence reflects the thermodynamic energy yield — oxygen yields the most energy, methane the least.
+</md></sn><sn><md>### Factors Affecting Redox Processes**
+
+Several factors influence redox reactions in aquatic environments.
+
+**1. Dissolved Oxygen (DO):** ++High dissolved oxygen++ promotes `aerobic` oxidation, while ++low oxygen++ promotes `anaerobic` reduction.
+**2. pH:** pH affects the chemical `forms, solubility, and availability` of many substances involved in redox reactions.
+**3. Temperature:** Higher temperatures generally increase `microbial activity and reaction rates`.
+**4. Organic Matter:** Organic matter provides `energy and electrons` for microorganisms during decomposition.
+**5. Microbial Activity:** Microorganisms facilitate many oxidation-reduction `reactions` in aquatic systems.
+**6. Nature of Electron Acceptors:** The availability of oxygen, nitrate, iron oxides, and sulfate determines which redox reactions can occur.
+</md></sn><sn><md>#### Importance of Redox Processes in Water Pollution
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/10.Water%20Pollution%20and%20Pollutants/assets/important_redox_processes.png)
+
+Redox processes strongly influence the behavior and toxicity of pollutants in aquatic environments.
+
+**A. Transformation of Heavy Metals**
+
+Redox reactions `change the oxidation states` of heavy metals, affecting their `solubility,mobility and toxicity`.
+For example:
+
+- Fe³⁺ can be reduced to Fe²⁺.
+- Mn⁴⁺ can be reduced to Mn²⁺.
+- Cr(VI) can be reduced to Cr(III).
+
+These transformations can change the mobility and toxicity of metals.
+
+---
+
+**B. Nitrogen Removal**
+
+**Denitrification** converts nitrate (NO₃⁻) into nitrogen gas (N₂), which escapes into the atmosphere.
+This process helps `remove excess nitrogen` from aquatic systems and reduces nitrate pollution.
+
+---
+
+**C. Sulfide Formation**
+
+++Under anaerobic++ conditions, sulfate-reducing bacteria produce hydrogen sulfide (`H₂S`).
+Hydrogen sulfide is `toxic` to many aquatic organisms and can cause unpleasant `odors`.
+
+---
+
+**D. Decomposition of Organic Pollutants**
+
+Microorganisms break down organic pollutants through oxidation-reduction reactions.
+This process helps reduce organic pollution, although it may consume dissolved oxygen and `cause oxygen depletion`.
+
+---
+
+**E. Nutrient Cycling**
+
+Redox processes control the availability and transformation of nutrients such as nitrogen, phosphorus, and iron.
+For example, reduction of iron oxides in sediments can release previously bound phosphate into the water.
 </md></sn><sn></sn>
