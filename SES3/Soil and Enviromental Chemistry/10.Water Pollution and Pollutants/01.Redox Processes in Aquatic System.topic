@@ -16,7 +16,7 @@ Redox reactions play an important role in:
     <tags>#01.redox processes in aquatic system</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 09 2026 18:56:30 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 09 2026 19:03:09 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-cYfS8aIyNy</id>
     <duration></duration>
   </config>
@@ -55,4 +55,35 @@ Here, ferric iron (Fe³⁺) gains one electron and becomes ferrous iron (Fe²⁺
 :::
 :::
 
-</md></sn><sn></sn><sn></sn><sn></sn><sn></sn><sn></sn>
+</md></sn><sn><md>### Redox Reactions in Aquatic Systems
+
+Aquatic systems contain different *chemical substances*, including dissolved `oxygen, organic matter, iron, manganese, nitrogen, and sulfur` compounds.These substances participate in oxidation-reduction reactions.The `availability of dissolved oxygen` determines which redox reactions occur.
+
+There are two major conditions:
+
+- Aerobic
+- Anaerobic
+</md></sn><sn><md>### Aerobic Conditions
+
+Aerobic conditions occur when `sufficient dissolved oxygen` (DO) is present in water.Under these conditions, *oxygen* acts as an ++electron acceptor++.
+
+For example, organic matter is decomposed by microorganisms using oxygen.
+
+$$CH_2O + O_2 \rightarrow CO_2 + H_2O$$
+
+Here:
+
+- Organic matter (CH₂O) is oxidized. ( Aura farmed.Organic matter loose electron but gain oxidation state)
+- Oxygen (O₂) is reduced ( electron gain,aura lost ).
+- Carbon dioxide (CO₂) and water are produced.
+</md></sn><sn><md>### Anaerobic Conditions
+
+Anaerobic conditions occur when `dissolved oxygen is absent` or very low.Under these conditions, microorganisms `use alternative electron acceptors`, such as nitrate, manganese oxides, iron oxides, sulfate, and carbon dioxide.
+
+Examples:
+
+**1. Nitrate reduction (Denitrification)** $2NO_3^- + 12H^+ + 10e^- \rightarrow N_2 + 6H_2O$
+**2. Sulfate reduction** $SO_4^{2-} + 8e^- + 10H^+ \rightarrow H_2S + 4H_2O$
+
+These reactions are important in oxygen-deficient aquatic environments.
+</md></sn><sn></sn><sn></sn>
