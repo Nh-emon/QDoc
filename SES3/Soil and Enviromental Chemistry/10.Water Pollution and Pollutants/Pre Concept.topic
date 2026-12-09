@@ -56,7 +56,7 @@ So, the oxidation state of sulfur in H₂SO₄ is **+6**.
     <tags>#pre concept</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 09 2026 18:24:10 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 09 2026 18:25:42 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-LmizixTRjX</id>
     <duration></duration>
   </config>
@@ -87,7 +87,7 @@ $$B + 3e^{-} \rightarrow B^{-3}$$
 
 **Explanation:**
 - B accepts electrons and its oxidation state decreases.
-- B is reduced to \(B^{-3}\).Aura reduce
+- B is reduced to $B^{-3}$.Aura reduce
 
 +++ **Example with Oxygen:**
 
@@ -96,7 +96,7 @@ O_2 + 4e^{-} \rightarrow 2O^{2-}
 $$
 
 - Oxygen gains electrons.
-- Oxidation state of oxygen goes from **0** (in \(O_2\)) to **−2** (in \(O^{2-}\)).
+- Oxidation state of oxygen goes from **0** (in $O_2$) to **−2** (in $O^{2-}$).
 - Since the oxidation state decreases, oxygen is **reduced**.Aura lost
 
 In a reaction such as:
@@ -105,8 +105,8 @@ $$
 2Mg + O_2 \rightarrow 2MgO
 $$
 
-- Magnesium loses electrons (oxidized): \(Mg \rightarrow Mg^{2+} + 2e^{-}\)
-- Oxygen gains electrons (reduced): \(O_2 + 4e^{-} \rightarrow 2O^{2-}\)
+- Magnesium loses electrons (oxidized): $Mg \rightarrow Mg^{2+} + 2e^{-}$
+- Oxygen gains electrons (reduced): $O_2 + 4e^{-} \rightarrow 2O^{2-}$
 - Oxygen is the **electron acceptor** and undergoes reduction.
 
 +++</md></sn>
