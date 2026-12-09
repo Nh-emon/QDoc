@@ -1,10 +1,58 @@
 
-  <sn></sn>
+  <sn><md>### Introduction
+
+Redox processes (oxidation-reduction reactions) are important chemical reactions that occur in aquatic systems, such as `rivers, lakes, ponds, oceans, and groundwater`.These reactions involve the `transfer of electrons` between chemical substances.
+
+Redox reactions play an important role in:
+
+- Maintaining water quality.
+- Decomposition of organic matter.
+- Nutrient cycling.
+- Transformation of pollutants.
+- Controlling the mobility of heavy metals.
+- Maintaining the `chemical balance` of aquatic environments.
+</md></sn>
   <config>
     <tags>#01.redox processes in aquatic system</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Wed Dec 09 2026 18:51:14 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Wed Dec 09 2026 18:56:30 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-cYfS8aIyNy</id>
     <duration></duration>
   </config>
+<sn><md>### What are Redox Processes?
+
+Redox processes are chemical reactions in which `oxidation and reduction occur simultaneously`.
+There are two main processes:
+
+:::.row
+:::.col-12 .col-lg-6 .pe-lg-3
+#### Oxidation
+
+Oxidation is the process in which a substance loses electrons or increases its oxidation state.
+
+Example:
+
+$$Fe^{2+} \rightarrow Fe^{3+} + e^-$$
+
+Here, ferrous iron (Fe²⁺) loses one electron and becomes ferric iron (Fe³⁺).
+:::
+
+:::.col-12 col-lg-6
+#### Reduction
+
+Reduction is the process in which a substance gains electrons or decreases its oxidation state.
+
+Example:
+
+$$Fe^{3+} + e^- \rightarrow Fe^{2+}$$
+
+Here, ferric iron (Fe³⁺) gains one electron and becomes ferrous iron (Fe²⁺).
+
+**Remember:**
+- Oxidation = Loss of electrons.
+- Reduction = Gain of electrons.
+:::
+:::
+
+</md></sn><sn></sn><sn></sn><sn></sn><sn></sn><sn></sn>
