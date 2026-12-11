@@ -1,0 +1,142 @@
+
+  <sn><md>### Oxidation State?
+
+Oxidation state (oxidation number) is the **hypothetical charge** assigned to an `atom` in a compound or `ion` according to a set of electron-assignment rules.
+
+It helps us `identify whether oxidation or reduction` has occurred based on changes oxidation state or those number.
+
+**For example:**
+$$
+Fe^{2+} \rightarrow Fe^{3+}
+$$
+
+Here:
+- Initial oxidation state = +2
+- Final oxidation state = +3
+- Change = +1
+
+Therefore, iron undergoes oxidation.
+
+---
+
+##### Common Oxidation State Rules
+
+| Element or Species | Oxidation State |
+|---|---|
+| Free elements (Fe, O₂, H₂, Zn) | 0 |
+| Oxygen (usually) | −2 |
+| Hydrogen (usually) | +1 |
+| Group 1 metals (Na, K) | +1 |
+| Group 2 metals (Mg, Ca) | +2 |
+| Fluorine | −1 |
+| Simple ions | Equal to ionic charge |
+
+---
+
++++ Example: 
+
+Calculate the Oxidation State of Sulfur in H₂SO₄
+
+We know:
+- Hydrogen = +1
+- Oxygen = −2
+- Sulfur = x
+- Total oxidation state of a neutral compound = 0
+
+Therefore:
+
+- 2(+1) + x + 4(-2) = 0
+- 2 + x - 8 = 0
+- x = +6
+
+So, the oxidation state of sulfur in H₂SO₄ is **+6**.
+
++++</md></sn>
+  <config>
+    <tags>#pre concept</tags>
+    <thumbnail></thumbnail>
+    <heading></heading>
+    <udate>Wed Dec 09 2026 18:39:46 GMT+0600 (Bangladesh Standard Time)</udate>
+    <id>article-LmizixTRjX</id>
+    <duration></duration>
+  </config>
+<sn><md>### Oxidation
+
+$$
+A - 3e^{-} \rightarrow A^{+3}
+$$
+
+**Consider:**
+- Money : Electron
+- Aura : Oxidation state
+
+**Analogy:**
+- If you give money, you [lose money]{.fg-red} but [gain aura]{.fg-green}.
+- If you give electrons, you lose electrons but gain oxidation state.
+
+**Explanation:**
+- A donates electrons and gains oxidation state.
+- A is oxidized/respected to $A^{+3}$.
+- Oxidation generally occurs with oxygen, where oxygen gets electrons from the donor.</md></sn><sn><md>### Reduction
+
+$$B + 3e^{-} \rightarrow B^{-3}$$
+
+**Analogy:**
+- If you take money, you [gain money]{.fg-red} but [lose respect]{.fg-green} (aura decreases).
+- If you take electrons, you gain electrons but lose oxidation state.
+
+**Explanation:**
+- B accepts electrons and its oxidation state decreases.
+- B is reduced to $B^{-3}$.Aura reduce
+
++++ **Example with Oxygen:**
+
+$$
+O_2 + 4e^{-} \rightarrow 2O^{2-}
+$$
+
+- Oxygen gains electrons.
+- Oxidation state of oxygen goes from **0** (in $O_2$) to **−2** (in $O^{2-}$).
+- Since the oxidation state decreases, oxygen is **reduced**.Aura lost
+
+In a reaction such as:
+
+$$
+2Mg + O_2 \rightarrow 2MgO
+$$
+
+- Magnesium loses electrons (oxidized): $Mg \rightarrow Mg^{2+} + 2e^{-}$
+- Oxygen gains electrons (reduced): $O_2 + 4e^{-} \rightarrow 2O^{2-}$
+- Oxygen is the **electron acceptor** and undergoes reduction.
+
++++</md></sn><sn><md>#### Why the Electron Acceptor Is Required in Organisms for Energy Production
+
+**Core Idea:**
+
+For energy to be produced, it is not enough for electrons to simply be released — they must **go somewhere**. The electron acceptor is the destination where electrons ultimately end up. Without an acceptor, the flow of electrons would stop, and energy production would halt as well.
+
+**Why Is an Electron Acceptor Necessary?**
+
+![concept-importance-of-electron-acceptor](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/10.Water%20Pollution%20and%20Pollutants/assets/concept-importance-of-electron-acceptor.jpeg)
+
+- An electron donor releases electrons, but the flow cannot continue unless there is a place to receive those electrons.
+- The electron acceptor pulls electrons toward itself, creating a **continuous flow** of electrons.
+- Simply put: water flows only if it can fall from a higher level to a lower one — similarly, electrons flow only if there is a "lower level" or destination to receive them. The electron acceptor is that destination.
+- Without an acceptor, electrons would pile up, the flow would stop, and ATP would not be produced.
+
+**How Is Energy Produced?**
+
+- Electrons flow step by step from the electron donor toward the electron acceptor.
+- During this flow, electrons move from a high-energy state to a low-energy state, and at each step some energy is released.
+- The cell captures this released energy and stores it as ATP.
+- The stronger the electron acceptor pulls electrons, the smoother the flow and the more efficient the energy production.
+
+**The Role of Oxygen:**
+
+- In humans and many other organisms, **oxygen is the final electron acceptor**.
+- Oxygen pulls electrons very effectively, so the electron flow is smooth and strong.
+- Without oxygen, there is no electron acceptor, so the flow stops and ATP production is disrupted — which is why energy production stops when breathing stops.
+
+**In Summary:**
+
+Electron donor → Electron flow → Electron acceptor. Without an acceptor, there is no flow; without flow, there is no energy. Therefore, the electron acceptor is essential in living organisms — it makes the flow of electrons possible, and from that flow, energy is produced in the form of ATP.</md></sn>
