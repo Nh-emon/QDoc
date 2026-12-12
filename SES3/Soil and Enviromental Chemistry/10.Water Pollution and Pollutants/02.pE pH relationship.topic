@@ -4,7 +4,7 @@
     <tags>#02.pe ph relationship</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Sep 15 2026 17:19:06 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 12 2026 06:51:33 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-nHodBAI1Cz</id>
     <duration></duration>
   </config>
@@ -17,7 +17,9 @@
 * **pH** mainly controls **proton activity**, while `pE` controls **electron activity**.
 * They are often related because many redox reactions involve both `H⁺` and `e⁻`.
 
-### 1. Definition
+---
+
+### Definition
 
 **pH:**
 
@@ -46,7 +48,9 @@ High pE
 Low pE
 ```
 
-### 2. Relationship through Redox Reactions
+---
+
+### Relationship through Redox Reactions
 
 Consider a general redox reaction:
 
@@ -79,7 +83,9 @@ where:
 * `m` = number of `H⁺` involved
 * `n` = number of electrons involved
 
-### 3. Example: Oxygen–Water System
+---
+
+### Example: Oxygen–Water System
 
 The reduction of oxygen can be represented as:
 
@@ -101,7 +107,10 @@ $$
 
 So, as **pH increases, pE decreases** for this particular equilibrium.
 
-### 4. Importance in Soil
+---
+
+
+### Importance in Soil
 
 The pE–pH relationship is particularly important in **soil redox chemistry**.
 
@@ -133,7 +142,9 @@ Very low pE
 
 This connects directly with the sequence of redox reactions in soils.
 
-### 5. pE–pH Diagram
+---
+
+### pE–pH Diagram
 
 A **pE–pH diagram** (also called a **Pourbaix diagram**) shows the stability of different chemical species under different combinations of pH and redox conditions.
 
@@ -152,6 +163,8 @@ A **pE–pH diagram** (also called a **Pourbaix diagram**) shows the stability o
 ```
 
 Such diagrams are useful for predicting whether an element will exist predominantly in an **oxidized or reduced form**.
+
+---
 
 ### Summary of the total content covered
 
