@@ -4,7 +4,7 @@
     <tags>#02.pe ph relationship</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 12 2026 07:40:48 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 12 2026 08:38:35 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-nHodBAI1Cz</id>
     <duration></duration>
   </config>
@@ -181,7 +181,67 @@ Such diagrams are useful for predicting whether an element will exist predominan
 * At constant species activities, the pE–pH relationship is linear.
 * pE–pH relationships are important for understanding **soil redox conditions, waterlogged soils, nutrient availability, and oxidation–reduction sequences**.
 * **pE–pH diagrams** show the stability of chemical species under different redox and acidity conditions.
-</md></sn><sn><md>### What pE Is
+</md></sn><sn><md>### What pH Is
+
+**pH = −log [H⁺]**
+
+It expresses the **proton (H⁺) activity** of a solution, in exactly the same way pE expresses electron activity. It tells you how "proton-rich" or "proton-poor" the environment is.
+
+---
+
+#### Why Low pH = Acidic (Same Logic as pE)
+
+**Step 1: pH is the negative log of proton concentration.**
+- Low pH → **high** [H⁺] (many protons available)
+- High pH → **low** [H⁺] (few protons available)
+
+**Step 2: What an acidic environment does.**
+An acid *donates* protons. A solution crowded with H⁺ (low pH) pushes protons onto other substances, **protonating** them. For example, at low pH, OH⁻ becomes H₂O, CO₃²⁻ becomes HCO₃⁻ and then H₂CO₃, and NH₃ becomes NH₄⁺.
+
+```
+low pH = high H⁺ in solution -&gt; donate H⁺ -&gt; substance
+high pH = low H⁺ in solution  &lt;-  accept H⁺ &lt;- substance
+```
+
+**Step 3: The reverse for basic environments.**
+A solution short of protons (high pH) has a strong appetite for them, so it **pulls H⁺ away** from dissolved substances (deprotonation). For example, NH₄⁺ becomes NH₃, and H₂S becomes HS⁻ and then S²⁻.
+
+---
+
+#### Side-by-Side Comparison with pE
+
+| | pH | pE |
+|---|---|---|
+| Particle measured | H⁺ (proton) | e⁻ (electron) |
+| Definition | −log [H⁺] | −log [e⁻] |
+| Reaction type | Acid-base (proton transfer) | Redox (electron transfer) |
+| Low value | H⁺-rich → **acidic** (donates protons) | e⁻-rich → **reducing** (donates electrons) |
+| High value | H⁺-poor → **basic** (accepts protons) | e⁻-poor → **oxidizing** (accepts electrons) |
+| Neutral/typical reference | pH 7 | pE ≈ 0 to 13 depending on system |
+
+**The pattern:** a low value means the particle is abundant, so the solution *gives* it. A high value means the particle is scarce, so the solution *takes* it.
+
+---
+
+#### Quick Reference for pH
+
+| pH | [H⁺] | Environment | Example |
+|---|---|---|---|
+| 0-3 | Very high | Strongly acidic | Stomach acid, acid mine drainage |
+| 4-6 | High | Weakly acidic | Rainwater, bog water |
+| 7 | 10⁻⁷ M | Neutral | Pure water at 25 °C |
+| 8-10 | Low | Basic | Seawater, soda lakes |
+| 11-14 | Very low | Strongly basic | Bleach, lime |
+
+---
+
+#### How pH and pE Work Together
+
+Many redox reactions involve both H⁺ and e⁻, which is why the two are linked:
+
+**Ox + m H⁺ + n e⁻ ⇌ Red**
+
+If pH rises (less H⁺), the reaction shifts left unless pE drops to compensate. This is the reason pE-pH diagrams slope downward, and why the same element can be stable in different forms depending on **both** the acidity and the redox condition.</md></sn><sn><md>### What pE Is
 
 **pE = −log [e⁻]** {.text-center}
 
@@ -230,59 +290,4 @@ So **high pE behaves for electrons the way low pH behaves for protons in reverse
 
 #### Why oxygen gives high pE
 
-O₂ is a strong electron acceptor (O₂ + 4H⁺ + 4e⁻ → 2H₂O). Where O₂ is abundant, it keeps removing electrons from the system, holding [e⁻] very low and pE high (about 12-13 at pH 7 in air-equilibrated water).</md></sn><sn><md>### What pH Is
-
-**pH = −log [H⁺]**
-
-It expresses the **proton (H⁺) activity** of a solution, in exactly the same way pE expresses electron activity. It tells you how "proton-rich" or "proton-poor" the environment is.
-
----
-
-#### Why Low pH = Acidic (Same Logic as pE)
-
-**Step 1: pH is the negative log of proton concentration.**
-- Low pH → **high** [H⁺] (many protons available)
-- High pH → **low** [H⁺] (few protons available)
-
-**Step 2: What an acidic environment does.**
-An acid *donates* protons. A solution crowded with H⁺ (low pH) pushes protons onto other substances, **protonating** them. For example, at low pH, OH⁻ becomes H₂O, CO₃²⁻ becomes HCO₃⁻ and then H₂CO₃, and NH₃ becomes NH₄⁺.
-
-**Step 3: The reverse for basic environments.**
-A solution short of protons (high pH) has a strong appetite for them, so it **pulls H⁺ away** from dissolved substances (deprotonation). For example, NH₄⁺ becomes NH₃, and H₂S becomes HS⁻ and then S²⁻.
-
----
-
-#### Side-by-Side Comparison with pE
-
-| | pH | pE |
-|---|---|---|
-| Particle measured | H⁺ (proton) | e⁻ (electron) |
-| Definition | −log [H⁺] | −log [e⁻] |
-| Reaction type | Acid-base (proton transfer) | Redox (electron transfer) |
-| Low value | H⁺-rich → **acidic** (donates protons) | e⁻-rich → **reducing** (donates electrons) |
-| High value | H⁺-poor → **basic** (accepts protons) | e⁻-poor → **oxidizing** (accepts electrons) |
-| Neutral/typical reference | pH 7 | pE ≈ 0 to 13 depending on system |
-
-**The pattern:** a low value means the particle is abundant, so the solution *gives* it. A high value means the particle is scarce, so the solution *takes* it.
-
----
-
-#### Quick Reference for pH
-
-| pH | [H⁺] | Environment | Example |
-|---|---|---|---|
-| 0-3 | Very high | Strongly acidic | Stomach acid, acid mine drainage |
-| 4-6 | High | Weakly acidic | Rainwater, bog water |
-| 7 | 10⁻⁷ M | Neutral | Pure water at 25 °C |
-| 8-10 | Low | Basic | Seawater, soda lakes |
-| 11-14 | Very low | Strongly basic | Bleach, lime |
-
----
-
-#### How pH and pE Work Together
-
-Many redox reactions involve both H⁺ and e⁻, which is why the two are linked:
-
-**Ox + m H⁺ + n e⁻ ⇌ Red**
-
-If pH rises (less H⁺), the reaction shifts left unless pE drops to compensate. This is the reason pE-pH diagrams slope downward, and why the same element can be stable in different forms depending on **both** the acidity and the redox condition.</md></sn>
+O₂ is a strong electron acceptor (O₂ + 4H⁺ + 4e⁻ → 2H₂O). Where O₂ is abundant, it keeps removing electrons from the system, holding [e⁻] very low and pE high (about 12-13 at pH 7 in air-equilibrated water).</md></sn>
