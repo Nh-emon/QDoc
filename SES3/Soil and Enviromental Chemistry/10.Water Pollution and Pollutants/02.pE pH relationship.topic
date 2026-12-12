@@ -4,7 +4,7 @@
     <tags>#02.pe ph relationship</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 12 2026 06:51:33 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 12 2026 07:17:38 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-nHodBAI1Cz</id>
     <duration></duration>
   </config>
@@ -181,4 +181,53 @@ Such diagrams are useful for predicting whether an element will exist predominan
 * At constant species activities, the pE–pH relationship is linear.
 * pE–pH relationships are important for understanding **soil redox conditions, waterlogged soils, nutrient availability, and oxidation–reduction sequences**.
 * **pE–pH diagrams** show the stability of chemical species under different redox and acidity conditions.
-</md></sn>
+</md></sn><sn><md>### What pE Is
+
+**pE = −log [e⁻]** {.text-center}
+
+It is a way of expressing the **electron activity** of a solution, just like pH expresses proton (H⁺) activity. It is a measure of how "electron-rich" or "electron-poor" the environment is.
+
+It is connected to the electrode potential (Eh) by:
+**pE = Eh / 0.059** (at 25 °C, Eh in volts)
+
+---
+
+#### **Why High pE = Oxidizing**
+
+The key is the minus sign in the logarithm.
+
+**Step 1: pE is the negative log of electron concentration.**
+- High pE → **low** [e⁻] (few electrons available)
+- Low pE → **high** [e⁻] (many electrons available)
+
+**Step 2: Think about what an oxidizing environment does.**
+Oxidation means *losing* electrons. A substance can only lose electrons if something nearby is willing to take them. An environment with very few free electrons (high pE) has a strong "appetite" for electrons, so it **pulls electrons away** from dissolved substances. That is oxidation.
+
+**Step 3: The reverse for reducing environments.**
+An environment crowded with electrons (low pE) pushes them onto other substances, **reducing** them.
+
+---
+
+#### Simple analogy
+
+Think of pH:
+- High pH → few H⁺ → the solution takes H⁺ from others (basic)
+- High pE → few e⁻ → the solution takes e⁻ from others (oxidizing)
+
+So **high pE behaves for electrons the way low pH behaves for protons in reverse: scarcity creates a pull**. A system short of electrons grabs them.
+
+---
+
+#### Quick reference
+
+| pE | [e⁻] | Environment | Example |
+|---|---|---|---|
+| High (about +8 to +13) | Low | Oxidizing | Aerated river water |
+| Around 0 | Medium | Moderately reducing | Some groundwater |
+| Low (negative) | High | Reducing | Anoxic sediment, swamp |
+
+---
+
+#### Why oxygen gives high pE
+
+O₂ is a strong electron acceptor (O₂ + 4H⁺ + 4e⁻ → 2H₂O). Where O₂ is abundant, it keeps removing electrons from the system, holding [e⁻] very low and pE high (about 12-13 at pH 7 in air-equilibrated water).</md></sn>
