@@ -22,7 +22,7 @@ Ion held on
     <tags>#01.soil buffering mechanism</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 12 2026 16:28:33 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 12 2026 18:26:28 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-4sD3gywew0</id>
     <duration></duration>
   </config>
@@ -278,7 +278,13 @@ where ΔB is the amount of acid or base added (cmol(+)/kg or mmol/kg) and ΔpH i
 
 **6. Silicate weathering (slow, all ranges)**
 - Weathering of primary minerals consumes H⁺ and releases base cations, but the rate is too slow to buffer short-term changes. It is important over geologic timescales.
-</md></sn><sn><md>### Summary table
+
++++ read more
+এতে pH কেন বাড়ে (অ্যাসিড কমে)?
+- H⁺ কমে যায়, কারণ খনিজ তা শুষে নিয়েছে।
+- তার বদলে দ্রবণে এল K⁺, Ca²⁺ ইত্যাদি, যা অম্লীয় নয়।
+- ফলে মাটির অম্লতা কমে, অর্থাৎ অ্যাসিড নিষ্ক্রিয় হলো।
++++</md></sn><sn><md>### Summary table
 
 | pH range | Dominant buffer | Reaction type |
 |---|---|---|
