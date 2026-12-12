@@ -4,7 +4,7 @@
     <tags>#02.pe ph relationship</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 12 2026 08:38:35 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Dec 12 2026 09:13:07 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-nHodBAI1Cz</id>
     <duration></duration>
   </config>
@@ -147,20 +147,8 @@ This connects directly with the sequence of redox reactions in soils.
 ### pE–pH Diagram
 
 A **pE–pH diagram** (also called a **Pourbaix diagram**) shows the stability of different chemical species under different combinations of pH and redox conditions.
+[view](https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Pourbaix_Diagram_of_Iron.svg/500px-Pourbaix_Diagram_of_Iron.svg.png)
 
-```text
-             Increasing pE
-                 ↑
-                 |
-    Oxidizing    |       Fe³⁺
-    conditions   |----------------
-                 |       Fe²⁺
-                 |
-                 |----------------
-    Reducing     |       Mn²⁺
-    conditions   |
-                 +----------------------→ Increasing pH
-```
 
 Such diagrams are useful for predicting whether an element will exist predominantly in an **oxidized or reduced form**.
 
