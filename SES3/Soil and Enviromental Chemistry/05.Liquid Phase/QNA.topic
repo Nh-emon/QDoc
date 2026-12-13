@@ -1,10 +1,17 @@
 
-  <sn></sn>
+  <sn><md>### QNA
+
+| Question | Marks |
+|---|---|
+| Soil solution is in dynamic equilibrium with the solid and gaseous phases | 5 |
+| Factors affecting nutrient uptake by plants from soil solution | 5 |
+| Importance of soil solution for soil formation and plant growth | 5 |
+| Short note: Salt movement | 5 |</md></sn>
   <config>
     <tags>#qna</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 21:20:05 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 21:20:36 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-AAIUfhuM5u</id>
     <duration></duration>
   </config>
