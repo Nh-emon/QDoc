@@ -8,7 +8,7 @@
     <tags>#01.dynamic equilibrium of soil solution</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 21:55:45 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 22:30:58 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-6rnarZ53M8</id>
     <duration></duration>
   </config>
@@ -39,6 +39,8 @@ When both rates become equal, **dynamic equilibrium** is reached.
 | **Selectivity** | Some ions held more strongly (Al³⁺ &gt; Ca²⁺ &gt; K⁺ &gt; Na⁺) |
 | **pH-dependent** | H⁺ and Al³⁺ affect equilibrium |
 
++++ ...
+
 **Factors Affecting Equilibrium :**
 - **Concentration of ions** in solution
 - **Type of ion** (charge and size)
@@ -60,7 +62,9 @@ When both rates become equal, **dynamic equilibrium** is reached.
 When a plant absorbs K⁺ from soil solution, the concentration drops. To restore equilibrium, K⁺ held on clay exchange sites is released into solution. Similarly, adding lime (Ca²⁺) displaces Al³⁺ and H⁺ from exchange sites, raising pH.
 
 **Conclusion:**
-Dynamic equilibrium of soil solution is the **continuous reversible balance** between ions on exchange sites and in solution. It ensures **steady nutrient supply, prevents leaching, buffers soil pH, and controls pollutant mobility** — making it fundamental to soil fertility and environmental health.</md></sn><sn><md>### Concept
+Dynamic equilibrium of soil solution is the **continuous reversible balance** between ions on exchange sites and in solution. It ensures **steady nutrient supply, prevents leaching, buffers soil pH, and controls pollutant mobility** — making it fundamental to soil fertility and environmental health.
+
++++</md></sn><sn><md>### Concept
 
 +++ read in bengali
 
@@ -107,8 +111,6 @@ Dynamic equilibrium of soil solution is the **continuous reversible balance** be
 - **Cation exchange:** Nutrient cations (K⁺, Ca²⁺, Mg²⁺, NH₄⁺) are held on negatively charged clay and humus surfaces. They are released into the solution as ions are removed by plants or leaching:
   Clay-K⁺ + H⁺ (solution) ⇌ Clay-H⁺ + K⁺ (solution)
 - **Dissolution and precipitation:** Minerals dissolve into the solution, and ions precipitate back out when their concentration rises too high. For example, CaCO₃ + H₂CO₃ ⇌ Ca²⁺ + 2HCO₃⁻.
-- **Adsorption and desorption:** Anions such as phosphate (H₂PO₄⁻) are adsorbed on Fe/Al oxides and released again when solution concentration falls.
-- **Mineralization and immobilization:** Soil organic matter releases nutrients (N, P, S) into the solution. Microbes and plants take them back up.
 
 ---
 
