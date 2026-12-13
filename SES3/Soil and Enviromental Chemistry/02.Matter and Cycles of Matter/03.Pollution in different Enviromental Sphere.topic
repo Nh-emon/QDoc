@@ -1,10 +1,78 @@
 
-  <sn></sn>
+  <sn><md>### Pollution in Different Environmental Spheres
+
+**Pollution** is the introduction of harmful substances or energy into the environment, at levels that damage living organisms, ecosystems, or human health. The Earth's environment is divided into four interacting spheres: the **atmosphere**, **hydrosphere**, **lithosphere (geosphere/pedosphere)**, and **biosphere**. Pollution in one sphere usually moves into the others through the cycles of matter.
+
+Pollutants move between spheres. For example, SO₂ from the **atmosphere** returns as acid rain, which acidifies the **soil** and **water**, which in turn harms the **biosphere**. Fertilizer in **soil** leaches into **groundwater** and runs off into **rivers**, causing eutrophication.
+</md></sn>
   <config>
     <tags>#03.pollution in different enviromental sphere</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Sep 13 2026 14:12:34 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 08:12:13 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-0tG4VMYqCz</id>
     <duration></duration>
   </config>
+<sn><md>#### Atmospheric Pollution
+
+Air Pollution
+
+**Definition:** Presence of gases, particles, or vapours in the air at concentrations harmful to life and materials.
+**Sources:** Burning of fossil fuels, vehicles, industries, brick kilns, biomass burning, volcanic eruptions, and agricultural activities (NH₃, CH₄ from paddy fields and livestock).
+
+**Major pollutants**
+- **Gases:** CO, CO₂, SO₂, NOₓ, O₃, CH₄, NH₃, CFCs
+- **Particulate matter:** PM₂.₅, PM₁₀, dust, soot, fly ash
+- **Other:** Heavy metals (Pb), volatile organic compounds (VOCs)
+
+**Effects:** Acid rain, global warming, ozone layer depletion, smog, respiratory diseases, and damage to crops and buildings.
+
+**Key reactions**
+- SO₂ + ½O₂ + H₂O → H₂SO₄ (acid rain)
+- NO₂ + H₂O → HNO₃ (acid rain)
+</md></sn><sn><md>### Hydrospheric Pollution 
+
+Water Pollution
+**Definition:** Contamination of surface water (rivers, lakes, ponds, oceans) and groundwater, making it unfit for use.
+**Sources:** Domestic sewage, industrial effluent, agricultural runoff (fertilizers, pesticides), oil spills, mining, and arsenic from geogenic sources.
+
+**Major pollutants**
+- **Nutrients:** N and P, which cause eutrophication
+- **Heavy metals:** As, Pb, Cd, Hg
+- **Organic matter:** Raises BOD and COD
+- **Pathogens:** Bacteria, viruses
+- **Others:** Pesticides, oil, plastics, thermal pollution
+
+**Effects:** Eutrophication, oxygen depletion, fish kill, waterborne diseases, arsenicosis, and bioaccumulation in the food chain.
+</md></sn><sn><md>### Lithospheric Pollution 
+
+Soil/Geosphere Pollution
+
+**Definition:** Degradation of soil quality by the addition of unwanted chemical or biological substances.
+**Sources:** Excess fertilizers and pesticides, industrial and municipal waste, sewage sludge, mining and tannery waste, irrigation with contaminated water, plastics, and salt accumulation.
+
+**Major pollutants**
+- **Heavy metals:** Cd, Pb, Cr, As, Hg
+- **Agrochemicals:** Pesticide residues
+- **Organic pollutants:** Petroleum hydrocarbons, PAHs, PCBs
+- **Others:** Salts, plastics, radioactive materials
+
+**Effects:** Reduced fertility and microbial activity, salinity or acidity, crop contamination, groundwater pollution, and entry of toxins into the food chain.
+**Soil's role:** Soil acts as a *natural filter and buffer*, but its capacity is limited. Once exceeded, pollutants leach into groundwater or are taken up by plants.
+</md></sn><sn><md>### Biospheric Pollution
+
+**Definition:** Harmful effects of pollutants on living organisms and ecosystems.
+**Mechanisms**
+- **Bioaccumulation:** Build-up of a pollutant in an organism over time
+- **Biomagnification:** Increase in concentration along the food chain (e.g. DDT, Hg)
+**Effects:** Toxicity, genetic damage, reduced biodiversity, loss of habitat, and disease in humans and animals.
+</md></sn><sn><md>### Summary Table
+
+| Sphere | Main Sources | Key Pollutants | Major Effects |
+|---|---|---|---|
+| **Atmosphere** | Fuel burning, industry, vehicles | CO₂, SO₂, NOₓ, PM, CFCs | Acid rain, global warming, ozone depletion |
+| **Hydrosphere** | Sewage, effluent, runoff | N, P, heavy metals, pesticides, pathogens | Eutrophication, waterborne diseases |
+| **Lithosphere** | Agrochemicals, waste, mining | Heavy metals, pesticides, salts, plastics | Reduced fertility, food chain contamination |
+| **Biosphere** | Transfer from other spheres | All of the above | Bioaccumulation, biomagnification |
+
+</md></sn>
