@@ -32,7 +32,7 @@ Humus is the **dark, amorphous, colloidal organic matter** formed by the `decomp
     <tags>#01.classification of humus</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 19:24:31 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 19:25:20 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-INfcsVWau4</id>
     <duration></duration>
   </config>
@@ -89,7 +89,17 @@ TYPES OF HUMUS
 ```
 +++
 
-</md></sn><sn><md>#### Based on Origin / Formation
+</md></sn><sn><md>#### Based on Chemical Nature (Humic Substances)
+
+| Type | Description |
+|---|---|
+| **Fulvic acid** | Soluble in both acid and alkali; light yellow; low molecular weight; high oxygen; most mobile |
+| **Humic acid** | Soluble in alkali, insoluble in acid; dark brown; medium molecular weight; intermediate |
+| **Humin** | Insoluble in both acid and alkali; black; high molecular weight; most stable and inert |
+
+---
+
+#### Based on Origin / Formation
 
 | Type | Description |
 |---|---|
@@ -97,13 +107,7 @@ TYPES OF HUMUS
 | **Mull humus** | Formed in neutral to alkaline, well-drained soils; well-mixed with mineral soil; high microbial activity; e.g., deciduous forest soils |
 | **Moder humus** | Intermediate between Mor and Mull; moderate decomposition; e.g., grassland soils |
 
-#### Based on Chemical Nature (Humic Substances)
-
-| Type | Description |
-|---|---|
-| **Fulvic acid** | Soluble in both acid and alkali; light yellow; low molecular weight; high oxygen; most mobile |
-| **Humic acid** | Soluble in alkali, insoluble in acid; dark brown; medium molecular weight; intermediate |
-| **Humin** | Insoluble in both acid and alkali; black; high molecular weight; most stable and inert |
+---
 
 #### Based on Decomposition Stage
 
