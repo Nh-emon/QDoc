@@ -32,11 +32,21 @@ Humus is the **dark, amorphous, colloidal organic matter** formed by the **decom
     <tags>#01.classification of humus</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Sep 14 2026 22:29:05 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 18:54:44 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-INfcsVWau4</id>
     <duration></duration>
   </config>
-<sn><md>### Classification of Humus {.text-center}
+<sn><md>### Humus Fractionation
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/04.Humus/assets/humus_fractionation_flowchart.png)
+
+The three fractions are defined by their solubility in alkali and acid.
+
+- **Humin:** the dark, high-molecular-weight residue that stays insoluble at all pH values. It is tightly bound to soil minerals and is the most resistant fraction.
+- **Humic acid:** soluble in alkali but precipitates at about pH 1–2. It has a dark brown color, a medium molecular weight, and is rich in aromatic groups.
+- **Fulvic acid:** stays dissolved at all pH values. It is lighter yellow-brown, has a lower molecular weight, and is richer in oxygen-containing acidic groups.
+
+</md></sn><sn><md>### Classification of Humus {.text-center}
 
 ![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/04.Humus/assets/types_of_humus.jpeg)
 
@@ -95,4 +105,4 @@ TYPES OF HUMUS
 In **Mull humus** (deciduous forests), earthworms mix humus with mineral soil, creating fertile, well-structured soil. In **Mor humus** (coniferous forests), acidic conditions slow decomposition, forming a thick raw humus layer.
 
 **Conclusion:**
-Humus is the **stable, colloidal organic matter** formed by decomposition. It is classified into **Mor, Moder, and Mull** (based on origin) and **fulvic acid, humic acid, and humin** (based on solubility). Humus is essential for soil fertility, structure, and nutrient retention.</md></sn>
+Humus is the **stable, colloidal organic matter** formed by decomposition. It is classified into **Mor, Moder, and Mull** (based on origin) and **fulvic acid, humic acid, and humin** (based on solubility). Humus is essential for soil fertility, structure, and nutrient retention.</md></sn><sn></sn>
