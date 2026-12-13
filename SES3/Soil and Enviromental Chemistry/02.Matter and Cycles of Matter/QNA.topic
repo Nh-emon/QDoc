@@ -15,7 +15,126 @@
     <tags>#qna</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 07:27:06 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 08:22:46 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-ebb3B14c6E</id>
     <duration></duration>
   </config>
+<sn><md>#### Nutrient Loss from Soil with Geochemical Reactions
+
++++ show
+
+**Definition:** Nutrient loss is the removal of plant nutrients from the root zone, or their conversion into forms plants cannot use. It happens through leaching, gaseous loss, runoff and erosion, chemical fixation and crop removal.
+
+1. Leaching loss
+Nutrients dissolve in percolating water and move below the root zone.
+
+- **Nitrate (NO₃⁻):** Ammonium is first nitrified. The resulting nitrate is an anion, so negatively charged colloids do not hold it and it leaches easily.
+  - NH₄⁺ + 2O₂ → NO₃⁻ + 2H⁺ + H₂O
+- **Basic cations (Ca²⁺, Mg²⁺, K⁺):** H⁺ replaces them on the exchange complex, and they are leached away with HCO₃⁻.
+  - Ca-clay + 2H⁺ ⇌ H-clay + Ca²⁺
+  - CaCO₃ + H₂CO₃ → Ca²⁺ + 2HCO₃⁻
+- **Sulphate (SO₄²⁻)** and **borate** are also leached easily.
+
+---
+
+2. Gaseous loss
+- **Denitrification** (waterlogged, anaerobic soils): nitrate is reduced to gas.
+  - NO₃⁻ → NO₂⁻ → NO → N₂O → N₂↑
+  - 2NO₃⁻ + 10e⁻ + 12H⁺ → N₂ + 6H₂O
+- **Ammonia volatilization** (alkaline soils, surface-applied urea):
+  - CO(NH₂)₂ + 2H₂O → (NH₄)₂CO₃ → 2NH₃↑ + CO₂ + H₂O
+  - NH₄⁺ + OH⁻ → NH₃↑ + H₂O
+
+---
+
+3.Chemical fixation (loss of availability)
+- **Phosphorus** in acidic soils reacts with Fe³⁺ and Al³⁺:
+  - H₂PO₄⁻ + Al³⁺ + 2H₂O → Al(OH)₂H₂PO₄↓ + 2H⁺
+- **Phosphorus** in alkaline or calcareous soils reacts with Ca²⁺:
+  - 3Ca²⁺ + 2HPO₄²⁻ → Ca₃(PO₄)₂↓ + 2H⁺
+- **Potassium** is trapped between the layers of 2:1 clays (illite), so it is no longer exchangeable.
+
+---
+
+4. Runoff and erosion
+Surface water and wind carry away topsoil, which holds most of the organic matter and nutrients.
+
+5. Crop removal
+Harvested crops take up nutrients, and they are lost from the soil if not replaced.
+
+---
+
+**Summary Table**
+
+| Nutrient | Main loss pathway | Key reaction |
+|---|---|---|
+| N | Leaching, denitrification, volatilization | NO₃⁻ → N₂; NH₄⁺ → NH₃ |
+| P | Fixation | H₂PO₄⁻ + Al³⁺ → Al-phosphate↓ |
+| K | Leaching, fixation | K⁺ trapped in 2:1 clay |
+| Ca, Mg | Leaching | Ca-clay + 2H⁺ → H-clay + Ca²⁺ |
+| S | Leaching | SO₄²⁻ moves with water |
+
++++</md></sn><sn><md>#### Biological Nitrogen Fixation
+
++++ show
+
+**Definition:** BNF is the conversion of inert atmospheric nitrogen (N₂) into ammonia (NH₃/NH₄⁺) by living microorganisms, using the enzyme **nitrogenase**. The atmosphere is about 78% N₂, but plants cannot use it directly because of the strong triple bond (N≡N) with a bond energy of about 940 kJ/mol. BNF supplies roughly 60-70% of the nitrogen fixed naturally on Earth.
+
+Overall chemical reaction
+
+**N₂ + 8H⁺ + 8e⁻ + 16ATP → 2NH₃ + H₂ + 16ADP + 16Pi**
+
+- The ammonia formed is then converted to NH₄⁺ in the cell: NH₃ + H⁺ → NH₄⁺
+- Each N₂ molecule consumes 16 ATP, so fixation is energy-expensive.
+- The organism assimilates NH₄⁺ into amino acids through the **GS-GOGAT** pathway:
+  - Glutamate + NH₄⁺ + ATP → Glutamine (glutamine synthetase)
+  - Glutamine + α-ketoglutarate → 2 Glutamate (GOGAT)
+
+Nitrogenase enzyme complex
+1. **Fe-protein (dinitrogenase reductase):** Contains Fe-S clusters. It receives electrons from ferredoxin and uses ATP to pass them on.
+2. **MoFe-protein (dinitrogenase):** Contains Mo, Fe and S. It binds N₂ and reduces it to NH₃.
+
+Alternative nitrogenases use V or Fe in place of Mo.
+
+**Conditions required:**
+- Nitrogenase is **extremely sensitive to oxygen**, so organisms need anaerobic or micro-aerobic conditions.
+- Legume nodules contain **leghaemoglobin**, which keeps O₂ low around the enzyme. It is a pink pigment that gives active nodules their colour.
+- Mo, Fe, Co and P must be available.
+- Heterocysts in cyanobacteria protect the enzyme from O₂ with thick walls.
+
+Types of BNF and microorganisms
+
+| Type | Organism | Host or habitat | Examples |
+|---|---|---|---|
+| **1. Symbiotic** | *Rhizobium*, *Bradyrhizobium*, *Azorhizobium* | Legume root nodules | *Rhizobium leguminosarum* (pea, lentil), *Bradyrhizobium japonicum* (soybean) |
+| | *Frankia* (actinomycete) | Root nodules of non-legumes | Alder, *Casuarina* |
+| | *Anabaena azollae* | Water fern *Azolla* | Rice fields |
+| **2. Associative symbiotic** | *Azospirillum* | Roots of cereals (rice, maize, wheat) | *Azospirillum brasilense* |
+| **3. Free-living (asymbiotic)** | Aerobic: *Azotobacter*, *Beijerinckia* | Soil | Fix 10-20 kg N/ha/year |
+| | Anaerobic: *Clostridium* | Soil | |
+| | Cyanobacteria: *Nostoc*, *Anabaena*, *Aulosira* | Flooded rice fields | Fix 20-30 kg N/ha |
+
+Mechanism of symbiotic fixation (Rhizobium-legume)
+1. The root releases **flavonoids**, which attract *Rhizobium*.
+2. The bacteria release **Nod factors** and cause **root hair curling**.
+3. An **infection thread** forms, and the bacteria enter the root cortex.
+4. The bacteria become **bacteroids** inside nodule cells and the nodule develops.
+5. Bacteroids fix N₂ using the plant's carbohydrates, and the plant takes up the NH₄⁺.
+
+Factors affecting BNF
+- **Soil pH:** Best at pH 6.5-7.5. Acidity reduces nodulation.
+- **Mineral N:** High nitrate in soil inhibits fixation.
+- **Oxygen**, **temperature** (optimum 25-30°C) and **moisture**
+- **Nutrients:** Mo, Fe, P, Co and Ca are needed.
+- **Host-strain compatibility** and **soil salinity**
+
+Importance
+- Replaces costly nitrogen fertilizer, as legumes can leave 20-200 kg N/ha in the soil.
+- It is eco-friendly and avoids nitrate leaching and N₂O emission from fertilizer.
+- It improves soil fertility and organic matter, and it is the basis of crop rotation and biofertilizers (*Rhizobium*, *Azotobacter*, BGA).
+
+Place in the nitrogen cycle
+N₂ (atmosphere) → **BNF** → NH₄⁺ → nitrification (NO₂⁻ → NO₃⁻) → plant uptake. Denitrification returns N₂ to the atmosphere.
+
+
++++</md></sn>
