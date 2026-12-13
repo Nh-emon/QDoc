@@ -1,10 +1,23 @@
 
-  <sn></sn>
+  <sn><md>### Biogeochemical Cycle
+
+A **biogeochemical cycle** is the natural pathway by which *chemical elements and compounds* (C, N, P, S, water, etc.) move between the living (**bio**) and non-living (**geo**: atmosphere, hydrosphere, lithosphere) parts of the Earth, undergoing chemical (**chemical**) transformations on the way. 
+
+Matter is `not created or destroyed`; it is `continuously recycled between reservoirs` (pools) and exchanged through processes such as photosynthesis, respiration, decomposition, weathering, and precipitation.
+
+---
+
+**Types**
+- **Gaseous cycles:** the main reservoir is the atmosphere or hydrosphere (carbon, nitrogen, oxygen, water).
+- **Sedimentary cycles:** the main reservoir is the lithosphere/earth's crust (phosphorus, sulphur, calcium, potassium).
+
+Based on the driving force, these cycles are also grouped as **endogenic** and **exogenic** cycles.
+</md></sn>
   <config>
     <tags>#01.biogeochemical cycle</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 07:37:07 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 07:38:32 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-qO6nIjaVGv</id>
     <duration></duration>
   </config>
