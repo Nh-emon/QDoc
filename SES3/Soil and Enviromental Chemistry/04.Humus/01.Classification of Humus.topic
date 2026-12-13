@@ -32,7 +32,7 @@ Humus is the **dark, amorphous, colloidal organic matter** formed by the **decom
     <tags>#01.classification of humus</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 18:54:44 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 19:03:48 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-INfcsVWau4</id>
     <duration></duration>
   </config>
@@ -46,7 +46,18 @@ The three fractions are defined by their solubility in alkali and acid.
 - **Humic acid:** soluble in alkali but precipitates at about pH 1–2. It has a dark brown color, a medium molecular weight, and is rich in aromatic groups.
 - **Fulvic acid:** stays dissolved at all pH values. It is lighter yellow-brown, has a lower molecular weight, and is richer in oxygen-containing acidic groups.
 
-</md></sn><sn><md>### Classification of Humus {.text-center}
++++ diff
+
+| Property | Fulvic acid | Humic acid | Humin |
+|---|---|---|---|
+| Color | Yellow to yellow-brown | Dark brown | Black |
+| Molecular weight | Lowest | Intermediate | Highest |
+| Carbon content | About 40-50% | About 50-60% | Highest, often also high in mineral content |
+| Oxygen content | Highest | Intermediate | Lowest of the three |
+| Acidic group content | Highest | Intermediate | Lowest |
+| Solubility | Soluble at all pH | Soluble in alkali only | Insoluble |
+
++++</md></sn><sn><md>### Classification of Humus {.text-center}
 
 ![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/04.Humus/assets/types_of_humus.jpeg)
 
@@ -105,4 +116,103 @@ TYPES OF HUMUS
 In **Mull humus** (deciduous forests), earthworms mix humus with mineral soil, creating fertile, well-structured soil. In **Mor humus** (coniferous forests), acidic conditions slow decomposition, forming a thick raw humus layer.
 
 **Conclusion:**
-Humus is the **stable, colloidal organic matter** formed by decomposition. It is classified into **Mor, Moder, and Mull** (based on origin) and **fulvic acid, humic acid, and humin** (based on solubility). Humus is essential for soil fertility, structure, and nutrient retention.</md></sn><sn></sn>
+Humus is the **stable, colloidal organic matter** formed by decomposition. It is classified into **Mor, Moder, and Mull** (based on origin) and **fulvic acid, humic acid, and humin** (based on solubility). Humus is essential for soil fertility, structure, and nutrient retention.</md></sn><sn><md>### Chemical properties of humus
+
+**Elemental composition**
+
+Humus is mostly carbon, oxygen, hydrogen, nitrogen and sulfur. Typical ranges for humic substances (dry, ash-free basis):
+
+| Element | Approximate range |
+|---|---|
+| Carbon | 40-60% |
+| Oxygen | 30-50% |
+| Hydrogen | 4-7% |
+| Nitrogen | 2-6% |
+| Sulfur | 0-2% |
+
+Humus has a C:N ratio of roughly 10:1 to 12:1, much lower than fresh plant litter (often 40:1 or higher). This is why humus acts as a nitrogen store, releasing it slowly as it mineralises.
+
+**Functional groups**
+
+The reactive behavior of humus comes from the groups attached to its aromatic and aliphatic backbone:
+
+- **Carboxyl (-COOH):** the main source of acidity and negative charge, with pKa around 3-5.
+- **Phenolic hydroxyl (-OH):** weaker acid groups that ionise at higher pH (pKa about 9-10).
+- **Alcoholic hydroxyl, carbonyl (C=O), quinone and methoxyl groups:** these contribute to hydrogen bonding and to redox activity.
+- **Amine and amide groups:** these hold part of the nitrogen.
+
+### Key properties
+
+- **Charge:** Humus carries a net negative charge that depends on pH. As pH rises, the acidic groups lose protons and the charge increases.
+- **Cation exchange capacity (CEC):** Very high, typically about 150-300 cmol(+)/kg of humus, several times that of most clay minerals. It holds Ca²⁺, Mg²⁺, K⁺ and NH₄⁺ against leaching.
+- **Buffering:** Its weak acid groups resist changes in soil pH over a wide range.
+- **Chelation:** Humus forms stable complexes with metal ions such as Fe, Cu, Zn and Mn, which can keep them available to plants and can also reduce the mobility of toxic metals.
+- **Water retention:** It can hold several times its own weight in water, which improves soil moisture storage.
+- **Adsorption of organic compounds:** Its hydrophobic regions bind pesticides and other organic pollutants.
+- **Redox activity:** Quinone groups can accept and donate electrons, so humus takes part in redox reactions and influences the cycling of iron and some contaminants.
+- **Colloidal nature:** Humus behaves as a colloid, with a large surface area and the ability to stay dispersed or flocculate with polyvalent cations like calcium.
+- **Resistance to decomposition:** Its complex, irregular structure and its association with minerals make it decompose very slowly.
+</md></sn><sn><md>### Modern concept of humus formation
+
+**The old idea:** Plant remains are broken down, and the pieces join together to form big, new, tough "humus molecules."
+**The modern idea:** Humus is not a special new substance. It is plant and microbial remains that survive in soil because they are **protected**, not because they are tough.
+
+**How it forms, in 4 steps**
+
+1. **Plants add material.** Dead leaves, roots and root secretions go into the soil.
+2. **Microbes eat it.** Bacteria and fungi break it down. Some carbon is released as CO₂, and some is used to build more microbes.
+3. **Microbes leave remains.** When microbes die, their bodies (called necromass) and their waste products become small pieces of organic matter.
+4. **Soil protects the pieces.** The pieces stick to clay and mineral surfaces or get trapped inside soil clumps (aggregates). Microbes can no longer reach them, so they last for decades or centuries.
+
+**Key takeaways**
+
+- Humus is mostly **microbial remains stuck to minerals**.
+- It lasts because of **protection**, not because the material is hard to digest.
+- Humic acid, fulvic acid and humin are labels created by the lab extraction method. They are not necessarily separate substances in real soil.
+
++++ read more
+
+# হিউমাস গঠনের ধারণা (সহজ ভাষায়)
+
+## পুরনো ধারণা (বিংশ শতাব্দী)
+
+আগে বিজ্ঞানীরা মনে করতেন, গাছের অবশিষ্টাংশ পচে যাওয়ার পর তার ভাঙা অংশগুলো একসঙ্গে জুড়ে নতুন, বড় ও টেকসই "হিউমিক অণু" তৈরি করে। এ নিয়ে তিনটি প্রধান তত্ত্ব ছিল:
+
+- **লিগনিন-প্রোটিন তত্ত্ব (ওয়াকসম্যান):** আংশিক ভাঙা লিগনিন প্রোটিনের সঙ্গে বিক্রিয়া করে হিউমিক পদার্থ তৈরি করে।
+- **পলিফেনল তত্ত্ব (ফ্লাইগ, কোনোনোভা):** অণুজীব লিগনিনকে ভেঙে ফেনল ও কুইনোন বানায়, যা অ্যামিনো যৌগের সঙ্গে জুড়ে বড় অণু তৈরি করে।
+- **শর্করা-অ্যামিন তত্ত্ব (মেইলার্ড):** শর্করা ও অ্যামিনো অ্যাসিড মিলে বাদামি, নাইট্রোজেনযুক্ত পলিমার তৈরি করে।
+
+এই ধারণাগুলো মূলত ক্ষার-অ্যাসিড নিষ্কাশন পদ্ধতির ওপর নির্ভরশীল ছিল। ধরে নেওয়া হয়েছিল, এই পদ্ধতিতে আলাদা আলাদা আসল যৌগ পাওয়া যায়।
+
+## আধুনিক ধারণা
+
+প্রায় ২০০০ সালের পর NMR, সিনক্রোট্রন স্পেকট্রোস্কোপি ও উচ্চ-ক্ষমতার ভর স্পেকট্রোমেট্রির মতো উন্নত যন্ত্র দিয়ে পরীক্ষা করে পুরনো তত্ত্বের ভবিষ্যদ্বাণী করা বড় ও টেকসই "হিউমিক পলিমার" পাওয়া যায়নি। বর্তমান ধারণার চারটি মূল কথা:
+
+1. **মাটির জৈব পদার্থ একটি ধারাবাহিক বর্ণালি।** মাটির জৈব পদার্থ হলো গাছ ও অণুজীবের নানা পর্যায়ে ভাঙা যৌগের সমষ্টি, যার বেশিরভাগই ছোট অণু ও টুকরো। এগুলো মাটিতে টিকে থাকে খনিজের সঙ্গে যুক্ত থাকা ও ভৌত সুরক্ষার কারণে, নিজে থেকে পচনরোধী বলে নয়।
+2. **টিকে থাকা মাটি-ব্যবস্থার বৈশিষ্ট্য।** জৈব পদার্থ তখনই টেকে, যখন অণুজীব তার নাগাল পায় না বা তা ব্যবহার করতে পারে না। এটি নির্ভর করে খনিজের পৃষ্ঠ, মাটির দানা-গুচ্ছ (অ্যাগ্রিগেট), আর্দ্রতা, তাপমাত্রা, অক্সিজেন ও অণুজীব সমাজের ওপর। অণুর গঠন এখানে প্রধান ভূমিকা রাখে না।
+3. **অণুজীবই কেন্দ্রে।** সহজে পচনযোগ্য উদ্ভিদ-উপাদান অণুজীব দক্ষভাবে ব্যবহার করে। তাদের অবশিষ্টাংশ, বিশেষ করে মৃত অণুজীব-কোষ (নেক্রোমাস) ও অণুজীবের নিঃসৃত পদার্থ, খনিজের সঙ্গে আটকে গিয়ে স্থিতিশীল কার্বনের বড় অংশ গঠন করে। এ কারণে এখন অণুজীবের কার্বন-দক্ষতা ও "মাইক্রোবিয়াল কার্বন পাম্প"-এর দিকে বেশি নজর দেওয়া হচ্ছে।
+4. **দুটি প্রধান ভাণ্ডার।**
+   - **কণাময় জৈব পদার্থ (POM):** তুলনামূলক তাজা উদ্ভিদ-টুকরো, যা দ্রুত বদলে যায়।
+   - **খনিজ-সংযুক্ত জৈব পদার্থ (MAOM):** খনিজের পৃষ্ঠে আটকে থাকা ছোট অণু, যা ধীরে ধীরে বদলায় এবং দীর্ঘস্থায়ী কার্বনের বড় অংশ ধরে রাখে।
+
+## হিউমিক পদার্থের ক্ষেত্রে এর অর্থ কী
+
+অনেক মৃত্তিকাবিজ্ঞানী এখন মনে করেন, হিউমিক অ্যাসিড, ফালভিক অ্যাসিড ও হিউমিন আসলে নিষ্কাশন পদ্ধতির ফল, অক্ষত মাটির আলাদা উপাদান নয়। ক্ষার দিয়ে নিষ্কাশন করলে জৈব পদার্থের গঠনও বদলে যেতে পারে। তাই কেউ কেউ মাটি বর্ণনায় এই শব্দগুলো এড়িয়ে চলার পক্ষে। তবে কৃষি, পানি পরিশোধন ও পরিবেশ রসায়নে এগুলো এখনও ব্যবহারিক শ্রেণিবিভাগ হিসেবে চালু আছে।
+
+## ব্যবহারিক তাৎপর্য
+
+- অণুজীবের দক্ষ ব্যবহার এবং খনিজ দ্বারা স্থিতিশীলকরণ বাড়িয়ে মাটিতে কার্বন সঞ্চয় বাড়ানো যায়, যেমন মাটির খনিজ, অ্যাগ্রিগেট ও উদ্ভিদ-উপাদান ব্যবস্থাপনার মাধ্যমে।
+- যে মাটিতে কাদা (ক্লে) বা সক্রিয় লোহা ও অ্যালুমিনিয়াম খনিজ বেশি, সেখানে সাধারণত বেশি কার্বন স্থিতিশীল থাকে।
+- উষ্ণতা বৃদ্ধি, চাষাবাদ (টিলেজ) ও আর্দ্রতার পরিবর্তন সুরক্ষা ভেঙে দিয়ে সঞ্চিত কার্বন নির্গত করতে পারে, এমনকি জৈব পদার্থের রাসায়নিক গঠন একই থাকলেও।
+
+এটি একটি চলমান গবেষণার ক্ষেত্র, এবং স্থিতিশীল কার্বনে মৃত অণুজীব-কোষের সঠিক অংশ কত, এর মতো কিছু বিষয় নিয়ে এখনও বিতর্ক আছে।
+
+---
+
+## আরও সহজ করে বললে
+
+- **আগে ভাবা হতো:** পচা গাছের টুকরো জোড়া লেগে নতুন শক্ত "হিউমাস অণু" তৈরি হয়।
+- **এখন জানা গেছে:** হিউমাস আলাদা কোনো বিশেষ পদার্থ নয়। এটি মূলত অণুজীবের অবশিষ্টাংশ, যা মাটির কণা ও খনিজের গায়ে আটকে সুরক্ষিত থাকে।
+- **টিকে থাকার কারণ:** অণুজীব নাগাল পায় না বলে, উপাদানটি শক্ত বলে নয়।
+
++++</md></sn>
