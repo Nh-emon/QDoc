@@ -1,12 +1,14 @@
 
   <sn><md>### Soil Volume Composition
 
-![img](https://www.grow-it-organically.com/images/soil-composition-lg.jpg)</md></sn>
+:::.col-12 .col-md-8 .col-lg-7
+![img](https://www.grow-it-organically.com/images/soil-composition-lg.jpg)
+:::</md></sn>
   <config>
     <tags>#01.dynamic equilibrium of soil solution</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Sep 15 2026 10:53:16 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 21:36:24 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-6rnarZ53M8</id>
     <duration></duration>
   </config>
@@ -58,4 +60,76 @@ When both rates become equal, **dynamic equilibrium** is reached.
 When a plant absorbs K⁺ from soil solution, the concentration drops. To restore equilibrium, K⁺ held on clay exchange sites is released into solution. Similarly, adding lime (Ca²⁺) displaces Al³⁺ and H⁺ from exchange sites, raising pH.
 
 **Conclusion:**
-Dynamic equilibrium of soil solution is the **continuous reversible balance** between ions on exchange sites and in solution. It ensures **steady nutrient supply, prevents leaching, buffers soil pH, and controls pollutant mobility** — making it fundamental to soil fertility and environmental health.</md></sn>
+Dynamic equilibrium of soil solution is the **continuous reversible balance** between ions on exchange sites and in solution. It ensures **steady nutrient supply, prevents leaching, buffers soil pH, and controls pollutant mobility** — making it fundamental to soil fertility and environmental health.</md></sn><sn><md>### Concept
+
++++ read in bengali
+
+### মাটির দ্রবণ ও গতিশীল ভারসাম্য
+
+**মাটির দ্রবণ কী?**
+মাটির কণার মাঝের ফাঁকা জায়গায় (ছিদ্রে) যে পানি থাকে এবং তাতে যেসব লবণ, পুষ্টি উপাদান ও গ্যাস গলে থাকে, তাকে **মাটির দ্রবণ** বলে। গাছ এই দ্রবণ থেকেই তার খাদ্য নেয়।
+
+**মাটির তিনটি অংশ**
+1. **কঠিন অংশ:** বালি, কাদা, খনিজ, জৈব পদার্থ
+2. **তরল অংশ:** মাটির দ্রবণ
+3. **বায়বীয় অংশ:** ছিদ্রের ভেতরের বাতাস (অক্সিজেন, কার্বন ডাই-অক্সাইড ইত্যাদি)
+
+**"গতিশীল ভারসাম্য" মানে কী?**
+এর মানে হলো, এই তিনটি অংশের মধ্যে সবসময় আদান-প্রদান চলছে, কিন্তু মোটের ওপর একটা সামঞ্জস্য বজায় থাকে।
+
+**সহজ উদাহরণ:** একটি ব্যাংক অ্যাকাউন্টের কথা ভাবুন। দ্রবণ হলো আপনার হাতের টাকা, আর কঠিন অংশ হলো ব্যাংকের জমানো সঞ্চয়। হাতের টাকা কমে গেলে ব্যাংক থেকে তুলে নেন, বেশি হলে আবার জমা রাখেন। এভাবে হাতের টাকা মোটামুটি ঠিক থাকে।
+
+**কঠিন অংশের সাথে আদান-প্রদান**
+- গাছ দ্রবণ থেকে পটাশিয়াম (K⁺) নিলে দ্রবণে তা কমে যায়। তখন মাটির কণায় আটকে থাকা পটাশিয়াম দ্রবণে ছেড়ে দেয়।
+- দ্রবণে কোনো লবণ বেশি হয়ে গেলে তা আবার কঠিন আকারে জমে যায়।
+- জৈব পদার্থ পচে নাইট্রোজেন, ফসফরাস ইত্যাদি দ্রবণে যোগ করে।
+
+**বায়ুর সাথে আদান-প্রদান**
+- শিকড় ও অণুজীব শ্বাস নেওয়ার সময় CO₂ ছাড়ে। এটি পানিতে গলে মৃদু অ্যাসিড তৈরি করে, যা খনিজ ভেঙে পুষ্টি ছাড়তে সাহায্য করে।
+- মাটির বাতাসের অক্সিজেন দ্রবণে গলে শিকড়ের কাজে লাগে।
+
+**কেন "গতিশীল"?**
+গাছের শোষণ, বৃষ্টি, সেচ, সার প্রয়োগ, তাপমাত্রার পরিবর্তন ইত্যাদির কারণে ভারসাম্য বারবার নড়ে যায়। কিন্তু মাটি নিজেই আবার নতুন ভারসাম্যে ফিরে আসে। তাই একে **স্থির নয়, গতিশীল** ভারসাম্য বলা হয়।
+
+**গুরুত্ব**
+- গাছ সবসময় পুষ্টি পায়।
+- মাটির অম্লতা (pH) হঠাৎ বদলায় না।
+- সার ও চুন কেন কাজ করে, তা বোঝা যায়।
+
+এক লাইনে
+**মাটির দ্রবণ হলো কঠিন ও বায়বীয় অংশের মাঝে মধ্যস্থতাকারী, যেখানে তিন অংশের মধ্যে সবসময় আদান-প্রদান হয়ে ভারসাম্য বজায় থাকে।**
+
++++</md></sn><sn><md>### Soil Solution in Dynamic Equilibrium with Solid and Gaseous Phases
+
+**Soil solution** is the water in soil pores containing dissolved ions, gases and organic compounds. It is the medium through which plants absorb nutrients. It is not static: it constantly exchanges material with the other two phases, and a change in one phase shifts the others until balance is restored.
+
+#### With the solid phase
+- **Cation exchange:** Nutrient cations (K⁺, Ca²⁺, Mg²⁺, NH₄⁺) are held on negatively charged clay and humus surfaces. They are released into the solution as ions are removed by plants or leaching:
+  Clay-K⁺ + H⁺ (solution) ⇌ Clay-H⁺ + K⁺ (solution)
+- **Dissolution and precipitation:** Minerals dissolve into the solution, and ions precipitate back out when their concentration rises too high. For example, CaCO₃ + H₂CO₃ ⇌ Ca²⁺ + 2HCO₃⁻.
+- **Adsorption and desorption:** Anions such as phosphate (H₂PO₄⁻) are adsorbed on Fe/Al oxides and released again when solution concentration falls.
+- **Mineralization and immobilization:** Soil organic matter releases nutrients (N, P, S) into the solution. Microbes and plants take them back up.
+
+---
+
+#### With the gaseous phase
+- **CO₂ exchange:** Root and microbial respiration produce CO₂, which dissolves in the soil solution to form carbonic acid, lowering pH and aiding mineral weathering:
+  CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻
+- **O₂ exchange:** O₂ from soil air dissolves in the solution and is used by roots and aerobic microbes. When it is depleted, anaerobic processes such as denitrification begin.
+- **Other gases:** N₂, NH₃, CH₄ and N₂O move between solution and soil air according to concentration and partial pressure (Henry's law).
+
+---
+
+#### Why it is "dynamic"
+- Equilibrium is continuously disturbed by plant uptake, leaching, rainfall, irrigation, fertilization, microbial activity, temperature and moisture changes.
+- Each disturbance shifts the equilibrium (Le Chatelier's principle) and the system readjusts. When roots remove K⁺ from the solution, the exchangeable and mineral K⁺ replenish it.
+
+---
+
+#### Significance
+- **Nutrient supply:** It maintains a steady supply of nutrients to plants.
+- **Buffering:** It buffers soil pH and ion concentration against sudden change.
+- **Soil fertility:** It explains the availability of nutrients and the effect of fertilizers and liming.
+- **Aeration:** It regulates oxygen and carbon dioxide balance in the root zone.
+
+**In short:** the soil solution acts as the intermediary between solid reserves and gaseous components, and its composition at any moment reflects a balance among all three phases.</md></sn>
