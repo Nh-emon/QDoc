@@ -1,10 +1,72 @@
 
-  <sn></sn>
+  <sn><md>### Exogenic Cycle
+
+The **exogenic cycle** (also called the *external* or *surface cycle*) is the `cycle of matter driven by solar energy and gravity`, operating at the **Earth's surface**: in the atmosphere, hydrosphere, biosphere, and the upper lithosphere. 
+
+It works over a much `shorter timescale` than the endogenic cycle (days to thousands of years, with some sedimentary parts taking millions).
+**Driving force:** Solar energy (which powers the water cycle, wind, and photosynthesis) and gravity (which moves water, ice, and sediments downhill).
+
+---
+
+**Main processes**
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/02.Matter%20and%20Cycles%20of%20Matter/assets/exogenic_cycle.jpeg)
+
+1. **Weathering:** breakdown of rocks in place by physical, chemical, and biological action, producing regolith and releasing nutrients.
+2. **Erosion:** removal of weathered material by water, wind, ice, and gravity.
+3. **Transportation:** movement of eroded material by rivers, wind, glaciers, and waves.
+4. **Deposition:** settling of sediments in lakes, floodplains, deltas, and oceans.
+5. **Lithification (diagenesis):** compaction and cementation of sediments into sedimentary rock.
+6. **Biological cycling:** uptake of elements by organisms, and their return through decomposition (photosynthesis, respiration, decay).
+
+**Simple sequence**
+```
+Rock → weathering → erosion → transport → deposition → lithification → sedimentary rock → (uplift by endogenic forces) → exposed again
+```
+---
+
+**Types of exogenic cycles**
+- **Hydrological (water) cycle:** evaporation, condensation, precipitation, runoff, infiltration
+- **Gaseous cycles:** carbon, nitrogen, and oxygen cycles
+- **Sedimentary cycles:** phosphorus, sulphur, calcium, potassium cycles
+
+---
+
+**Characteristics**
+- Driven by solar energy and gravity
+- Occurs at or near the surface
+- Relatively fast
+- Wears down and levels relief (the opposite of the endogenic cycle)
+- Involves living organisms
+- Forms sedimentary rocks and soils
+
+---
+
+**Importance for soil and environment**
+- Weathering of parent material is the starting point of **soil formation**.
+- Releases mineral nutrients (K, Ca, Mg, P) for plant uptake.
+- Redistributes materials, forming alluvial and loess soils.
+- Regulates climate through the carbon and water cycles.
+- Moves pollutants and nutrients between air, water, and soil, which links to nutrient loss and pollution.
+
+---
+
+**Endogenic vs Exogenic**
+
+| Feature | Endogenic | Exogenic |
+|---|---|---|
+| Energy source | Earth's internal heat | Solar energy and gravity |
+| Location | Deep crust and mantle | Earth's surface and atmosphere |
+| Main processes | Magmatism, volcanism, metamorphism, tectonics | Weathering, erosion, transport, deposition |
+| Speed | Very slow (millions of years) | Relatively faster |
+| Effect on relief | Builds (mountains, volcanoes) | Wears down and levels |
+| Main product | Igneous and metamorphic rocks | Sedimentary rocks and soils |
+| Role in soil | Forms parent material | Weathers parent material into soil |
+</md></sn>
   <config>
     <tags>#02.exogenic cycle</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 08:01:01 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 08:05:39 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-bFGS6GUslf</id>
     <duration></duration>
   </config>
