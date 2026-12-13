@@ -1,10 +1,41 @@
 
-  <sn></sn>
+  <sn><md>### Endogenic Cycle
+
+The **endogenic cycle** (also called the *internal* or *geological/deep-earth cycle*) is the `cycle of matter driven by energy from within the Earth`, mainly internal heat from ++radioactive decay++ and the original ++heat of the planet++. It operates over millions of years and works mostly in the **lithosphere and mantle**.
+
+**Driving force:** Earth's internal heat (geothermal energy).
+</md></sn>
   <config>
     <tags>#01.endogenic cycle</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 07:46:18 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 07:53:57 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-NSvPMxWWGI</id>
     <duration></duration>
   </config>
+<sn><md>### Main processes
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/02.Matter%20and%20Cycles%20of%20Matter/
+assets/endogenic_cycle.png)
+
+---
+
+1. **Magmatism:** `melting of rock` to form magma, which rises and cools as igneous rock (intrusive, such as granite, and extrusive, such as basalt).
+2. **Volcanism:** `eruption` of lava, ash, and gases (CO₂, SO₂, H₂S, water vapour) onto the surface.
+3. **Metamorphism:** `change of existing rocks` by heat and pressure into metamorphic rocks (e.g. shale → slate → schist; limestone → marble).
+4. **Tectonic movement:** `plate movement`, folding, faulting, and uplift, which build mountains and move crust.
+5. **Subduction and recycling:** `crust sinks into the mantle`, melts, and returns to the surface as new magma.
+
+**Simple sequence**
+Magma → cools → igneous rock → heat and pressure → metamorphic rock → melts → magma
+</md></sn><sn><md>### Characteristics
+- Very slow (millions of years)
+- Driven by internal energy, not sunlight
+- Builds relief (mountains, volcanoes, ocean basins)
+- Forms primary minerals and rocks, the parent material of soil
+</md></sn><sn><md>### Importance for soil and environment
+- Produces the **parent material** (igneous and metamorphic rocks) from which soils form.
+- Supplies the primary minerals (feldspar, mica, quartz) that later weather to release nutrients.
+- Volcanic eruptions return CO₂ and sulphur gases to the atmosphere and add fertile ash to soils.
+- It creates the landforms on which the exogenic cycle then acts.
+</md></sn>
