@@ -1,10 +1,292 @@
 
-  <sn></sn>
+  <sn><md><pre class="d-none data no-print">+++ read in bengali
+
+# জৈব পদার্থ (Organic Matter, OM)
+
+## সংজ্ঞা (২ নম্বর)
+
+**মাটির জৈব পদার্থ (OM)** হলো মাটির সম্পূর্ণ জৈব অংশ। এর মধ্যে আছে:
+- জীবিত জীব (উদ্ভিদের মূল, অণুজীব, মাটির প্রাণী)
+- বিভিন্ন পর্যায়ে পচনরত মৃত উদ্ভিদ ও প্রাণীর অবশিষ্টাংশ
+- স্থিতিশীল, আকারহীন, গাঢ় রঙের কলয়েডীয় পদার্থ, যাকে **হিউমাস (humus)** বলে
+
+খনিজ মাটিতে ওজনের হিসাবে জৈব পদার্থ মাত্র ২-৫%। তবুও এটি মাটির গঠন (structure), পুষ্টি সরবরাহ, পানি ধারণক্ষমতা এবং CEC-কে প্রবলভাবে প্রভাবিত করে।
+
+---
+
+## কোনোনোভা ও ফ্লেইগের ধারণা (৬ নম্বর)
+
+### কোনোনোভার ধারণা (রুশ মতবাদ)
+
+কোনোনোভার মতে হিউমাস গঠন একটি **জৈব-রাসায়নিক ও অণুজীবীয় প্রক্রিয়া**। এতে উদ্ভিদ অবশিষ্টাংশ ভেঙে যায় এবং ভাঙা পদার্থগুলো থেকে নতুন, স্থিতিশীল হিউমিক পদার্থ সংশ্লেষিত হয়। মূল বিষয়গুলো:
+
+১. **উদ্ভিদ অবশিষ্টাংশ** (সেলুলোজ, হেমিসেলুলোজ, লিগনিন, প্রোটিন, লিপিড) প্রথমে অণুজীবের দ্বারা সরল পদার্থে (শর্করা, অ্যামিনো অ্যাসিড, ফেনল, জৈব অ্যাসিড) ভাঙে।
+
+২. এই সরল পদার্থগুলো অণুজীবের এনজাইমের মাধ্যমে **ঘনীভূত (condensed) ও পলিমারাইজড** হয়ে হিউমিক অ্যাসিড, ফালভিক অ্যাসিড ও হিউমিন তৈরি করে। একে **"সুগার-অ্যামিন কনডেনসেশন"** (Maillard-ধরনের) পথ বলে: বিজারক শর্করা + অ্যামিনো যৌগ → বাদামী নাইট্রোজেনযুক্ত পলিমার।
+
+৩. **লিগনিন** আংশিক রূপান্তরিত হয়ে অ্যারোমেটিক গঠন-উপাদানের উৎস হিসেবে কাজ করে।
+
+৪. হিউমাস গঠনে সহায়ক পরিবেশ: ভালো বায়ুচলাচল, মাঝারি আর্দ্রতা, নিরপেক্ষ pH এবং ক্ষার (Ca²⁺)-এর উপস্থিতি, যা হিউমিক যৌগকে স্থিতিশীল করে।
+
+৫. হিউমাসকে **বিশেষ ধরনের, গাঢ় রঙের, নাইট্রোজেনযুক্ত যৌগ** হিসেবে ধরা হয়, যা মূল উদ্ভিদ উপাদান থেকে আলাদা।
+
+### ফ্লেইগের ধারণা (জার্মান মতবাদ)
+
+ফ্লেইগ জোর দিয়েছেন **পলিফেনল (কুইনোন) তত্ত্বের** ওপর:
+
+১. অণুজীব **লিগনিনকে** ভেঙে **ফেনলিক একক** (যেমন ভ্যানিলিন, সিরিঞ্জালডিহাইড, ফেরুলিক অ্যাসিড) তৈরি করে।
+
+২. **পলিফেনল অক্সিডেজ** এনজাইম এই ফেনলগুলোকে জারিত করে **কুইনোনে** পরিণত করে।
+
+৩. কুইনোনগুলো **অ্যামিনো অ্যাসিড/পেপটাইডের** সঙ্গে বিক্রিয়া করে এবং নিজেরাও ঘনীভূত হয়ে উচ্চ আণবিক ওজনের গাঢ় রঙের **হিউমিক পলিমার** গঠন করে।
+
+৪. লিগনিন ছাড়াও অণুজীব (যেমন ছত্রাক) দ্বারা সংশ্লেষিত ফেনলও এতে অবদান রাখে।
+
+৫. সুতরাং হিউমিক পদার্থ **লিগনিন-জাত ও অণুজীব-জাত ফেনল** থেকে গঠিত হয়, এবং কুইনোন-অ্যামিনো অ্যাসিড বিক্রিয়ার মাধ্যমে নাইট্রোজেন যুক্ত হয়।
+
+### সম্মিলিত দৃষ্টিভঙ্গি
+
+দুজনেই একমত যে হিউমাস অণুজীবের কার্যকলাপে পচনজাত পদার্থ থেকে **নতুনভাবে সংশ্লেষিত** হয়; এটি শুধু পরিবর্তিত উদ্ভিদ কলা নয়। পার্থক্য হলো মূল পূর্বসূরীতে:
+- **কোনোনোভা** জোর দেন সুগার-অ্যামিন কনডেনসেশনের ওপর (লিগনিন সহায়ক উৎস)।
+- **ফ্লেইগ** জোর দেন লিগনিন/পলিফেনল থেকে প্রাপ্ত কুইনোনের ওপর।
+
+---
+
+## সীমাবদ্ধতা (Limitations)
+
+১. **হিউমাস কোনো একক নির্দিষ্ট যৌগ নয়।** তত্ত্বগুলো ধরে নেয় হিউমিক পদার্থ একরূপ ও সংজ্ঞায়িত, কিন্তু বাস্তবে এগুলো বহুরূপী (heterogeneous), এদের নির্দিষ্ট গঠন বা আণবিক ওজন নেই।
+
+২. **কার্যকরী সংজ্ঞার সমস্যা।** হিউমিক অ্যাসিড, ফালভিক অ্যাসিড ও হিউমিন আলাদা করা হয় ক্ষার নিষ্কাশনের মাধ্যমে, যা নিজেই পদার্থকে পরিবর্তন করতে বা কৃত্রিম ফল (artefact) তৈরি করতে পারে। ধারণাগুলো এই প্রশ্নযুক্ত পৃথকীকরণের ওপর নির্ভরশীল।
+
+৩. **সরাসরি প্রমাণের অভাব।** পথগুলো মূলত পরীক্ষাগারের মডেল বিক্রিয়া থেকে প্রস্তাবিত; প্রকৃত মাটির পরিবেশে তা নিশ্চিতভাবে প্রমাণিত নয়।
+
+৪. **সুগার-অ্যামিন কনডেনসেশন ধীর ও সীমিত।** স্বাভাবিক মাটির তাপমাত্রা, pH এবং বিক্রিয়কের কম ঘনত্বে এই বিক্রিয়া কম ঘটে, তাই বাস্তবে এটি প্রধান পথ নাও হতে পারে।
+
+৫. **একটি মাত্র পূর্বসূরীর ওপর অতিরিক্ত জোর।** কোনোনোভা লিগনিনের ভূমিকা কম গুরুত্ব দেন, আর ফ্লেইগ কার্বোহাইড্রেট ও অণুজীবজাত পদার্থের ভূমিকা কম গুরুত্ব দেন। কোনোটিই দুই উৎসের অবদান পুরোপুরি ব্যাখ্যা করে না।
+
+৬. **ভৌত সুরক্ষা ও খনিজের সঙ্গে মিথস্ক্রিয়ার ভূমিকা উপেক্ষিত।** কাদা-জৈব জটিল যৌগ (clay-organic complex) ও অ্যাগ্রিগেটের ভেতরে আবদ্ধ হওয়া এখন OM স্থিতিশীলতার মূল কারণ হিসেবে বিবেচিত।
+
+৭. **আধুনিক দৃষ্টিভঙ্গি "হিউমিফিকেশন" ধারণাকেই প্রশ্ন করে।** নতুন গবেষণা বলছে, স্থিতিশীল OM মূলত **অণুজীব-জাত বা আংশিক পচা উদ্ভিদ পদার্থ**, যা ভৌত বা রাসায়নিকভাবে পচন থেকে সুরক্ষিত থাকে। নতুনভাবে পলিমারাইজড বিশেষ "হিউমিক" বৃহদাণু হিসেবে এর অস্তিত্বের ধারণা এখন প্রশ্নবিদ্ধ।
+
++++</pre><temp><dl>
+<h1>জৈব পদার্থ (Organic Matter, OM)</h1>
+<h2>সংজ্ঞা (২ নম্বর)</h2>
+<p><strong>মাটির জৈব পদার্থ (OM)</strong> হলো মাটির সম্পূর্ণ জৈব অংশ। এর মধ্যে আছে:</p>
+<ul>
+<li>জীবিত জীব (উদ্ভিদের মূল, অণুজীব, মাটির প্রাণী)</li>
+<li>বিভিন্ন পর্যায়ে পচনরত মৃত উদ্ভিদ ও প্রাণীর অবশিষ্টাংশ</li>
+<li>স্থিতিশীল, আকারহীন, গাঢ় রঙের কলয়েডীয় পদার্থ, যাকে <strong>হিউমাস (humus)</strong> বলে</li>
+</ul>
+<p>খনিজ মাটিতে ওজনের হিসাবে জৈব পদার্থ মাত্র ২-৫%। তবুও এটি মাটির গঠন (structure), পুষ্টি সরবরাহ, পানি ধারণক্ষমতা এবং CEC-কে প্রবলভাবে প্রভাবিত করে।</p>
+<hr>
+<h2>কোনোনোভা ও ফ্লেইগের ধারণা (৬ নম্বর)</h2>
+<h3>কোনোনোভার ধারণা (রুশ মতবাদ)</h3>
+<p>কোনোনোভার মতে হিউমাস গঠন একটি <strong>জৈব-রাসায়নিক ও অণুজীবীয় প্রক্রিয়া</strong>। এতে উদ্ভিদ অবশিষ্টাংশ ভেঙে যায় এবং ভাঙা পদার্থগুলো থেকে নতুন, স্থিতিশীল হিউমিক পদার্থ সংশ্লেষিত হয়। মূল বিষয়গুলো:</p>
+<p>১. <strong>উদ্ভিদ অবশিষ্টাংশ</strong> (সেলুলোজ, হেমিসেলুলোজ, লিগনিন, প্রোটিন, লিপিড) প্রথমে অণুজীবের দ্বারা সরল পদার্থে (শর্করা, অ্যামিনো অ্যাসিড, ফেনল, জৈব অ্যাসিড) ভাঙে।</p>
+<p>২. এই সরল পদার্থগুলো অণুজীবের এনজাইমের মাধ্যমে <strong>ঘনীভূত (condensed) ও পলিমারাইজড</strong> হয়ে হিউমিক অ্যাসিড, ফালভিক অ্যাসিড ও হিউমিন তৈরি করে। একে <strong>"সুগার-অ্যামিন কনডেনসেশন"</strong> (Maillard-ধরনের) পথ বলে: বিজারক শর্করা + অ্যামিনো যৌগ → বাদামী নাইট্রোজেনযুক্ত পলিমার।</p>
+<p>৩. <strong>লিগনিন</strong> আংশিক রূপান্তরিত হয়ে অ্যারোমেটিক গঠন-উপাদানের উৎস হিসেবে কাজ করে।</p>
+<p>৪. হিউমাস গঠনে সহায়ক পরিবেশ: ভালো বায়ুচলাচল, মাঝারি আর্দ্রতা, নিরপেক্ষ pH এবং ক্ষার (Ca²⁺)-এর উপস্থিতি, যা হিউমিক যৌগকে স্থিতিশীল করে।</p>
+<p>৫. হিউমাসকে <strong>বিশেষ ধরনের, গাঢ় রঙের, নাইট্রোজেনযুক্ত যৌগ</strong> হিসেবে ধরা হয়, যা মূল উদ্ভিদ উপাদান থেকে আলাদা।</p>
+<h3>ফ্লেইগের ধারণা (জার্মান মতবাদ)</h3>
+<p>ফ্লেইগ জোর দিয়েছেন <strong>পলিফেনল (কুইনোন) তত্ত্বের</strong> ওপর:</p>
+<p>১. অণুজীব <strong>লিগনিনকে</strong> ভেঙে <strong>ফেনলিক একক</strong> (যেমন ভ্যানিলিন, সিরিঞ্জালডিহাইড, ফেরুলিক অ্যাসিড) তৈরি করে।</p>
+<p>২. <strong>পলিফেনল অক্সিডেজ</strong> এনজাইম এই ফেনলগুলোকে জারিত করে <strong>কুইনোনে</strong> পরিণত করে।</p>
+<p>৩. কুইনোনগুলো <strong>অ্যামিনো অ্যাসিড/পেপটাইডের</strong> সঙ্গে বিক্রিয়া করে এবং নিজেরাও ঘনীভূত হয়ে উচ্চ আণবিক ওজনের গাঢ় রঙের <strong>হিউমিক পলিমার</strong> গঠন করে।</p>
+<p>৪. লিগনিন ছাড়াও অণুজীব (যেমন ছত্রাক) দ্বারা সংশ্লেষিত ফেনলও এতে অবদান রাখে।</p>
+<p>৫. সুতরাং হিউমিক পদার্থ <strong>লিগনিন-জাত ও অণুজীব-জাত ফেনল</strong> থেকে গঠিত হয়, এবং কুইনোন-অ্যামিনো অ্যাসিড বিক্রিয়ার মাধ্যমে নাইট্রোজেন যুক্ত হয়।</p>
+<h3>সম্মিলিত দৃষ্টিভঙ্গি</h3>
+<p>দুজনেই একমত যে হিউমাস অণুজীবের কার্যকলাপে পচনজাত পদার্থ থেকে <strong>নতুনভাবে সংশ্লেষিত</strong> হয়; এটি শুধু পরিবর্তিত উদ্ভিদ কলা নয়। পার্থক্য হলো মূল পূর্বসূরীতে:</p>
+<ul>
+<li><strong>কোনোনোভা</strong> জোর দেন সুগার-অ্যামিন কনডেনসেশনের ওপর (লিগনিন সহায়ক উৎস)।</li>
+<li><strong>ফ্লেইগ</strong> জোর দেন লিগনিন/পলিফেনল থেকে প্রাপ্ত কুইনোনের ওপর।</li>
+</ul>
+<hr>
+<h2>সীমাবদ্ধতা (Limitations)</h2>
+<p>১. <strong>হিউমাস কোনো একক নির্দিষ্ট যৌগ নয়।</strong> তত্ত্বগুলো ধরে নেয় হিউমিক পদার্থ একরূপ ও সংজ্ঞায়িত, কিন্তু বাস্তবে এগুলো বহুরূপী (heterogeneous), এদের নির্দিষ্ট গঠন বা আণবিক ওজন নেই।</p>
+<p>২. <strong>কার্যকরী সংজ্ঞার সমস্যা।</strong> হিউমিক অ্যাসিড, ফালভিক অ্যাসিড ও হিউমিন আলাদা করা হয় ক্ষার নিষ্কাশনের মাধ্যমে, যা নিজেই পদার্থকে পরিবর্তন করতে বা কৃত্রিম ফল (artefact) তৈরি করতে পারে। ধারণাগুলো এই প্রশ্নযুক্ত পৃথকীকরণের ওপর নির্ভরশীল।</p>
+<p>৩. <strong>সরাসরি প্রমাণের অভাব।</strong> পথগুলো মূলত পরীক্ষাগারের মডেল বিক্রিয়া থেকে প্রস্তাবিত; প্রকৃত মাটির পরিবেশে তা নিশ্চিতভাবে প্রমাণিত নয়।</p>
+<p>৪. <strong>সুগার-অ্যামিন কনডেনসেশন ধীর ও সীমিত।</strong> স্বাভাবিক মাটির তাপমাত্রা, pH এবং বিক্রিয়কের কম ঘনত্বে এই বিক্রিয়া কম ঘটে, তাই বাস্তবে এটি প্রধান পথ নাও হতে পারে।</p>
+<p>৫. <strong>একটি মাত্র পূর্বসূরীর ওপর অতিরিক্ত জোর।</strong> কোনোনোভা লিগনিনের ভূমিকা কম গুরুত্ব দেন, আর ফ্লেইগ কার্বোহাইড্রেট ও অণুজীবজাত পদার্থের ভূমিকা কম গুরুত্ব দেন। কোনোটিই দুই উৎসের অবদান পুরোপুরি ব্যাখ্যা করে না।</p>
+<p>৬. <strong>ভৌত সুরক্ষা ও খনিজের সঙ্গে মিথস্ক্রিয়ার ভূমিকা উপেক্ষিত।</strong> কাদা-জৈব জটিল যৌগ (clay-organic complex) ও অ্যাগ্রিগেটের ভেতরে আবদ্ধ হওয়া এখন OM স্থিতিশীলতার মূল কারণ হিসেবে বিবেচিত।</p>
+<p>৭. <strong>আধুনিক দৃষ্টিভঙ্গি "হিউমিফিকেশন" ধারণাকেই প্রশ্ন করে।</strong> নতুন গবেষণা বলছে, স্থিতিশীল OM মূলত <strong>অণুজীব-জাত বা আংশিক পচা উদ্ভিদ পদার্থ</strong>, যা ভৌত বা রাসায়নিকভাবে পচন থেকে সুরক্ষিত থাকে। নতুনভাবে পলিমারাইজড বিশেষ "হিউমিক" বৃহদাণু হিসেবে এর অস্তিত্বের ধারণা এখন প্রশ্নবিদ্ধ।</p>
+</dl>
+</temp>++ read in bengali
+
+# জৈব পদার্থ (Organic Matter, OM)
+
+## সংজ্ঞা (২ নম্বর)
+
+**মাটির জৈব পদার্থ (OM)** হলো মাটির সম্পূর্ণ জৈব অংশ। এর মধ্যে আছে:
+- জীবিত জীব (উদ্ভিদের মূল, অণুজীব, মাটির প্রাণী)
+- বিভিন্ন পর্যায়ে পচনরত মৃত উদ্ভিদ ও প্রাণীর অবশিষ্টাংশ
+- স্থিতিশীল, আকারহীন, গাঢ় রঙের কলয়েডীয় পদার্থ, যাকে **হিউমাস (humus)** বলে
+
+খনিজ মাটিতে ওজনের হিসাবে জৈব পদার্থ মাত্র ২-৫%। তবুও এটি মাটির গঠন (structure), পুষ্টি সরবরাহ, পানি ধারণক্ষমতা এবং CEC-কে প্রবলভাবে প্রভাবিত করে।
+
+---
+
+## কোনোনোভা ও ফ্লেইগের ধারণা (৬ নম্বর)
+
+### কোনোনোভার ধারণা (রুশ মতবাদ)
+
+কোনোনোভার মতে হিউমাস গঠন একটি **জৈব-রাসায়নিক ও অণুজীবীয় প্রক্রিয়া**। এতে উদ্ভিদ অবশিষ্টাংশ ভেঙে যায় এবং ভাঙা পদার্থগুলো থেকে নতুন, স্থিতিশীল হিউমিক পদার্থ সংশ্লেষিত হয়। মূল বিষয়গুলো:
+
+১. **উদ্ভিদ অবশিষ্টাংশ** (সেলুলোজ, হেমিসেলুলোজ, লিগনিন, প্রোটিন, লিপিড) প্রথমে অণুজীবের দ্বারা সরল পদার্থে (শর্করা, অ্যামিনো অ্যাসিড, ফেনল, জৈব অ্যাসিড) ভাঙে।
+
+২. এই সরল পদার্থগুলো অণুজীবের এনজাইমের মাধ্যমে **ঘনীভূত (condensed) ও পলিমারাইজড** হয়ে হিউমিক অ্যাসিড, ফালভিক অ্যাসিড ও হিউমিন তৈরি করে। একে **"সুগার-অ্যামিন কনডেনসেশন"** (Maillard-ধরনের) পথ বলে: বিজারক শর্করা + অ্যামিনো যৌগ → বাদামী নাইট্রোজেনযুক্ত পলিমার।
+
+৩. **লিগনিন** আংশিক রূপান্তরিত হয়ে অ্যারোমেটিক গঠন-উপাদানের উৎস হিসেবে কাজ করে।
+
+৪. হিউমাস গঠনে সহায়ক পরিবেশ: ভালো বায়ুচলাচল, মাঝারি আর্দ্রতা, নিরপেক্ষ pH এবং ক্ষার (Ca²⁺)-এর উপস্থিতি, যা হিউমিক যৌগকে স্থিতিশীল করে।
+
+৫. হিউমাসকে **বিশেষ ধরনের, গাঢ় রঙের, নাইট্রোজেনযুক্ত যৌগ** হিসেবে ধরা হয়, যা মূল উদ্ভিদ উপাদান থেকে আলাদা।
+
+### ফ্লেইগের ধারণা (জার্মান মতবাদ)
+
+ফ্লেইগ জোর দিয়েছেন **পলিফেনল (কুইনোন) তত্ত্বের** ওপর:
+
+১. অণুজীব **লিগনিনকে** ভেঙে **ফেনলিক একক** (যেমন ভ্যানিলিন, সিরিঞ্জালডিহাইড, ফেরুলিক অ্যাসিড) তৈরি করে।
+
+২. **পলিফেনল অক্সিডেজ** এনজাইম এই ফেনলগুলোকে জারিত করে **কুইনোনে** পরিণত করে।
+
+৩. কুইনোনগুলো **অ্যামিনো অ্যাসিড/পেপটাইডের** সঙ্গে বিক্রিয়া করে এবং নিজেরাও ঘনীভূত হয়ে উচ্চ আণবিক ওজনের গাঢ় রঙের **হিউমিক পলিমার** গঠন করে।
+
+৪. লিগনিন ছাড়াও অণুজীব (যেমন ছত্রাক) দ্বারা সংশ্লেষিত ফেনলও এতে অবদান রাখে।
+
+৫. সুতরাং হিউমিক পদার্থ **লিগনিন-জাত ও অণুজীব-জাত ফেনল** থেকে গঠিত হয়, এবং কুইনোন-অ্যামিনো অ্যাসিড বিক্রিয়ার মাধ্যমে নাইট্রোজেন যুক্ত হয়।
+
+### সম্মিলিত দৃষ্টিভঙ্গি
+
+দুজনেই একমত যে হিউমাস অণুজীবের কার্যকলাপে পচনজাত পদার্থ থেকে **নতুনভাবে সংশ্লেষিত** হয়; এটি শুধু পরিবর্তিত উদ্ভিদ কলা নয়। পার্থক্য হলো মূল পূর্বসূরীতে:
+- **কোনোনোভা** জোর দেন সুগার-অ্যামিন কনডেনসেশনের ওপর (লিগনিন সহায়ক উৎস)।
+- **ফ্লেইগ** জোর দেন লিগনিন/পলিফেনল থেকে প্রাপ্ত কুইনোনের ওপর।
+
+---
+
+## সীমাবদ্ধতা (Limitations)
+
+১. **হিউমাস কোনো একক নির্দিষ্ট যৌগ নয়।** তত্ত্বগুলো ধরে নেয় হিউমিক পদার্থ একরূপ ও সংজ্ঞায়িত, কিন্তু বাস্তবে এগুলো বহুরূপী (heterogeneous), এদের নির্দিষ্ট গঠন বা আণবিক ওজন নেই।
+
+২. **কার্যকরী সংজ্ঞার সমস্যা।** হিউমিক অ্যাসিড, ফালভিক অ্যাসিড ও হিউমিন আলাদা করা হয় ক্ষার নিষ্কাশনের মাধ্যমে, যা নিজেই পদার্থকে পরিবর্তন করতে বা কৃত্রিম ফল (artefact) তৈরি করতে পারে। ধারণাগুলো এই প্রশ্নযুক্ত পৃথকীকরণের ওপর নির্ভরশীল।
+
+৩. **সরাসরি প্রমাণের অভাব।** পথগুলো মূলত পরীক্ষাগারের মডেল বিক্রিয়া থেকে প্রস্তাবিত; প্রকৃত মাটির পরিবেশে তা নিশ্চিতভাবে প্রমাণিত নয়।
+
+৪. **সুগার-অ্যামিন কনডেনসেশন ধীর ও সীমিত।** স্বাভাবিক মাটির তাপমাত্রা, pH এবং বিক্রিয়কের কম ঘনত্বে এই বিক্রিয়া কম ঘটে, তাই বাস্তবে এটি প্রধান পথ নাও হতে পারে।
+
+৫. **একটি মাত্র পূর্বসূরীর ওপর অতিরিক্ত জোর।** কোনোনোভা লিগনিনের ভূমিকা কম গুরুত্ব দেন, আর ফ্লেইগ কার্বোহাইড্রেট ও অণুজীবজাত পদার্থের ভূমিকা কম গুরুত্ব দেন। কোনোটিই দুই উৎসের অবদান পুরোপুরি ব্যাখ্যা করে না।
+
+৬. **ভৌত সুরক্ষা ও খনিজের সঙ্গে মিথস্ক্রিয়ার ভূমিকা উপেক্ষিত।** কাদা-জৈব জটিল যৌগ (clay-organic complex) ও অ্যাগ্রিগেটের ভেতরে আবদ্ধ হওয়া এখন OM স্থিতিশীলতার মূল কারণ হিসেবে বিবেচিত।
+
+৭. **আধুনিক দৃষ্টিভঙ্গি "হিউমিফিকেশন" ধারণাকেই প্রশ্ন করে।** নতুন গবেষণা বলছে, স্থিতিশীল OM মূলত **অণুজীব-জাত বা আংশিক পচা উদ্ভিদ পদার্থ**, যা ভৌত বা রাসায়নিকভাবে পচন থেকে সুরক্ষিত থাকে। নতুনভাবে পলিমারাইজড বিশেষ "হিউমিক" বৃহদাণু হিসেবে এর অস্তিত্বের ধারণা এখন প্রশ্নবিদ্ধ।
+
++++</md></sn>
   <config>
     <tags>#01.organic matter</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 12:33:36 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 13:08:50 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-3BXVWvGsXK</id>
     <duration></duration>
   </config>
+<sn><md>### Organic Matter
+
+**Soil organic matter (OM)** is the `total organic fraction` of the soil, consisting of 
+- living organisms (plant roots, microbes, fauna), 
+- dead plant and animal residues in various stages of decomposition, and 
+- the stable, amorphous, dark-coloured colloidal substance called **humus**. 
+
+It forms about 2-5% of mineral soils by weight but strongly influences soil structure, nutrient supply, water-holding capacity, and CEC.
+
+
+
+---
+
+#### Kononova's concept 
+
+Russian school
+
+Kononova viewed humus formation as a **biochemical, microbial process** in which plant residues are broken down and the products are resynthesized into new, stable humic substances. Its key points:
+
+1. **Plant residues** (cellulose, hemicellulose, lignin, proteins, lipids) are first decomposed by microorganisms into simple products (sugars, amino acids, phenols, organic acids).
+2. These products are **condensed and polymerised** by microbial enzymes into humic and fulvic acids and humin. This is the "**sugar-amine condensation**" (Maillard-type) route: reducing sugars + amino compounds → brown nitrogenous polymers.
+3. **Lignin** is partly modified and acts as a source of aromatic building blocks.
+4. Humus formation is favoured by good aeration, moderate moisture, neutral pH, and the presence of bases (Ca²⁺), which stabilise the humic compounds.
+5. Humus was regarded as **specific, dark-coloured, nitrogen-containing compounds** that are distinct from the original plant material.
+
+
+---
+
+#### Flaig's concept 
+
+German school
+
+Flaig emphasised the **polyphenol (quinone) theory**:
+
+1. **Lignin** is degraded by microbes into **phenolic units** (e.g., vanillin, syringaldehyde, ferulic acid).
+2. Phenols are oxidised by **polyphenol oxidases** to **quinones**.
+3. Quinones react with **amino acids/peptides** and condense with each other to form high-molecular-weight, dark-coloured **humic polymers**.
+4. Besides lignin, phenols from microbial synthesis (e.g., from fungi) also contribute.
+5. Humic substances are thus *formed from lignin-derived and microbial phenols*, with nitrogen incorporated through quinone-amino acid reactions.
+
+#### Combined view
+
+Both agree that humus is **newly synthesised** through microbial activity from decomposition products, rather than simply being altered plant tissue. They differ in the main precursor: Kononova stresses `sugar-amine` condensation (with lignin as a supporting source), whereas Flaig stresses `lignin/polyphenol-derived` quinones.
+
+---
+
+#### Limitations
+
+1. **Humus is not a single defined compound.** The theories assume uniform, definable "humic" products, but humic substances are heterogeneous and have no fixed structure or molecular weight.
+2. **Operational definition problem.** Humic acid, fulvic acid, and humin are separated by alkali extraction, which may itself alter or create artefacts. The concepts are based on this questionable fractionation.
+3. **Lack of direct evidence.** The pathways were largely proposed from laboratory model reactions; they have not been conclusively proved under natural soil conditions.
+4. **Sugar-amine condensation is slow and limited** under normal soil temperature, pH, and low reactant concentrations, so it may not be a major real-world route.
+5. **Over-emphasis on a single precursor.** Kononova underplays lignin, and Flaig underplays carbohydrates and microbial products. Neither fully accounts for contributions from both.
+6. **Ignores the role of physical protection and mineral interactions** (clay-organic complexes, aggregate occlusion), which are now seen as key to OM stabilisation.
+7. **Modern view challenges the "humification" concept itself.** Newer research suggests that stable OM is largely **microbial-derived or partially degraded plant material** physically or chemically protected from decomposition, rather than a distinct class of newly polymerised "humic" macromolecules.
+
+---
+
+#### Organic Matter Fractiotation
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/04.Humus/assets/om_fractionation_scheme.png)
+
+Soil OM is first divided into two groups.
+
+1. **Non-humic substances** are the identifiable, less stable compounds of known structure: carbohydrates, proteins and amino acids, fats, waxes, resins, and organic acids. Microbes decompose them readily.
+
+2. **Humic substances** are the stable, dark, amorphous, high-molecular-weight fraction. They are separated by **alkali extraction** (0.1 N NaOH) into three fractions:
+   - **Humin** is the part that stays insoluble in both alkali and acid. It is the most resistant and the most strongly bound to clay.
+   - **Humic acid (HA)** is soluble in alkali but precipitates when the extract is acidified to pH 1-2. It is dark brown to black, has a higher molecular weight, and contains more C and N.
+   - **Fulvic acid (FA)** is soluble in both alkali and acid, so it remains in solution after acidification. It is yellow to light brown, has a lower molecular weight, and has more oxygen and acidic groups (higher CEC).
+
+**Note:** Humic acid can be further divided. The part soluble in ethanol is **hymatomelanic acid**, and salting out with an electrolyte gives **brown** and **grey** humic acids. This is optional detail for the exam.
+
+---
+
+
+#### Functions of Organic Matter (OM)
+
+Functions in plant growth
+
+1. **Nutrient source.** OM is a storehouse of N, P, S and micronutrients. Mineralisation releases them in plant-available forms (NH₄⁺, NO₃⁻, H₂PO₄⁻, SO₄²⁻). About 95% of soil N and 20-70% of soil P occur in organic form.
+2. **High CEC.** Humus has a CEC of 150-300 cmol(+)/kg, much higher than clay. It holds Ca²⁺, Mg²⁺, K⁺ and NH₄⁺ against leaching and releases them slowly.
+3. **Chelation.** Humic and fulvic acids form soluble complexes with Fe, Zn, Cu and Mn. This keeps these micronutrients available, especially in neutral to alkaline soils, and reduces Al and heavy-metal toxicity.
+4. **Water supply.** OM can hold up to about 20 times its weight in water. It increases available water capacity, especially in sandy soils.
+5. **Growth-promoting substances.** Decomposition releases vitamins, amino acids, auxin- and gibberellin-like compounds. Humic substances stimulate root growth and nutrient uptake.
+6. **Buffering.** OM resists rapid changes in pH, which keeps the root environment stable.
+7. **Energy source for microbes.** OM feeds beneficial organisms such as N-fixers, mycorrhizae and decomposers. It also supports biological suppression of some soil-borne pathogens.
+8. **Other benefits.** OM releases CO₂ near the root zone, helps detoxify pesticides, and darkens the soil so it warms faster in spring.
+
+---
+
+Functions in soil development (physical and chemical)
+
+1. **Aggregation and structure.** Polysaccharides, fungal hyphae, roots and humus bind particles into stable crumbs. This improves porosity, aeration, infiltration and tilth.
+2. **Reduces compaction and crusting.** OM makes heavy clays more friable and less sticky, and it improves seedling emergence.
+3. **Erosion control.** Stable aggregates and surface residue resist raindrop impact and runoff.
+4. **Improves sandy soils.** OM binds loose particles and increases water and nutrient retention.
+5. **Soil temperature.** The dark colour absorbs more heat, and surface residues act as mulch that moderates temperature and reduces evaporation.
+6. **Horizon formation (pedogenesis).** Accumulation of OM forms the A horizon (e.g., the mollic and umbric epipedons). Organic acids drive weathering of minerals and the translocation of Fe, Al and clay.
+7. **Biological activity.** OM supports earthworms, fungi and bacteria. Their burrowing and mixing further improve structure.
+8. **Carbon sequestration.** Stable humus stores carbon in the soil, which helps offset atmospheric CO₂.
+</md></sn>
