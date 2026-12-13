@@ -1,10 +1,21 @@
 
-  <sn></sn>
+  <sn><md>### QNA
+
+| Question | Marks |
+|---|---|
+| What is a biogeochemical cycle? | 2 |
+| Differentiate endogenic and exogenic cycles | 2 |
+| Differentiate endogenic and exogenic cycles | 3 |
+| Short note: Exogenic and endogenic cycles | 5 |
+| Explain BNF with chemical reactions and microorganisms | 7 |
+| Nutrient loss from soil with geochemical reactions | 4 |
+
+</md></sn>
   <config>
     <tags>#qna</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sun Dec 13 2026 07:25:52 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sun Dec 13 2026 07:27:06 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-ebb3B14c6E</id>
     <duration></duration>
   </config>
