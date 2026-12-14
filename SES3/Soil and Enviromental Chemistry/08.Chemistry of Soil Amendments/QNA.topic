@@ -1,10 +1,25 @@
 
-  <sn></sn>
+  <sn><md>#### QNA
+
+| Question | Marks |
+|---|---|
+| What is a problem soil? | 2 |
+| What is a problem soil? | 3 |
+| Properties of problem soil | 3 |
+| Reclamation of problem soil | 6 |
+| Management of problem soil | 7 |
+| Measures to fix soil acidity | ~4 (shared with soil acidity) |
+| Define buffering capacity of soil | 2 |
+| Properties of saline, saline-sodic and sodic soils | 3.5 |
+| Reclamation of sodicity by physical, chemical and biological methods | 4.5 |
+| Determine the lime requirement of a problem soil | 3 |
+| Composition of common liming materials | 2 |
+| What is CCE, and its significance | 4 (shared with CEC) |</md></sn>
   <config>
     <tags>#qna</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Dec 12 2026 15:01:27 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 17:56:06 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-yoAFvKcsWN</id>
     <duration></duration>
   </config>
