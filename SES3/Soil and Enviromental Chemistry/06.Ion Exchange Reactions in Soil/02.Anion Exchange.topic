@@ -4,7 +4,7 @@
     <tags>#02.anion exchange</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Sep 14 2026 12:20:09 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 09:29:25 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-wSE61mclUJ</id>
     <duration></duration>
   </config>
@@ -14,16 +14,17 @@
 Anion exchange is the reversible process in which negatively charged ions (anions) held on positively charged sites of soil particles are replaced by other anions from the soil solution.
 
 **Reaction:**
-
 $$
 \text{Soil} - \text{H}_2\text{PO}_4^- + \text{NO}_3^- \rightleftharpoons \text{Soil} - \text{NO}_3^- + \text{H}_2\text{PO}_4^-
 $$
 
 **Origin of Positive Charge:**
 - **Protonation of –OH groups** on clay edges and Fe/Al oxide surfaces at low pH:
+
 $$
 \text{Fe} - \text{OH} + \text{H}^+ \rightarrow \text{Fe} - \text{OH}_2^+
 $$
+
 - **Broken edges** of clay minerals
 - **Iron and aluminum oxides** (goethite, gibbsite) — main source in acidic soils
 - **Allophane** in volcanic ash soils
@@ -32,6 +33,7 @@ $$
 The total exchangeable anions a soil can hold. It is **much lower than CEC** in most soils because negative charge dominates. AEC increases at **low pH** and in **oxide-rich soils**.
 
 **Selectivity Series:**
+
 $$
 \text{OH}^- &gt; \text{H}_2\text{PO}_4^- &gt; \text{SO}_4^{2-} &gt; \text{Cl}^- &gt; \text{NO}_3^-
 $$
