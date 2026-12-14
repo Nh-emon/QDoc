@@ -20,7 +20,40 @@ Iron and aluminum oxides (goethite, gibbsite) have –OH groups on their surface
     <tags>#04.origin of exchange properties</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Sep 14 2026 11:12:32 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 09:08:31 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-zq0hMQauzP</id>
     <duration></duration>
   </config>
+<sn><md>#### Ion exchange is a physico-chemical phenomenon
+
++++ bn
+
+**১. এটি "ভৌত" (Physical) কেন?**
+- আয়নগুলোকে রেজিনের ভেতরে **ছড়িয়ে পড়তে (diffusion)** হয় — এটি একটি ভৌত প্রক্রিয়া।
+- আয়নগুলো **বৈদ্যুতিক আকর্ষণে** (চার্জের টানে) ধরা থাকে — এটা ভৌত শক্তির মতো।
+- রেজিন ফুলে ওঠা বা সঙ্কুচিত হওয়া — এগুলো ভৌত পরিবর্তন।
+
+**২. এটি "রাসায়নিক" (Chemical) কেন?**
+- আয়ন বিনিময় **চার্জের হিসাব মেনে** হয় — একটি আয়ন গেলে সমান চার্জের আরেকটি আয়ন ঢোকে (যেমন ২টি Na⁺ এর বদলে ১টি Ca²⁺)।
+- রেজিন **কোন আয়নকে বেশি পছন্দ করে** তা নির্ভর করে আয়নের চার্জ ও আকারের উপর — এটি রাসায়নিক বৈশিষ্ট্য।
+- রেজিনের গায়ে থাকে বিশেষ **রাসায়নিক গ্রুপ** (যেমন –SO₃H, –COOH), যেখানে বিনিময় ঘটে।
+
+**৩. দুটো মিলেই "ভৌত-রাসায়নিক" (Physico-chemical):**
+- **গতি (rate)** নিয়ন্ত্রণ করে ভৌত ব্যাপার — আয়ন কত দ্রুত ভেতরে ঢুকছে (diffusion)।
+- **ভারসাম্য (equilibrium) ও পছন্দ (selectivity)** নিয়ন্ত্রণ করে রাসায়নিক ব্যাপার — কোন আয়ন কতটা ধরা পড়বে।
+
++++
+
+**1. Why is it "Physical"?**
+- Ions must **diffuse** into the pores of the resin, which is a physical process.
+- Ions are held on the resin by **electrostatic attraction** (the pull of charges), which behaves like a physical force.
+- The resin **swells or shrinks** as water enters or leaves, which is a physical change.
+
+**2. Why is it "Chemical"?**
+- Ion exchange follows **charge equivalence**: when one ion leaves, an ion of equal total charge enters (for example, 2 Na⁺ are exchanged for 1 Ca²⁺).
+- The resin's **preference for certain ions** (selectivity) depends on the charge and size of the ion, which is a chemical property.
+- The resin carries specific **chemical functional groups** (such as –SO₃H and –COOH) where the exchange takes place.
+
+**3. Together they make it "Physico-Chemical":**
+- The **rate** of the process is controlled by physical factors, that is, how fast ions diffuse into the resin.
+- The **equilibrium and selectivity** are controlled by chemical factors, that is, which ions are captured and to what extent.</md></sn>
