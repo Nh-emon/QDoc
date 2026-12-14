@@ -13,7 +13,7 @@ They fall into two main categories:
     <tags>#00.problem soil</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 18:26:28 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 18:28:49 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-e4dqcNdkUC</id>
     <duration></duration>
   </config>
@@ -171,4 +171,131 @@ Na-clay + CaSO₄ → Ca-clay + Na₂SO₄ (soluble, leached away)
 - Eroded/degraded soils: loss of topsoil, low organic matter and fertility.
 - Calcareous soils: high CaCO₃, causing nutrient fixation (P, Fe, Zn deficiency).
 - Sandy soils: low water-holding capacity and low fertility.
-</md></sn><sn></sn>
+</md></sn><sn><md>### Management of Problem Soils
+
+**Management** means the long-term, continuous practices used to keep problem soils productive and prevent the problem from returning. Reclamation fixes the soil once; management sustains it.
+
+**Reclamation vs. Management**
+
+| Feature | Reclamation | Management |
+|---|---|---|
+| Purpose | Correct the problem | Maintain productivity and prevent recurrence |
+| Duration | Initial, often short-term | Continuous, long-term |
+| Example | Applying gypsum to remove Na⁺ | Using good-quality water, crop rotation, and organic matter afterward |
+
+
++++ read more
+
+#### General Principles
+
+- Identify the problem accurately through soil and water testing (EC, pH, ESP, SAR).
+- Combine **chemical, physical, biological, and agronomic** measures.
+- Improve drainage first, since most problems worsen without it.
+- Maintain organic matter and good soil structure.
+- Monitor soil and irrigation water quality regularly.
+
+---
+
+##### 1. Management of Saline Soils
+
+**Water management**
+- Use good-quality water; if only saline water is available, blend it with fresh water or use it in alternate irrigations.
+- Apply a **leaching fraction** (extra water) each irrigation to prevent salt build-up.
+- Prefer **drip or sprinkler irrigation**, which keeps the root zone moist and salts pushed to the edges.
+- Irrigate frequently in light doses to keep soil water potential high.
+
+**Soil and field management**
+- Provide and maintain **drainage**.
+- Level the land to avoid salt accumulation in low spots.
+- Use **ridge-and-furrow** planting; sow seeds on the slope or side of the ridge, not the top.
+- Mulch the surface (straw, plastic) to cut evaporation.
+- Apply FYM, compost, or green manure.
+
+**Crop management**
+- Grow salt-tolerant crops (barley, cotton, sugar beet, date palm) and tolerant varieties.
+- Use higher seed rates and transplant seedlings where possible, since germination is poor.
+- Add extra nitrogen (urea is preferred); apply fertilizers in split doses and avoid salt-heavy ones such as KCl in excess.
+- Rotate with salt-tolerant crops and leaching crops like rice.
+
+---
+
+#### 2. Management of Sodic Soils
+
+- Continue **gypsum** application as needed based on soil tests and water quality (monitor SAR and RSC of irrigation water).
+- Add **organic amendments**: FYM, press mud, compost, and green manure (dhaincha, sunhemp).
+- **Rotate crops**: start with tolerant crops (rice, Karnal grass, sugar beet, barley), then move to wheat, cotton, and others as the soil improves.
+- Avoid irrigation with high-RSC (sodic) water; if unavoidable, neutralize with gypsum or acid.
+- Keep **drainage** working to remove displaced sodium.
+- Apply **zinc sulphate** and nitrogen, as these crops commonly show Zn and N deficiency.
+- Avoid working the soil when wet, since sodic soils are easily puddled and compacted.
+- Use mulch and conservation tillage to limit surface sealing.
+- Plant salt-tolerant trees (*Prosopis juliflora*, *Acacia nilotica*, *Tamarix*) on severely affected land (**agroforestry**).
+
+---
+
+#### 3. Management of Acid Soils
+
+- **Re-lime periodically** (every 3-5 years) based on soil pH and crop; apply well before sowing and mix into the plough layer.
+- Use **organic manures** and green manures to buffer pH and reduce Al toxicity.
+- Apply **phosphorus** in suitable forms (rock phosphate, basic slag) and place it near roots.
+- Add **Mo** (molybdenum) for legumes and **Mg** where deficient; use dolomite for Ca and Mg together.
+- **Avoid physiologically acid fertilizers** (ammonium sulphate) in excess; prefer calcium ammonium nitrate or sodium nitrate.
+- Use **lime pelleting** of legume seeds and **Rhizobium** inoculation.
+- Grow acid-tolerant crops (tea, pineapple, potato, oats, rice) and tolerant varieties.
+- Split fertilizer doses to reduce leaching losses.
+
+---
+
+#### 4. Management of Waterlogged Soils
+
+- Maintain **surface and subsurface drainage** systems and clean them regularly.
+- Prevent **seepage** by lining canals and water channels.
+- Follow **water-saving irrigation**; avoid over-irrigation.
+- Use **raised beds or ridges** and broad-bed-and-furrow systems for crops that need drained root zones.
+- Practice **biodrainage** with water-loving trees such as *Eucalyptus*.
+- Grow tolerant crops (rice, jute) or follow **rice-fish** systems.
+- Apply nitrogen in forms suited to anaerobic soils (ammonium forms, deep placement), because nitrate is lost by denitrification.
+- Avoid tillage when the soil is too wet.
+
+---
+
+#### 5. Management of Expansive (Black Cotton) Soils
+
+**Agriculture**
+- Till at the correct moisture (**tilth window** is narrow; too wet is sticky, too dry is hard).
+- Use broad-bed-and-furrow systems for drainage and soil moisture conservation.
+- Add organic matter and use residue mulching.
+- Practice deep ploughing in summer to improve infiltration.
+
+**Engineering**
+- Control moisture with drainage, moisture barriers, and proper landscaping around structures.
+- Stabilize with **lime, cement, or fly ash**.
+- Use **under-reamed piles** or replace the soil with a non-expansive cushion.
+- Provide flexible or isolated structures and allow for joints in pavements.
+
+---
+
+#### 6. Management of Other Problem Soils
+
+| Soil | Management Practices |
+|---|---|
+| **Eroded/degraded** | Contour bunding, terracing, strip cropping, cover crops, mulching, afforestation, grassed waterways |
+| **Calcareous** | Organic manures, acid-forming fertilizers, sulphur, foliar Fe and Zn sprays, chelated micronutrients |
+| **Sandy** | Clay or compost addition, mulching, drip irrigation, frequent light irrigation, split fertilizer doses, windbreaks |
+| **Peat/organic** | Controlled drainage to avoid subsidence, liming, Cu and Mn fertilization, preloading or piles for construction |
+| **Collapsible** | Compaction, pre-wetting, drainage control, grouting, deep foundations |
+
+---
+
+#### Summary Table
+
+| Problem | Key Management Practices |
+|---|---|
+| Saline | Leaching fraction, drainage, drip irrigation, tolerant crops, mulching |
+| Sodic | Gypsum, organic matter, crop rotation, Zn and N, good-quality water |
+| Acid | Periodic liming, organic manure, P and Mo, tolerant crops |
+| Waterlogged | Drainage, seepage control, biodrainage, ridges and raised beds |
+| Expansive | Moisture control, stabilization, tilth management, under-reamed piles |
+
+
++++</md></sn>
