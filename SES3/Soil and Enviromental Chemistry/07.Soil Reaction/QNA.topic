@@ -13,7 +13,52 @@
     <tags>#qna</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 09:41:38 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 12:08:28 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-mZCppz3KwA</id>
     <duration></duration>
   </config>
+<sn><md>#### Influence of pH on phosphorus availability
+**Key point:** Phosphorus availability is highest at soil pH 6.0-7.0. Below and above this range, P changes into insoluble compounds that plants cannot take up.
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/07.Soil%20Reaction/soil_ph_phosphorus_availability_en.png)
+
+**Acidic soil (pH &lt; 5.5)**
+- **Reaction with Fe and Al:** Soluble H₂PO₄⁻ combines with iron and aluminium to form insoluble phosphates:
+  Al³⁺ + H₂PO₄⁻ + 2H₂O → Al(OH)₂H₂PO₄ ↓ + 2H⁺
+- **Adsorption on oxides:** P is bound on the surfaces of Fe and Al oxides (P fixation).
+- **Toxicity:** At very low pH, Al³⁺ and Mn²⁺ toxicity damages roots and reduces P uptake.
+
+---
+
+**Near-neutral soil (pH 6.0-7.0)**
+
+- Fe, Al and Ca are least able to bind P, so fixation is lowest.
+- **H₂PO₄⁻** and **HPO₄²⁻** ions are plentiful in the soil solution.
+- Microbial activity and mineralization of organic P are favourable.
+
+---
+
+**Alkaline and calcareous soil (pH &gt; 7.5)**
+- **Formation of Ca-phosphates:** Reaction with Ca²⁺ and Mg²⁺ produces insoluble compounds:
+  Ca²⁺ + H₂PO₄⁻ → CaHPO₄ → Ca₃(PO₄)₂ → apatite (progressively less soluble)
+- **Adsorption on CaCO₃:** In calcareous soils, P sticks to carbonate surfaces.
+- **Change in ion form:** As pH rises, H₂PO₄⁻ shifts to HPO₄²⁻ and PO₄³⁻, which precipitate easily with Ca.
+
+---
+
+**Summary**
+
+| pH range | Main P compounds | Availability |
+|---|---|---|
+| &lt; 5.5 | Fe-P, Al-P | Low |
+| 6.0-7.0 | Soluble H₂PO₄⁻/HPO₄²⁻ | Maximum |
+| &gt; 7.5 | Ca-P (apatite) | Low |
+
+---
+
+**Management**
+
+- **Acidic soils:** Liming to pH 6-6.5 releases P from Fe/Al-P.
+- **Alkaline soils:** Gypsum, sulfur or organic manure helps lower pH, and ammonium-based P fertilizers (e.g., DAP) are useful.
+- **Organic matter:** Organic acids chelate Fe, Al and Ca, keeping P available.
+- **Fertilizer placement:** Banding P near the roots reduces contact with soil and lowers fixation.</md></sn>
