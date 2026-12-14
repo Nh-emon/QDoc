@@ -22,7 +22,7 @@ $$
     <tags>#01.soil acidity</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 10:34:01 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 10:41:49 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-GkVh9FxoOs</id>
     <duration></duration>
   </config>
@@ -102,13 +102,13 @@ Soil acidity is the lowering of pH below 7.0 due to **H⁺ and Al³⁺ accumulat
 
 - **Clay structure:** A principal component of aluminosilicate clays (kaolinite, illite).
 - **Toxicity:** Inhibits root growth and reduces Ca and Mg uptake, so yield decreases.
+- **Main source of soil acidity:** Al³⁺ reacts with water and releases H⁺:
+  Al³⁺ + 3H₂O → Al(OH)₃ + 3H⁺
+  Hence the pH falls in acidic soils.
 - **Phosphate fixation:** Forms Al-phosphate, making P unavailable.
 - **Complexes with organic matter:** Forms chelates with humus, keeping organic matter stable.
 - **Buffering:** Al hydrolysis in the pH range 4 to 5 buffers the soil.
 - **Al oxides/hydroxides:** Form gibbsite, which provides pH-dependent charge.
-- **Main source of soil acidity:** Al³⁺ reacts with water and releases H⁺:
-  Al³⁺ + 3H₂O → Al(OH)₃ + 3H⁺
-  Hence the pH falls in acidic soils.
 - **Exchangeable acidity:** Below pH 5.5, Al³⁺ becomes the dominant cation on the exchange sites.
 
 ---
