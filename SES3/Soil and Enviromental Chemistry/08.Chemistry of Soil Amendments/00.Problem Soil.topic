@@ -1,10 +1,174 @@
 
-  <sn></sn>
+  <sn><md>### Problem Soils
+
+**Problem soils** are soils that have physical, chemical, or biological characteristics that make them `unfavorable` for normal `crop growth or for engineering use` (construction). Without special management or treatment, they give low productivity or cause structural failures.
+
+They fall into two main categories:
+- **Agricultural problem soils:** saline, sodic (alkali), acid, waterlogged, eroded, and so on.
+- **Engineering problem soils:** expansive (black cotton), collapsible, soft clay, peat, dispersive soils, etc.
+
+**Reclamation** means improving the physical, chemical, and biological condition of a problem soil so it becomes productive again. The method depends on the type of problem.
+</md></sn>
   <config>
     <tags>#00.problem soil</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 17:56:30 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 18:26:28 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-e4dqcNdkUC</id>
     <duration></duration>
   </config>
+<sn><md>#### Major Types and Their Properties
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/08.Chemistry%20of%20Soil%20Amendments/assets/problem_soil_type.jpeg)
+
+**Saline Soils**
+Contain excess soluble salts (chlorides and sulphates of Na, Ca, Mg).
+- Electrical conductivity (EC) of saturation extract &gt; `4 dS/m`
+- pH usually &lt; `8.5`
+- Exchangeable sodium percentage (ESP) &lt; 15
+- White `salt crust` on the surface ("white alkali")
+- Good soil structure and permeability
+- High `osmotic pressure`, so plants cannot absorb water easily (physiological drought)
+
++++ reclaim
+
+**Reclamation of Saline Soils:** Remove excess soluble salts from the root zone.
+
+- **Leaching:** Apply good-quality water in excess of crop needs so salts move below the root zone. This is the main method.
+- **Drainage:** Install surface or subsurface (tile) drains so leached salts are carried away. Without drainage, salts return by capillary rise.
+- **Scraping:** Remove the surface salt crust physically (a temporary measure).
+- **Flushing:** Flood the surface briefly to wash away the surface salts.
+- **Organic matter:** Add compost, FYM, or green manure to improve structure and reduce evaporation.
+- **Mulching:** Reduces evaporation, so fewer salts rise to the surface.
+- **Salt-tolerant crops:** Barley, cotton, sugar beet, date palm, and rice (as a leaching crop).
+- **Good irrigation practice:** Drip or furrow irrigation, with ridge planting so seeds sit away from the salt-accumulating ridge tops.
+
++++
+
+
+---
+
+**Sodic (Alkali) Soils**
+Excess exchangeable sodium on the clay complex.
+- ESP &gt; 15
+- pH &gt; 8.5 (up to 10 or more)
+- EC &lt; 4 dS/m
+- Dispersed clay and poor structure; hard and cloddy when dry, sticky when wet
+- Very low permeability and poor aeration
+- Dark surface due to dissolved organic matter ("black alkali")
+- Sodium toxicity and nutrient imbalance
+
++++ reclaim
+
+**Goal:** Replace exchangeable Na⁺ with Ca²⁺ and leach the displaced sodium.
+**Chemical reaction (with gypsum):**
+Na-clay + CaSO₄ → Ca-clay + Na₂SO₄ (soluble, leached away)
+
+- **Gypsum (CaSO₄·2H₂O):** The most widely used amendment. Quantity is based on the **gypsum requirement (GR)** of the soil.
+- **Acid-forming amendments:** Sulphur, sulphuric acid, pyrite, or iron sulphate. These are used for calcareous sodic soils, where they react with CaCO₃ to release Ca.
+- **Calcium-containing materials:** Calcium chloride, lime (only for acidic sodic soils), or press mud.
+- **Leaching:** After applying the amendment, leach with good-quality water.
+- **Drainage:** Needed to remove the leached sodium salts.
+- **Organic amendments:** FYM, compost, green manuring (e.g., dhaincha/*Sesbania*), and press mud improve structure and CO₂ production, which helps dissolve CaCO₃.
+- **Tolerant crops:** Rice, sugar beet, barley, and Karnal grass (*Diplachne fusca*) in the early years.
+- **Deep ploughing:** Brings up calcium from lower layers in soils with a calcareous layer.
++++
+
+
+---
+
+**Saline-Sodic Soils**
+- EC &gt; 4 dS/m, ESP &gt; 15, pH usually variable (often &lt; 8.5)
+- Show features of both; if salts are leached without a Ca amendment, they turn into sodic soils.
+
+
+| Property | Saline | Sodic | Saline-Sodic |
+|---|---|---|---|
+| EC (dS/m) | &gt; 4 | &lt; 4 | &gt; 4 |
+| pH | &lt; 8.5 | &gt; 8.5 | Variable (often &lt; 8.5) |
+| ESP | &lt; 15 | &gt; 15 | &gt; 15 |
+| Structure | Good | Poor, dispersed | Variable |
+
+
++++ reclaim
+
+- First apply a **calcium amendment (gypsum)** to replace Na⁺.
+- Then **leach** with good-quality water and provide drainage.
+- Never leach with water alone, because this can raise pH and turn the soil sodic.
+
++++
+
+
+---
+
+**Acid Soils**
+- pH &lt; 5.5 (often &lt; 4.5 in severe cases)
+- Deficiency of Ca, Mg, P, Mo; toxicity of Al, Fe, and Mn
+- Low microbial activity and poor nitrogen fixation
+- Leached, low base saturation
+- Found in high-rainfall areas, peat, and acid sulphate soils
+
++++ reclaim
+
+**Goal:** Raise pH and neutralize exchangeable acidity (H⁺ and Al³⁺).
+
+- **Liming:** Apply agricultural lime (CaCO₃), dolomite (CaCO₃·MgCO₃), quicklime (CaO), or slaked lime (Ca(OH)₂). Dolomite also supplies Mg.
+- **Lime requirement:** Determined by soil pH, buffering capacity, and crop.
+- **Lime placement:** Mix thoroughly into the plough layer, preferably well before sowing.
+- **Organic manures:** Improve buffering and reduce Al toxicity.
+- **Phosphate fertilizers:** Use rock phosphate, basic slag, or other forms suited to acid soils.
+- **Acid-tolerant crops:** Tea, potato, pineapple, and oats.
+- **Avoid acid-forming fertilizers** (e.g., ammonium sulphate) in excess.
+
++++
+
+
+---
+
+**Waterlogged Soils**
+- Water table at or near the surface; pores saturated
+- Oxygen deficiency (anaerobic conditions)
+- Reduction of Fe and Mn, production of toxic H₂S, methane, ethylene
+- Denitrification and nutrient loss; poor root growth
+
++++ reclaim
+
+- **Surface drainage:** Open ditches and land grading to remove excess water.
+- **Subsurface drainage:** Tile or perforated pipe drains to lower the water table.
+- **Vertical drainage:** Tube wells to pump out groundwater.
+- **Canal lining:** Reduces seepage into surrounding land.
+- **Biodrainage:** Plant trees such as *Eucalyptus* that use large amounts of water.
+- **Efficient irrigation:** Avoid over-irrigation.
+- **Crop choice:** Rice or other crops tolerant of wet conditions.
+
++++
+
+
+---
+
+**Expansive (Black Cotton / Vertisol) Soils**
+- High content of montmorillonite clay
+- Swell greatly when wet and shrink and crack when dry
+- High plasticity and low bearing capacity
+- Cause damage to roads, foundations, and pipelines
+
++++ reclaim
+
+- **Chemical stabilization:** Mix with lime, cement, or fly ash to reduce plasticity and swelling.
+- **Moisture control:** Keep moisture content constant through drainage and moisture barriers.
+- **Replacement:** Remove the expansive soil and replace it with non-expansive material (sand or gravel cushion).
+- **Pre-wetting:** Allow swelling before construction.
+- **Deep foundations:** Under-reamed piles that reach below the active zone.
+
++++
+
+
+---
+
+**Other Problem Soils**
+- Peat/organic soils: very high compressibility, low bearing capacity, high acidity.
+- Collapsible soils (loess): sudden settlement when wetted.
+- Eroded/degraded soils: loss of topsoil, low organic matter and fertility.
+- Calcareous soils: high CaCO₃, causing nutrient fixation (P, Fe, Zn deficiency).
+- Sandy soils: low water-holding capacity and low fertility.
+</md></sn><sn></sn>
