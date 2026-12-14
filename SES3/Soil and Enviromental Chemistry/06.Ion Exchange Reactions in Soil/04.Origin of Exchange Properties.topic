@@ -20,7 +20,7 @@ Iron and aluminum oxides (goethite, gibbsite) have –OH groups on their surface
     <tags>#04.origin of exchange properties</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 09:08:31 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 09:12:12 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-zq0hMQauzP</id>
     <duration></duration>
   </config>
@@ -44,16 +44,31 @@ Iron and aluminum oxides (goethite, gibbsite) have –OH groups on their surface
 
 +++
 
+
+In soil, the "ion exchanger" is the **clay minerals and humus (organic matter)**, which carry a net negative charge on their surfaces. This is called **Cation Exchange Capacity (CEC)**. The soil solution plays the role of the solution, and plant nutrients such as Ca²⁺, Mg²⁺, K⁺, Na⁺, NH₄⁺ and H⁺ are the exchangeable ions.
+
 **1. Why is it "Physical"?**
-- Ions must **diffuse** into the pores of the resin, which is a physical process.
-- Ions are held on the resin by **electrostatic attraction** (the pull of charges), which behaves like a physical force.
-- The resin **swells or shrinks** as water enters or leaves, which is a physical change.
+- Nutrient ions in the soil water must **diffuse and move by mass flow** to the surface of clay and humus particles, and this transport is a physical process.
+- Ions are held on the soil colloids by **electrostatic attraction** (the pull between the negative surface and positive ions), forming a diffuse layer around the particle.
+- Clay **swells and shrinks** as it wets and dries, and the **surface area and particle size** of the colloids affect how many ions can be held.
+- Rate depends on physical factors such as soil moisture, temperature and texture.
 
 **2. Why is it "Chemical"?**
-- Ion exchange follows **charge equivalence**: when one ion leaves, an ion of equal total charge enters (for example, 2 Na⁺ are exchanged for 1 Ca²⁺).
-- The resin's **preference for certain ions** (selectivity) depends on the charge and size of the ion, which is a chemical property.
-- The resin carries specific **chemical functional groups** (such as –SO₃H and –COOH) where the exchange takes place.
+- Exchange follows **charge equivalence**: for example, 2 K⁺ are exchanged for 1 Ca²⁺.
+  Clay–Ca + 2K⁺ ⇌ Clay–K₂ + Ca²⁺
+- Soil colloids show **selectivity**, preferring ions of higher charge and smaller hydrated size (Al³⁺ &gt; Ca²⁺ &gt; Mg²⁺ &gt; K⁺ = NH₄⁺ &gt; Na⁺).
+- The negative charge itself arises from **chemical features**: isomorphous substitution in clay lattices (e.g., Al³⁺ replacing Si⁴⁺) and ionisation of –COOH and –OH groups on humus, which depends on **soil pH**.
+- The exchange is **reversible and follows the law of mass action**, so it is an equilibrium process.
 
 **3. Together they make it "Physico-Chemical":**
-- The **rate** of the process is controlled by physical factors, that is, how fast ions diffuse into the resin.
-- The **equilibrium and selectivity** are controlled by chemical factors, that is, which ions are captured and to what extent.</md></sn>
+- The **rate** of exchange is controlled by physical factors, that is, how fast ions diffuse to and from the colloid surface.
+- The **equilibrium, selectivity and capacity** are controlled by chemical factors, that is, which ions are held and how strongly.
+
+**4. Importance in Soil**
+- **Nutrient supply:** Exchangeable ions are held against leaching and released to plant roots in exchange for H⁺ released by the roots.
+- **Soil fertility:** Soils with high CEC (clay, humus-rich) retain more nutrients.
+- **pH buffering:** Exchangeable H⁺ and Al³⁺ resist changes in soil pH.
+- **Reclamation:** Sodic soils are reclaimed by adding gypsum, where Ca²⁺ replaces Na⁺ on the exchange sites:
+  Clay–Na₂ + Ca²⁺ ⇌ Clay–Ca + 2Na⁺
+
+**Conclusion:** Cation exchange in soil involves physical transport and attraction of ions at colloid surfaces, together with chemical equilibrium and selectivity at charged sites. Hence it is a physico-chemical phenomenon.</md></sn>
