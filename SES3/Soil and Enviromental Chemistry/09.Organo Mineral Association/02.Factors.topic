@@ -1,10 +1,58 @@
 
-  <sn></sn>
+  <sn><md>#### Factors Affecting Formation:
+
+| Factor | Effect |
+|---|---|
+| **CEC** | High CEC → more cation bridging |
+| **pH** | Low pH → more ligand exchange; high pH → more cation bridging |
+| **Fe/Al oxides** | High oxides → strong ligand exchange |
+| **Organic matter** | More OM → more complexes |
+| **Polyvalent cations** | Ca²⁺, Fe³⁺, Al³⁺ promote bridging |
+| **Clay type** | Smectite &gt; kaolinite for complex formation |
+| **Microbial activity** | Produces polysaccharides and metabolites |
+
+---
+
+
+
+Organo-mineral associations (OMAs) form when organic matter (OM) binds to mineral surfaces. Their synthesis depends on the following factors:
+
+**1. Type of mineral**
+- Poorly crystalline minerals (ferrihydrite, allophane) bind more OM than crystalline ones (goethite, quartz).
+- Fe and Al oxides have positive charge at low pH, so they attract negatively charged OM.
+
+**2. Surface area of the mineral**
+- Higher specific surface area gives more binding sites and so more OM is held.
+
+**3. Nature of organic matter**
+- Compounds rich in carboxyl and phenolic groups bind strongly.
+- Large, aromatic molecules are preferentially adsorbed.
+- The amount of OM added (C:mineral ratio) controls how much binds.
+
+**4. pH of the solution**
+- The most important factor. It controls the charge on the mineral and OM.
+- Maximum binding occurs at acidic to near-neutral pH.
+
+**5. Ionic strength and polyvalent cations**
+- Ions such as Ca²⁺, Fe³⁺, and Al³⁺ act as bridges between OM and mineral surfaces.
+- Higher ionic strength reduces repulsion and can increase binding.
+
+**6. Competing ions**
+- Phosphate, sulfate, and silicate compete for the same sites and reduce OM binding.
+
+**7. Method of synthesis**
+- Coprecipitation (mineral forms in the presence of OM) gives stronger and greater OM incorporation than adsorption onto a preformed mineral.
+
+**8. Reaction time and temperature**
+- Longer time and higher temperature increase binding and aging, and can change the mineral toward more crystalline forms.
+
+**Conclusion:** OMA formation is controlled mainly by mineral properties, OM characteristics, pH, ions in solution, and the synthesis method.
+</md></sn>
   <config>
     <tags>#02.factors</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 16:48:44 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 16:48:56 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-Sz2oJATYN3</id>
     <duration></duration>
   </config>
