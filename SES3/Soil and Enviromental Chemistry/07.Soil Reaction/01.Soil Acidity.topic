@@ -22,7 +22,7 @@ $$
     <tags>#01.soil acidity</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 09:38:22 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 10:03:32 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-GkVh9FxoOs</id>
     <duration></duration>
   </config>
@@ -34,6 +34,19 @@ $$
 | **Exchange acidity** | H⁺ and Al³⁺ on exchange sites |
 | **Residual acidity** | H⁺ bound in organic/clay structures |
 | **Potential acidity** | Exchange + residual (total reserve) |
+
+**Active Acidity vs Reserve (Residual) Acidity in Soil**
+
+| Feature | Active Acidity | Reserve (Residual) Acidity |
+|---|---|---|
+| **Definition** | Acidity due to the H⁺ ions present free in the soil solution | Acidity due to H⁺ and Al³⁺ ions adsorbed on the soil colloids (clay and humus) that are not free in solution |
+| **Location** | Soil solution (water) | Exchange sites on colloid surfaces (exchangeable acidity) and in non-exchangeable forms |
+| **Measured by** | Soil pH, measured in a soil–water suspension | Lime requirement, or titration after extraction with a buffered salt solution (e.g., BaCl₂-triethanolamine) |
+| **Magnitude** | Very small (a tiny fraction of the total acidity) | Very large (often thousands of times greater than active acidity) |
+| **Effect on plants** | Directly affects roots and microbes | Does not act directly, but replenishes active acidity when it is neutralised |
+| **Response to lime** | Neutralised quickly by a small amount of lime | Requires a large amount of lime to neutralise |
+| **Relation** | In equilibrium with reserve acidity | Acts as a `reservoir` that buffers the soil against pH change |
+
 
 **Role of Al³⁺:**
 In acid soils (pH &lt; 5.5), **Al³⁺** becomes soluble and dominant on exchange sites. Its hydrolysis releases H⁺:
@@ -68,4 +81,29 @@ $$
 In **Assam tea gardens**, heavy rainfall and ammonium fertilizer use have made soils acidic (pH &lt; 5.0). Regular liming is needed to maintain productivity.
 
 **Conclusion:**
-Soil acidity is the lowering of pH below 7.0 due to **H⁺ and Al³⁺ accumulation**. It causes nutrient deficiency and Al toxicity, reducing crop yield. It is managed by **liming, organic matter addition, and balanced fertilization**.</md></sn>
+Soil acidity is the lowering of pH below 7.0 due to **H⁺ and Al³⁺ accumulation**. It causes nutrient deficiency and Al toxicity, reducing crop yield. It is managed by **liming, organic matter addition, and balanced fertilization**.</md></sn><sn><md>**Functions of Fe³⁺ and Al³⁺ in Soil**
+
+**A. Functions of Fe³⁺ (Iron)**
+
+1. **Plant nutrition:** Iron is an essential micronutrient. It is needed for chlorophyll synthesis, and for electron-transport proteins (cytochromes, ferredoxin) and enzymes such as catalase and peroxidase. Plants mostly take it up as Fe²⁺ (after reduction at the root surface), so Fe³⁺ oxides act as the soil's iron reserve.
+2. **Soil colour:** Iron oxides give soils their red, yellow and brown colours (hematite gives red, goethite gives yellow-brown).
+3. **Aggregation and structure:** Fe oxides and hydroxides act as cementing agents that bind clay and organic particles into stable aggregates, improving structure and aeration.
+4. **Phosphate fixation:** Fe oxides and hydroxides adsorb and precipitate phosphate (forming iron phosphate), which reduces P availability, especially in acidic soils.
+5. **Charge and retention:** Fe oxides carry pH-dependent (variable) charge, giving some anion exchange capacity. They retain anions such as phosphate and sulphate, and they bind heavy metals and micronutrients.
+6. **Redox indicator:** Reduction of Fe³⁺ to Fe²⁺ in waterlogged soils (gleying, mottling) shows poor drainage and is important in rice soils, where Fe²⁺ can even become toxic.
+7. **Organic matter stabilisation:** Fe oxides bind organic matter and protect it from decomposition.
+
+---
+
+**B. Functions of Al³⁺ (Aluminium)**
+
+1. **Source of soil acidity:** Exchangeable Al³⁺ is the main cause of reserve acidity in acid soils. It hydrolyses and releases H⁺:
+   Al³⁺ + H₂O ⇌ Al(OH)²⁺ + H⁺
+   This lowers soil pH.
+2. **Aluminium toxicity:** In soils of pH below about 5.0 to 5.5, soluble Al³⁺ damages root tips, restricts root growth and reduces uptake of Ca, Mg and P.
+3. **Phosphate fixation:** Al³⁺ and aluminium hydroxides react with phosphate to form insoluble aluminium phosphate, making P unavailable.
+4. **Clay structure:** Aluminium is a major component of clay minerals (kaolinite, illite, montmorillonite) and of Al oxides (gibbsite). Isomorphous substitution of Al³⁺ for Si⁴⁺ creates the negative charge responsible for cation exchange capacity.
+5. **Aggregation:** Al³⁺ is a strong flocculating ion; it binds clay and organic matter, helping aggregate formation and stability.
+6. **Buffering:** Al hydroxy species buffer soil pH in the range of about 4 to 5.5.
+7. **Binding organic matter:** Al forms complexes with humus, protecting it from decay.
+</md></sn>
