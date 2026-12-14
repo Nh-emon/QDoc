@@ -7,18 +7,22 @@ Soil acidification is the process by which soil pH decreases (becomes more acidi
 **Causes:**
 - **Acid rain** — H₂SO₄ and HNO₃ from pollution
 - **Fertilizer use** — ammonium fertilizers (NH₄⁺) release H⁺ during nitrification:
+
 $$
 \text{NH}_4^+ + 2\text{O}_2 \rightarrow \text{NO}_3^- + 2\text{H}^+ + \text{H}_2\text{O}
 $$
+
 - **Organic matter decomposition** — releases organic acids and CO₂
 - **Leaching of bases** — Ca²⁺, Mg²⁺, K⁺ washed away by rain, leaving H⁺ behind
 - **Plant uptake of cations** — roots release H⁺ in exchange for nutrients
 - **Mining and industrial activities** — acid mine drainage
 
 **Process:**
+
 $$
 \text{Soil} - \text{Ca}^{2+} + 2\text{H}^+ \rightarrow \text{Soil} - 2\text{H}^+ + \text{Ca}^{2+}
 $$
+
 H⁺ displaces base cations from exchange sites. As pH drops, **Al³⁺** becomes soluble and replaces more bases.
 
 **Effects on Soil:**
@@ -36,9 +40,11 @@ H⁺ displaces base cations from exchange sites. As pH drops, **Al³⁺** become
 
 **Remediation:**
 - **Liming** — adding CaCO₃ or Ca(OH)₂:
+
 $$
 \text{Soil} - 2\text{H}^+ + \text{CaCO}_3 \rightarrow \text{Soil} - \text{Ca}^{2+} + \text{H}_2\text{O} + \text{CO}_2
 $$
+
 - **Organic matter addition** — buffers pH
 - **Balanced fertilizer use** — avoid excess ammonium fertilizers
 - **Growing acid-tolerant crops** — tea, potato, pineapple
@@ -52,7 +58,7 @@ Soil acidification is the lowering of soil pH due to H⁺ and Al³⁺ accumulati
     <tags>#04.soil acidification</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Sep 14 2026 16:36:23 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 10:57:02 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-PiZVcvFfO1</id>
     <duration></duration>
   </config>
