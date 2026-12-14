@@ -12,6 +12,7 @@ Soil alkalization is the process by which soil becomes alkaline (high pH) due to
 - **Weathering of parent rocks** rich in sodium
 
 **Process:**
+
 $$
 \text{Na}_2\text{CO}_3 + \text{H}_2\text{O} \rightarrow 2\text{Na}^+ + 2\text{OH}^- + \text{CO}_2
 $$
@@ -32,9 +33,11 @@ The released OH⁻ ions increase soil pH. Na⁺ displaces Ca²⁺ and Mg²⁺ on
 
 **Remediation:**
 - **Gypsum (CaSO₄)** application:
+
 $$
 \text{Soil} - 2\text{Na}^+ + \text{CaSO}_4 \rightarrow \text{Soil} - \text{Ca}^{2+} + \text{Na}_2\text{SO}_4
 $$
+
 - **Leaching** with good quality water to remove displaced Na⁺
 - **Organic matter** addition to improve structure
 - **Proper drainage** to prevent salt accumulation
@@ -49,7 +52,22 @@ Soil alkalization is the accumulation of sodium salts raising pH above 8.5, degr
     <tags>#05.soil alkalization</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Sep 14 2026 15:27:30 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 11:10:19 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-WJZT3FVS3e</id>
     <duration></duration>
   </config>
+<sn><md>### Sources of OH⁻ 
+
+hydroxyl ions
+
+- **Root exudation:** Roots release OH⁻ or HCO₃⁻ during nitrate uptake.
+- **Alkaline fertilizers:** Nitrate fertilizers (e.g., Ca(NO₃)₂) and rock phosphate increase alkalinity.
+- **Liming:** CaO and Ca(OH)₂ release OH⁻ in water.
+- **Denitrification:** OH⁻ is produced during nitrate reduction.
+- **Reduction in waterlogged soils:** H⁺ is consumed in the reduction of Fe³⁺ and Mn⁴⁺, so OH⁻ becomes relatively higher.
+- **Dissociation of water:** H₂O ⇌ H⁺ + OH⁻ (the basic source)
+- **Hydrolysis of calcium carbonate:**
+  CaCO₃ + H₂O ⇌ Ca²⁺ + HCO₃⁻ + OH⁻
+- **Sodium carbonate/bicarbonate:** Na₂CO₃ + 2H₂O → 2Na⁺ + H₂CO₃ + 2OH⁻ (alkaline and saline-sodic soils)
+- **Hydrolysis of exchangeable Na⁺:** Clay-Na + H₂O ⇌ Clay-H + Na⁺ + OH⁻
+</md></sn>
