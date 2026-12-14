@@ -17,12 +17,22 @@ $$
 - **Plant root activity** — roots release H⁺ to absorb cations
 - **Acid mine drainage** — releases H⁺ and heavy metals
 - **Parent material** — acidic rocks (granite, sandstone)
+
+---
+
+- **CO₂ and water:** Root respiration and microbial activity produce CO₂, which reacts with water to form carbonic acid:
+  CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻
+- **Hydrolysis of Al³⁺:** Al³⁺ + 3H₂O → Al(OH)₃ + 3H⁺
+- **Hydrolysis of Fe³⁺:** Fe³⁺ + 3H₂O → Fe(OH)₃ + 3H⁺
+- **Nitrification:** H⁺ is produced when ammonium is oxidized to nitrate:
+  NH₄⁺ + 2O₂ → NO₃⁻ + 2H⁺ + H₂O
+
 </md></sn>
   <config>
     <tags>#01.soil acidity</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 10:45:48 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 11:11:14 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-GkVh9FxoOs</id>
     <duration></duration>
   </config>
