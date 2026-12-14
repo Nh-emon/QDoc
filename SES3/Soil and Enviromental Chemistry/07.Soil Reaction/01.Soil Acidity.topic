@@ -22,7 +22,7 @@ $$
     <tags>#01.soil acidity</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 10:41:49 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 10:44:42 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-GkVh9FxoOs</id>
     <duration></duration>
   </config>
@@ -37,15 +37,14 @@ $$
 
 **Active Acidity vs Reserve (Residual) Acidity in Soil**
 
-| Feature | Active Acidity | Reserve (Residual) Acidity |
+| Feature | **Active acidity** | **Reserve acidity** |
 |---|---|---|
-| **Definition** | Acidity due to the H⁺ ions present free in the soil solution | Acidity due to H⁺ and Al³⁺ ions adsorbed on the soil colloids (clay and humus) that are not free in solution |
-| **Location** | Soil solution (water) | Exchange sites on colloid surfaces (exchangeable acidity) and in non-exchangeable forms |
-| **Measured by** | Soil pH, measured in a soil–water suspension | Lime requirement, or titration after extraction with a buffered salt solution (e.g., BaCl₂-triethanolamine) |
-| **Magnitude** | Very small (a tiny fraction of the total acidity) | Very large (often thousands of times greater than active acidity) |
-| **Effect on plants** | Directly affects roots and microbes | Does not act directly, but replenishes active acidity when it is neutralised |
-| **Response to lime** | Neutralised quickly by a small amount of lime | Requires a large amount of lime to neutralise |
-| **Relation** | In equilibrium with reserve acidity | Acts as a `reservoir` that buffers the soil against pH change |
+| Definition | Acidity caused by free H⁺ ions in the soil solution | Acidity caused by H⁺ and Al³⁺ held on the surfaces of clay and humus |
+| Location | In the soil solution | On the exchange sites of colloids and in complex compounds |
+| Measurement | By soil pH | By titration or buffer methods (lime requirement) |
+| Quantity | Very small (about 0.1-1 kg H⁺/ha) | Thousands of times greater than active acidity |
+| Mobility | In direct contact with plant roots | Not directly in solution; released into solution when needed |
+| Unit | pH units | cmol(+)/kg or meq/100 g |
 
 
 **Role of Al³⁺:**
