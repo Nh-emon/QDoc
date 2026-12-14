@@ -22,7 +22,7 @@ $$
     <tags>#01.soil acidity</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 10:19:04 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 10:34:01 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-GkVh9FxoOs</id>
     <duration></duration>
   </config>
@@ -86,29 +86,30 @@ Soil acidity is the lowering of pH below 7.0 due to **H⁺ and Al³⁺ accumulat
 
 #### Fe³⁺
 
-- **Oxide formation:** Forms hematite, goethite, ferrihydrite and similar minerals, which give soils their red and yellow colours.
-- **Soil structure (aggregation):** Iron oxides bind particles together and form stable aggregates.
-- **Phosphate retention:** Phosphate is adsorbed on the oxide surfaces (P fixation), which reduces the availability of P.
-- **Retention of heavy metals and arsenic:** Fe oxides hold As, Pb, Cd and others, reducing contamination.
-- **pH-dependent charge:** Creates pH-dependent charge on surfaces, which plays a role in ion exchange.
-- **Oxidation-reduction (redox):** In waterlogged soils Fe³⁺ is reduced to Fe²⁺; this is an important process in rice fields.
 - **Nutrition:** Iron (Fe) is a micronutrient for plants, needed for chlorophyll and enzyme formation.
+- **Retention of heavy metals and arsenic:** Fe oxides hold As, Pb, Cd and others, reducing contamination.
+- **Phosphate retention:** Phosphate is adsorbed on the oxide surfaces (P fixation), which reduces the availability of P.
 - **Stabilising organic matter:** Binds organic carbon and helps preserve it.
+- **Soil structure (aggregation):** Iron oxides bind particles together and form stable aggregates.
+- **pH-dependent charge:** Creates pH-dependent charge on surfaces, which plays a role in ion exchange.
+- **Oxide formation:** Forms hematite, goethite, ferrihydrite and similar minerals, which give soils their red and yellow colours.
+- **Oxidation-reduction (redox):** In waterlogged soils Fe³⁺ is reduced to Fe²⁺; this is an important process in rice fields.
+
 
 ---
 
 #### Al³⁺
 
+- **Clay structure:** A principal component of aluminosilicate clays (kaolinite, illite).
+- **Toxicity:** Inhibits root growth and reduces Ca and Mg uptake, so yield decreases.
+- **Phosphate fixation:** Forms Al-phosphate, making P unavailable.
+- **Complexes with organic matter:** Forms chelates with humus, keeping organic matter stable.
+- **Buffering:** Al hydrolysis in the pH range 4 to 5 buffers the soil.
+- **Al oxides/hydroxides:** Form gibbsite, which provides pH-dependent charge.
 - **Main source of soil acidity:** Al³⁺ reacts with water and releases H⁺:
   Al³⁺ + 3H₂O → Al(OH)₃ + 3H⁺
   Hence the pH falls in acidic soils.
 - **Exchangeable acidity:** Below pH 5.5, Al³⁺ becomes the dominant cation on the exchange sites.
-- **Toxicity:** Inhibits root growth and reduces Ca and Mg uptake, so yield decreases.
-- **Phosphate fixation:** Forms Al-phosphate, making P unavailable.
-- **Clay structure:** A principal component of aluminosilicate clays (kaolinite, illite).
-- **Al oxides/hydroxides:** Form gibbsite, which provides pH-dependent charge.
-- **Buffering:** Al hydrolysis in the pH range 4 to 5 buffers the soil.
-- **Complexes with organic matter:** Forms chelates with humus, keeping organic matter stable.
 
 ---
 
