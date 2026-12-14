@@ -22,7 +22,7 @@ $$
     <tags>#01.soil acidity</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 09:37:18 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 09:38:22 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-GkVh9FxoOs</id>
     <duration></duration>
   </config>
@@ -55,9 +55,11 @@ Al³⁺ is the **main toxic factor** in acid soils.
 </md></sn><sn><md>### Remediation:
 
 - **Liming** — CaCO₃ or Ca(OH)₂ neutralizes acidity:
+
 $$
 \text{Soil} - 2\text{H}^+ + \text{CaCO}_3 \rightarrow \text{Soil} - \text{Ca}^{2+} + \text{H}_2\text{O} + \text{CO}_2
 $$
+
 - **Organic matter** — buffers pH
 - **Balanced fertilization** — avoid excess ammonium fertilizers
 - **Acid-tolerant crops** — tea, potato, pineapple
