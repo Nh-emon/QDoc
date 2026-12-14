@@ -22,7 +22,7 @@ $$
     <tags>#01.soil acidity</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 14 2026 10:03:32 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 10:19:04 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-GkVh9FxoOs</id>
     <duration></duration>
   </config>
@@ -81,29 +81,44 @@ $$
 In **Assam tea gardens**, heavy rainfall and ammonium fertilizer use have made soils acidic (pH &lt; 5.0). Regular liming is needed to maintain productivity.
 
 **Conclusion:**
-Soil acidity is the lowering of pH below 7.0 due to **H⁺ and Al³⁺ accumulation**. It causes nutrient deficiency and Al toxicity, reducing crop yield. It is managed by **liming, organic matter addition, and balanced fertilization**.</md></sn><sn><md>**Functions of Fe³⁺ and Al³⁺ in Soil**
+Soil acidity is the lowering of pH below 7.0 due to **H⁺ and Al³⁺ accumulation**. It causes nutrient deficiency and Al toxicity, reducing crop yield. It is managed by **liming, organic matter addition, and balanced fertilization**.</md></sn><sn><md>### Functions of Fe³⁺ and Al³⁺ in Soil
 
-**A. Functions of Fe³⁺ (Iron)**
 
-1. **Plant nutrition:** Iron is an essential micronutrient. It is needed for chlorophyll synthesis, and for electron-transport proteins (cytochromes, ferredoxin) and enzymes such as catalase and peroxidase. Plants mostly take it up as Fe²⁺ (after reduction at the root surface), so Fe³⁺ oxides act as the soil's iron reserve.
-2. **Soil colour:** Iron oxides give soils their red, yellow and brown colours (hematite gives red, goethite gives yellow-brown).
-3. **Aggregation and structure:** Fe oxides and hydroxides act as cementing agents that bind clay and organic particles into stable aggregates, improving structure and aeration.
-4. **Phosphate fixation:** Fe oxides and hydroxides adsorb and precipitate phosphate (forming iron phosphate), which reduces P availability, especially in acidic soils.
-5. **Charge and retention:** Fe oxides carry pH-dependent (variable) charge, giving some anion exchange capacity. They retain anions such as phosphate and sulphate, and they bind heavy metals and micronutrients.
-6. **Redox indicator:** Reduction of Fe³⁺ to Fe²⁺ in waterlogged soils (gleying, mottling) shows poor drainage and is important in rice soils, where Fe²⁺ can even become toxic.
-7. **Organic matter stabilisation:** Fe oxides bind organic matter and protect it from decomposition.
+#### Fe³⁺
+
+- **Oxide formation:** Forms hematite, goethite, ferrihydrite and similar minerals, which give soils their red and yellow colours.
+- **Soil structure (aggregation):** Iron oxides bind particles together and form stable aggregates.
+- **Phosphate retention:** Phosphate is adsorbed on the oxide surfaces (P fixation), which reduces the availability of P.
+- **Retention of heavy metals and arsenic:** Fe oxides hold As, Pb, Cd and others, reducing contamination.
+- **pH-dependent charge:** Creates pH-dependent charge on surfaces, which plays a role in ion exchange.
+- **Oxidation-reduction (redox):** In waterlogged soils Fe³⁺ is reduced to Fe²⁺; this is an important process in rice fields.
+- **Nutrition:** Iron (Fe) is a micronutrient for plants, needed for chlorophyll and enzyme formation.
+- **Stabilising organic matter:** Binds organic carbon and helps preserve it.
 
 ---
 
-**B. Functions of Al³⁺ (Aluminium)**
+#### Al³⁺
 
-1. **Source of soil acidity:** Exchangeable Al³⁺ is the main cause of reserve acidity in acid soils. It hydrolyses and releases H⁺:
-   Al³⁺ + H₂O ⇌ Al(OH)²⁺ + H⁺
-   This lowers soil pH.
-2. **Aluminium toxicity:** In soils of pH below about 5.0 to 5.5, soluble Al³⁺ damages root tips, restricts root growth and reduces uptake of Ca, Mg and P.
-3. **Phosphate fixation:** Al³⁺ and aluminium hydroxides react with phosphate to form insoluble aluminium phosphate, making P unavailable.
-4. **Clay structure:** Aluminium is a major component of clay minerals (kaolinite, illite, montmorillonite) and of Al oxides (gibbsite). Isomorphous substitution of Al³⁺ for Si⁴⁺ creates the negative charge responsible for cation exchange capacity.
-5. **Aggregation:** Al³⁺ is a strong flocculating ion; it binds clay and organic matter, helping aggregate formation and stability.
-6. **Buffering:** Al hydroxy species buffer soil pH in the range of about 4 to 5.5.
-7. **Binding organic matter:** Al forms complexes with humus, protecting it from decay.
-</md></sn>
+- **Main source of soil acidity:** Al³⁺ reacts with water and releases H⁺:
+  Al³⁺ + 3H₂O → Al(OH)₃ + 3H⁺
+  Hence the pH falls in acidic soils.
+- **Exchangeable acidity:** Below pH 5.5, Al³⁺ becomes the dominant cation on the exchange sites.
+- **Toxicity:** Inhibits root growth and reduces Ca and Mg uptake, so yield decreases.
+- **Phosphate fixation:** Forms Al-phosphate, making P unavailable.
+- **Clay structure:** A principal component of aluminosilicate clays (kaolinite, illite).
+- **Al oxides/hydroxides:** Form gibbsite, which provides pH-dependent charge.
+- **Buffering:** Al hydrolysis in the pH range 4 to 5 buffers the soil.
+- **Complexes with organic matter:** Forms chelates with humus, keeping organic matter stable.
+
+---
+
+Summary
+
+| Aspect | Fe³⁺ | Al³⁺ |
+|---|---|---|
+| Plant nutrition | Yes (micronutrient) | No (can be toxic) |
+| Acidity generation | Low | High |
+| P retention | Yes | Yes |
+| Colour | Red-yellow | Colourless |
+
+**Remedy:** Raising the pH by applying lime converts Al³⁺ into insoluble Al(OH)₃, which reduces toxicity.</md></sn>
