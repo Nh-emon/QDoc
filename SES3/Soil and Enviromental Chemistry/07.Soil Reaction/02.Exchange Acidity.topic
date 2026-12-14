@@ -4,27 +4,7 @@
 **Definition:**
 Exchange acidity is the portion of soil acidity caused by **H⁺ and Al³⁺ ions held on the exchange sites** of clay minerals and organic matter. These ions can be replaced (exchanged) by other cations from the soil solution, such as Ca²⁺, Mg²⁺, or K⁺.
 
-**Reaction:**
-$$
-\text{Soil} - 2\text{H}^+ + \text{Ca}^{2+} \rightarrow \text{Soil} - \text{Ca}^{2+} + 2\text{H}^+
-$$
 
-The H⁺ on the exchange site is displaced into the soil solution by Ca²⁺, increasing active acidity.
-
-**Sources of H⁺ and Al³⁺ on Exchange Sites:**
-- **Al³⁺** is the dominant exchangeable cation in acid soils (pH &lt; 5.5). It comes from the breakdown of clay minerals.
-- **H⁺** comes from:
-  - Organic matter decomposition (organic acids)
-  - Fertilizer reactions (nitrification of NH₄⁺)
-  - Acid rain
-  - Plant root H⁺ release
-
-**Hydrolysis of Al³⁺:**
-Exchangeable Al³⁺ is the main source of H⁺ in acid soils:
-$$
-\text{Al}^{3+} + 3\text{H}_2\text{O} \rightarrow \text{Al(OH)}_3 + 3\text{H}^+
-$$
-This releases three H⁺ ions per Al³⁺, strongly acidifying the soil.
 
 **Relation to Other Acidity Types:**
 
@@ -35,14 +15,29 @@ This releases three H⁺ ions per Al³⁺, strongly acidifying the soil.
 | **Residual acidity** | H⁺ bound in organic/clay structures | Difference (potential − exchange) |
 | **Potential acidity** | Exchange + residual | Buffer pH method |
 
-**Importance:**
-- **Al³⁺ toxicity:** Exchangeable Al³⁺ is the most toxic form to plant roots in acid soils.
-- **Lime requirement:** Exchange acidity is neutralized by liming:
-$$
-\text{Soil} - 2\text{Al}^{3+} + 3\text{CaCO}_3 \rightarrow \text{Soil} - 3\text{Ca}^{2+} + 2\text{Al(OH)}_3 + 3\text{CO}_2
-$$
-- **pH buffering:** Exchange acidity resists pH change; more lime is needed to raise pH.
-- **Nutrient availability:** High exchange acidity means low base saturation (Ca, Mg, K), reducing nutrient supply.
+
++++ ...
+| Feature | **Exchangeable acidity** | **Reserve (residual) acidity** |
+|---|---|---|
+| Definition | Acidity from H⁺ and Al³⁺ held on the exchange sites of clay and humus | Acidity from H⁺ and Al³⁺ held in non-exchangeable form |
+| Where held | On the permanent and pH-dependent charge sites of colloids | In organic matter, hydroxy-Al polymers and Al-interlayers in clays |
+| Bond strength | Held by electrostatic attraction, so removable by ion exchange | Held more strongly (covalent bonds or complexes) |
+| Extractant | Unbuffered neutral salt (1 N KCl, NH₄Cl) | Buffered solutions (BaCl₂-triethanolamine at pH 8.2, 1 N NH₄OAc at pH 7) |
+| Components | H⁺ and mainly Al³⁺ | Mainly H⁺ on organic matter and Al-hydroxy compounds |
+| Relation to solution H⁺ | Readily exchanges with soil solution | Releases H⁺ only when pH rises (becomes ionized or dissolves) |
+| Quantity | Smaller portion of total acidity | Largest portion of total acidity |
+| Importance | Al³⁺ toxicity and immediate liming need | Soil buffering and the total lime requirement |
+
++++
+
+**Relationships:**
+
+Total acidity = active + exchangeable + residual
+
+- Active ⇌ exchangeable is a fast equilibrium.
+- Exchangeable ⇌ residual is slower and depends on pH.
+
+**Practical meaning:** Neutral salt extracts only the exchangeable part. Lime has to neutralize the residual part as well, so lime requirement is based on total acidity, not on exchangeable acidity alone.
 
 **Measurement:**
 Exchange acidity is measured by extracting soil with **1N KCl** (which displaces H⁺ and Al³⁺) and titrating the extract with base.
@@ -56,7 +51,7 @@ Exchange acidity is the acidity due to **H⁺ and Al³⁺ held on soil exchange 
     <tags>#02.exchange acidity</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Sep 14 2026 21:28:36 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 14 2026 10:50:52 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-hERninjBKu</id>
     <duration></duration>
   </config>
