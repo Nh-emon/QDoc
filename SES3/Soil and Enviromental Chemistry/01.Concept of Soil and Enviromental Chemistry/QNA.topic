@@ -1,10 +1,48 @@
 
-  <sn></sn>
+  <sn><md># Soil Is a Polyphasic System
+
+## Definition
+
+A **phase** is a part of a system that has definite chemical and physical properties and is separated from other parts by a distinct boundary.
+
+Soil contains three phases together: **solid, liquid, and gaseous**. Because it has more than one phase, soil is called a **polyphasic** or **multiphase system**. These phases continuously react and exchange materials with one another, so soil is a **dynamic** and **open** system.
+
+---
+
+## The Three Phases of Soil
+
+**1. Solid phase** (about 50% of volume)
+- **Mineral part (about 45%):** Primary minerals (quartz, feldspar, mica) and secondary minerals (clay minerals, Fe and Al oxides, carbonates).
+- **Organic part (about 5%):** Humus, plant and animal residues, microorganisms.
+- **Function:** Forms the soil framework and acts as the **reservoir** of plant nutrients. The colloidal fraction holds ions.
+
+**2. Liquid phase** (about 20-30% of volume)
+- Called the **soil solution**.
+- Contains dissolved ions (Ca²⁺, Mg²⁺, K⁺, Na⁺, NO₃⁻, SO₄²⁻, H₂PO₄⁻), organic compounds, and dissolved gases.
+- **Function:** The **immediate source** of nutrients and water for plants. Ions reach the roots through it.
+
+**3. Gaseous phase** (about 20-30% of volume)
+- Soil pores contain air, which fills the space not occupied by water.
+- Its composition differs from the atmosphere: **higher CO₂** (0.2-3%), **lower O₂**, and higher humidity.
+- **Function:** Supplies O₂ for root and microbial respiration and allows exchange of CO₂ and other gases (N₂O, CH₄).
+
+&gt; The liquid and gaseous phases together make up the **pore space**, about 50% of the soil. Within it, the proportions of water and air are inversely related: when one increases, the other decreases.
+
+---
+
+## Interrelationships Among the Phases
+
+| Interaction | Example |
+|---|---|
+| **Solid ↔ Liquid** | Ion exchange, dissolution and precipitation, mineral weathering |
+| **Liquid ↔ Gaseous** | CO₂ dissolves in water to form carbonic acid; O₂ dissolves in water |
+| **Solid ↔ Gaseous** | CO₂ release from respiration of organic matter; gas adsorption |
+</md></sn>
   <config>
     <tags>#qna</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 15 2026 08:13:30 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 15 2026 08:15:08 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-7Xuz9MiVLq</id>
     <duration></duration>
   </config>
