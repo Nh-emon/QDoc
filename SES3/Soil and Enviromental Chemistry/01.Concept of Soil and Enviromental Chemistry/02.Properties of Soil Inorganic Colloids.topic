@@ -10,7 +10,7 @@
     <tags>#02.properties of soil inorganic colloids</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 15 2026 06:10:09 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 15 2026 06:13:31 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-pKCuRR9wEN</id>
     <duration></duration>
   </config>
@@ -131,4 +131,59 @@
 * Their electrical charges control **cation and anion exchange**.
 * They are important for **nutrient retention, adsorption, water retention, buffering, and soil structure**.
 * Their behavior includes **flocculation, dispersion, swelling, and shrinkage**.
-</md></sn><sn><md>### Markdown Template</md></sn>
+</md></sn><sn><md>### Electric Double Charge Models
+
+Soil colloids (clay and humus) carry a **negative charge** on their surface. This charge attracts positively charged ions (cations) from the soil solution. The structure formed by the charged colloid surface and the cloud of oppositely charged ions beside it is called the **electric double layer**.
+
+---
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20and%20Enviromental%20Chemistry/01.Concept%20of%20Soil%20and%20Enviromental%20Chemistry/assets/electric_double_layer_three_models.svg)
+
+**1. Helmholtz Model (1879)**
+- The double layer is treated like a **parallel-plate capacitor**.
+- One plate is the negative colloid surface; the other is a `fixed layer of cations` adjacent to the surface.
+- The potential drops **linearly**.
+- **Weakness:** Ignores the thermal motion of ions.
+
+**2. Gouy-Chapman Model (1910-13)**
+- Cations are not fixed; they form a **diffuse cloud** in the solution.
+- Electrical attraction pulls ions toward the surface, while thermal motion spreads them away.
+- The potential decreases **exponentially** with distance from the surface.
+- **Weakness:** Treats ions as point charges, so it predicts unrealistically high concentrations near the surface.
+
+**3. Stern Model (1924)**
+- A **combination** of the two earlier models.
+- It has two parts: the **Stern layer** (ions held tightly at the surface, potential drops linearly) and the **diffuse layer** (spread-out ions, potential drops exponentially).
+- It considers ion size and specific adsorption, so it is the most realistic.
+
+---
+
+##### Comparison at a Glance
+
+| Feature | Helmholtz | Gouy-Chapman | Stern |
+|---|---|---|---|
+| Structure | Fixed layer only | Diffuse layer only | Fixed + diffuse layer |
+| Potential decay | Linear | Exponential | Linear, then exponential |
+| Ion size | Assumed fixed | Point charges | Finite size considered |
+| Thermal motion | Ignored | Considered | Considered |
+
+---
+
+##### What Determines Double Layer Thickness (Debye Length)
+
+- **Higher** salt concentration in solution → **thinner** layer
+- **Higher** cation valence → **thinner** layer (e.g., Ca²⁺ vs. Na⁺)
+- **Higher** temperature → **thicker** layer
+
+---
+
+##### Importance in Soil Chemistry
+
+- **Flocculation:** When the double layer is thin (more Ca²⁺), particles come closer and aggregate, improving soil structure.
+- **Dispersion:** When the double layer is thick (more Na⁺), particles separate, causing poor structure in sodic soils.
+- **Nutrient retention:** Explains cation adsorption and exchange.
+- **Zeta potential (ζ):** The potential at the shear plane, which indicates colloid stability.
+
+---
+
+**In one line:** The Helmholtz model shows a fixed layer, the Gouy-Chapman model shows a diffuse cloud, and the Stern model combines both to give the picture closest to reality.</md></sn>
