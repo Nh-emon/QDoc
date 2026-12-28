@@ -1,10 +1,100 @@
 
-  <sn></sn>
+  <sn><md>### Concept
+
+:::.row .row-cols-1 .row-cols-lg-2
+
+:::.col
+![img](https://biologyreader.com/wp-content/uploads/2018/12/rhizosphere.jpg)
+:::
+
+:::.col
+- The **rhizosphere** is the `narrow zone of soil` around ++plant roots++ that is directly influenced by `root activity`. 
+- The German scientist Lorenz `Hiltner` introduced the term in **1904**. The word comes from the Greek *rhiza* (root) and *sphaira* (sphere or zone of influence).
+- It usually extends a `few millimetres` from the root surface and has no sharp boundary. 
+:::
+
+:::
+</md></sn>
   <config>
     <tags>#all</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 28 2026 16:16:59 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 28 2026 16:46:20 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-A7KM9yPc0y</id>
     <duration></duration>
   </config>
+<sn><md>### Rhizodeposition
+
+Plants release a considerable share of their **photosynthetic carbon** into the soil through their roots, often cited as about `5-30%`. This material includes:
+
+- **Exudates:** sugars, amino acids and organic acids that leak from root cells and feed microbes.
+- **Secretions:** enzymes and other compounds actively released by roots.
+- **Mucilage:** a gel-like substance that lubricates the root tip and binds soil particles.
+- **Sloughed cells and lysates:** dead or detached cells and their contents, which decompose in the soil.
+</md></sn><sn><md>### Rhizosphere effect and R:S ratio
+
+Because food is plentiful, microbial numbers and activity are higher near roots than in bulk soil. This is called the **rhizosphere effect**, and it is measured by the `R:S ratio`:
+
+:::.box .border
+`R : S` = $\frac{\text{number of microbes per gram of rhizosphere soil}}{\text{number per gram of bulk soil}}$
+:::
+
+Classic data for spring wheat show how strongly different groups respond:
+
+| Microbial group | Approximate R:S ratio |
+|---|---|
+| Bacteria | 23 |
+| Fungi | 12 |
+| Actinomycetes | 7 |
+| Protozoa | 2 |
+| Algae | 0.2 |
+
+These values change with *crop* and *soil conditions*.
+</md></sn><sn><md>### Types 
+
++++ ...
+![img](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTghy5eo1CwP6VGiipoHG3tgwQVh0NhjTUIGzu2h1HjYAKrNZLGkhUyrg3A&amp;s=10)
+Zones of Rhizosphere
++++
+
+
+- **Endorhizosphere :** is the inner zone, made up of root tissues such as the *cortex* and *endodermis*. Microbes live in the spaces between cells or, in some associations, inside them. Examples are endophytes and *Rhizobium* in root nodules.
+
+- **Rhizoplane :** is the root surface itself, including the adhering soil particles and mucilage. Microbes attach here and form colonies or biofilms. It is the main gateway for both beneficial organisms and pathogens.
+
+- **Ectorhizosphere :** is the soil immediately outside the root. It receives exudates and supports large populations of bacteria, fungi, protozoa and nematodes.A related term is the **mycorrhizosphere**, the soil influenced by both roots and mycorrhizal fungi.
+
+</md></sn><sn><md>### Properties and Influencing Factors
+
+The rhizosphere differs chemically from bulk soil:
+
+- **pH:** Ammonium (NH₄⁺) uptake tends to lower it, while nitrate (NO₃⁻) uptake tends to raise it.
+- **Gases:** Root and microbial respiration raise CO₂ and usually lower O₂. In flooded rice, roots leak O₂ and create an oxidized zone.
+- **Water and nutrients:** Root uptake can deplete water, P and K close to the root.
+
+Its size and microbial population depend on plant species and growth stage, soil type, moisture, temperature, pH, organic matter, fertilizer use and light.
+</md></sn><sn><md>### Agricultural Significance
+
+- **Nitrogen fixation.** *Rhizobium* forms nodules on legumes such as lentil, mungbean and soybean. *Azotobacter* (free-living) and *Azospirillum* (associative) also fix N₂, though generally in smaller amounts.
+- **Nutrient availability.** *Bacillus* and *Pseudomonas* species help dissolve insoluble phosphates. Microbes also mineralize organic N, P and S into forms plants can absorb.
+- **Mycorrhizal association.** Arbuscular mycorrhizal hyphae reach beyond the root depletion zone and improve uptake of P, Zn and water.
+- **Plant growth promotion.** Plant growth-promoting rhizobacteria (PGPR) produce hormones such as auxin (IAA), gibberellins and cytokinins, which encourage root growth.
+- **Biological disease control.** *Trichoderma* and *Pseudomonas fluorescens* suppress pathogens through antibiotics, competition, parasitism (especially *Trichoderma*) and siderophores (iron-capturing compounds).
+- **Soil structure.** Mucilage, bacterial polysaccharides and fungal hyphae bind particles into aggregates, improving aeration and water holding.
+- **Stress tolerance and remediation.** Some microbes help crops withstand drought and salinity. Others degrade pesticides or immobilize heavy metals.
+</md></sn><sn><md>#### Harmful effects
+
+- Pathogens such as *Fusarium* and *Rhizoctonia*, along with parasitic nematodes, can attack roots.
+- Denitrification under low oxygen can cause nitrogen loss.
+- Microbes may temporarily compete with plants for nutrients.
+</md></sn><sn><md>### Rhizosphere Management
+
+- Apply biofertilizers suited to the crop.
+- Add compost, farmyard manure and green manure.
+- Include legumes in crop rotation.
+- Use balanced fertilizer doses based on soil tests.
+- Avoid unnecessary pesticide use and excessive tillage.
+
+**Conclusion**
+
+The rhizosphere is where plants, soil and microorganisms interact most intensely. Managing it well can improve nutrient use efficiency, reduce dependence on chemical fertilizers, protect crops and support sustainable agriculture.</md></sn>
