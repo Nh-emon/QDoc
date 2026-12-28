@@ -19,7 +19,7 @@
     <tags>#all</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Mon Dec 28 2026 18:38:31 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Mon Dec 28 2026 19:43:14 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-A7KM9yPc0y</id>
     <duration></duration>
   </config>
@@ -76,6 +76,10 @@ The rhizosphere differs chemically from bulk soil:
 
 Its size and microbial population depend on plant species and growth stage, soil type, moisture, temperature, pH, organic matter, fertilizer use and light.
 </md></sn><sn><md>### Agricultural Significance
+
++++ diagram
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/media/ses3/rizosphere_significance.png)
++++
 
 - **Nitrogen fixation.** *Rhizobium* forms nodules on legumes such as lentil, mungbean and soybean. *Azotobacter* (free-living) and *Azospirillum* (associative) also fix N₂, though generally in smaller amounts.
 - **Nutrient availability.** *Bacillus* and *Pseudomonas* species help dissolve insoluble phosphates. Microbes also mineralize organic N, P and S into forms plants can absorb.
