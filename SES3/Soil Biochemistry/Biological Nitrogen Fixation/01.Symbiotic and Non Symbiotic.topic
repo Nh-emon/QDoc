@@ -1,5 +1,34 @@
 
-  <sn><md>### Biological Nitrogen Fixation
+  <sn><md>জৈব নাইট্রোজেন সংবন্ধন (Biological Nitrogen Fixation): প্রাথমিক ধারণা {.text-muted}
+
+**মূল সমস্যা:** বায়ুমণ্ডলের প্রায় ৭৮% নাইট্রোজেন (N₂), কিন্তু উদ্ভিদ তা সরাসরি ব্যবহার করতে পারে না। কারণ N₂-এর দুটি পরমাণু শক্তিশালী ত্রিবন্ধন (N≡N) দ্বারা যুক্ত।
+
+**সংজ্ঞা:** যে প্রক্রিয়ায় কিছু অণুজীব **নাইট্রোজিনেজ (nitrogenase)** এনজাইমের সাহায্যে বায়ুর N₂-কে অ্যামোনিয়ায় (NH₃) রূপান্তর করে, তাকে জৈব নাইট্রোজেন সংবন্ধন বলে। এসব অণুজীবকে **ডায়াজোট্রফ (diazotroph)** বলা হয়।
+
+**সামগ্রিক বিক্রিয়া:**
+
+N₂ + 8H⁺ + 8e⁻ + 16ATP → 2NH₃ + H₂ + 16ADP + 16Pi
+
+**প্রধান প্রয়োজনীয় উপাদান:**
+- **নাইট্রোজিনেজ এনজাইম:** Fe প্রোটিন ও MoFe প্রোটিন নিয়ে গঠিত।
+- **শক্তি ও ইলেকট্রন:** ATP এবং ফেরিডক্সিন বা ফ্ল্যাভোডক্সিন থেকে আসে।
+- **কম অক্সিজেনযুক্ত পরিবেশ:** O₂ নাইট্রোজিনেজকে নষ্ট করে দেয়।
+
+**প্রকারভেদ:**
+
+| ধরন | বৈশিষ্ট্য | উদাহরণ |
+|---|---|---|
+| মিথোজীবীয় (Symbiotic) | পোষক উদ্ভিদের সাথে মিলে সংবন্ধন করে | *Rhizobium* ও শিম জাতীয় উদ্ভিদ, *Anabaena* ও *Azolla* |
+| অমিথোজীবীয় (Non-symbiotic) | মাটি বা পানিতে স্বাধীনভাবে সংবন্ধন করে | *Azotobacter, Clostridium, Nostoc* |
+| সহযোগী (Associative) | মূলের আশেপাশে বা ভেতরে থাকে, কিন্তু নডিউল তৈরি করে না | *Azospirillum* ও ধান, গম, ভুট্টা |
+
+**গুরুত্ব:**
+- মাটির উর্বরতা বাড়ায়।
+- ইউরিয়া সারের প্রয়োজন কমায়।
+- পরিবেশ দূষণ কমাতে ও টেকসই কৃষিতে সহায়তা করে।
+- প্রকৃতির নাইট্রোজেন চক্র সচল রাখে।
+
+**সহজে মনে রাখুন:** বায়ুর N₂ → (অণুজীব + নাইট্রোজিনেজ) → NH₃ → উদ্ভিদের অ্যামিনো অ্যাসিড ও প্রোটিন</md></sn><sn><md>### Biological Nitrogen Fixation
 
 BNF is the reduction of atmospheric `N₂ to ammonia` by certain prokaryotes (**diazotrophs**) using the enzyme **nitrogenase**.
 
@@ -28,7 +57,7 @@ Nitrogenase is **irreversibly damaged by O₂**. It also reduces acetylene to et
     <tags>#01.symbiotic and non symbiotic</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 29 2026 09:43:11 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 29 2026 09:47:22 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-J9b3Be2eZg</id>
     <duration></duration>
   </config>
