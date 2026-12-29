@@ -1,10 +1,142 @@
 
-  <sn></sn>
+  <sn><md>### Nodulation
+
+[Nodulation](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlY5rD9ZyFAvkYysrmAjfHRrJWonhsfxoe2ZaNGWNipqpyVF0m1XiC6aqq&amp;s=10) is the formation of *specialized N₂-fixing organs*, called **nodules**, on the roots (or stems) of a host plant after infection by bacteria such as *Rhizobium*.
+</md></sn>
   <config>
     <tags>#02.nodulation</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 29 2026 13:36:07 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 29 2026 13:53:57 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-UcKjAa2GlS</id>
     <duration></duration>
   </config>
+<sn><md>### Steps of nodulation
+
+:::.row .row-cols-1 .row-cols-lg-2
+
+:::.col
+![img](https://cdn.prod.website-files.com/621e95f9ac30687a56e4297e/65dcfe900af6704904fc1671_V2_1706730369206_c10a11ce-729d-4552-95e1-8798ecd992cd_HIGH_RES.png)
+:::
+:::.col
+1. Low nitrogen availability in the soil
+2. Root hairs release flavanoids as chemical signals to attract rhizobia
+3. Rhizobia proliferate and cause infection thread to form
+4. Infection thread grows into the cortex of the root
+5. Infection thread releases bacteria into the root cells
+6. Nod factors from rhizobia cause cortical cells to divide, forming nodule and leading to nitrogen fixation
+:::
+:::
+</md></sn><sn><md><pre class="d-none data no-print">+++ details
+
+**1. Signal exchange**
+
+- The root releases **flavonoids**, which activate the bacterial **NodD** protein.
+- NodD switches on the other **nod genes**, which produce **Nod factors** (lipochito-oligosaccharides).
+- *nodA, nodB* and *nodC* build the basic Nod factor. Other nod genes modify it and help determine host specificity.
+
+
+**2. Recognition and attachment**
+Plant receptors recognize the Nod factor, and bacteria attach to root hairs with the help of **lectins** and bacterial surface molecules.
+
+**3. Root hair curling**
+The root hair curls like a shepherd's crook and traps the bacteria.
+
+**4. Infection thread formation**
+The cell wall is locally degraded and the plasma membrane folds inward, forming a tube that carries dividing bacteria towards the cortex.
+
+**5. Nodule primordium formation**
+Cortical cells start dividing, driven by Nod factor signalling and plant hormones, mainly **cytokinin** and **auxin**.
+
+**6. Bacterial release**
+Bacteria leave the infection thread by an endocytosis-like process. Each is surrounded by a plant-derived **peribacteroid membrane**, forming a **symbiosome**.
+
+**7. Maturation**
+Bacteria become **bacteroids**, nitrogenase and **leghaemoglobin** are produced, and N₂ fixation begins.
+
+```
+Flavonoids → nod genes → Nod factors → Root hair curling
+→ Infection thread → Cortical cell division → Bacterial release
+→ Bacteroids → N₂ fixation
+```
+
++++
+</pre><temp><dl>
+<p><strong>1. Signal exchange</strong></p>
+<ul>
+<li>The root releases <strong>flavonoids</strong>, which activate the bacterial <strong>NodD</strong> protein.</li>
+<li>NodD switches on the other <strong>nod genes</strong>, which produce <strong>Nod factors</strong> (lipochito-oligosaccharides).</li>
+<li><em>nodA, nodB</em> and <em>nodC</em> build the basic Nod factor. Other nod genes modify it and help determine host specificity.</li>
+</ul>
+<p><strong>2. Recognition and attachment</strong><br>
+Plant receptors recognize the Nod factor, and bacteria attach to root hairs with the help of <strong>lectins</strong> and bacterial surface molecules.</p>
+<p><strong>3. Root hair curling</strong><br>
+The root hair curls like a shepherd's crook and traps the bacteria.</p>
+<p><strong>4. Infection thread formation</strong><br>
+The cell wall is locally degraded and the plasma membrane folds inward, forming a tube that carries dividing bacteria towards the cortex.</p>
+<p><strong>5. Nodule primordium formation</strong><br>
+Cortical cells start dividing, driven by Nod factor signalling and plant hormones, mainly <strong>cytokinin</strong> and <strong>auxin</strong>.</p>
+<p><strong>6. Bacterial release</strong><br>
+Bacteria leave the infection thread by an endocytosis-like process. Each is surrounded by a plant-derived <strong>peribacteroid membrane</strong>, forming a <strong>symbiosome</strong>.</p>
+<p><strong>7. Maturation</strong><br>
+Bacteria become <strong>bacteroids</strong>, nitrogenase and <strong>leghaemoglobin</strong> are produced, and N₂ fixation begins.</p>
+<pre class="copy-container"><i class="fa-light fa-clone i-btn hover rounded-1 copy-btn code-copy-btn" title="Copy"></i><code class="copy-text hljs language-mipsasm" data-highlighted="yes">Flavonoids → nod genes → Nod factors → Root hair curling
+→ Infection thread → Cortical cell <span class="hljs-keyword">division </span>→ <span class="hljs-keyword">Bacterial </span>release
+→ <span class="hljs-keyword">Bacteroids </span>→ N₂ fixation
+</code></pre>
+</dl>
+</temp>++ details
+
+**1. Signal exchange**
+
+- The root releases **flavonoids**, which activate the bacterial **NodD** protein.
+- NodD switches on the other **nod genes**, which produce **Nod factors** (lipochito-oligosaccharides).
+- *nodA, nodB* and *nodC* build the basic Nod factor. Other nod genes modify it and help determine host specificity.
+
+
+**2. Recognition and attachment**
+Plant receptors recognize the Nod factor, and bacteria attach to root hairs with the help of **lectins** and bacterial surface molecules.
+
+**3. Root hair curling**
+The root hair curls like a shepherd's crook and traps the bacteria.
+
+**4. Infection thread formation**
+The cell wall is locally degraded and the plasma membrane folds inward, forming a tube that carries dividing bacteria towards the cortex.
+
+**5. Nodule primordium formation**
+Cortical cells start dividing, driven by Nod factor signalling and plant hormones, mainly **cytokinin** and **auxin**.
+
+**6. Bacterial release**
+Bacteria leave the infection thread by an endocytosis-like process. Each is surrounded by a plant-derived **peribacteroid membrane**, forming a **symbiosome**.
+
+**7. Maturation**
+Bacteria become **bacteroids**, nitrogenase and **leghaemoglobin** are produced, and N₂ fixation begins.
+
+```
+Flavonoids → nod genes → Nod factors → Root hair curling
+→ Infection thread → Cortical cell division → Bacterial release
+→ Bacteroids → N₂ fixation
+```
+
++++
+</md></sn><sn><md>### Types of nodules
+
+| Feature | Determinate | Indeterminate |
+| --- | --- | --- |
+| Shape | Spherical | Elongated or cylindrical |
+| Meristem | Short-lived | Persistent |
+| Cell division begins in | Mainly outer cortex | Mainly inner cortex |
+| Export form | Mostly ureides | Mostly amides |
+| Examples | Soybean, cowpea, French bean | Pea, clover, alfalfa |
+
+An indeterminate nodule has four main zones: **meristem → infection → N₂ fixation → senescence**.
+
+**Other routes of infection**
+In **crack entry**, bacteria enter through breaks where lateral roots emerge, without root hair infection. This occurs in **groundnut** and in the stem nodules of ***Sesbania rostrata***.
+</md></sn><sn><md>### Factors affecting nodulation
+
+- **High nitrate or ammonium** inhibits nodulation.
+- **Low pH, salinity, drought and high temperature** reduce it.
+- **Ca, P, Mo, Fe and Co** support nodulation or fixation.
+- **Compatible, effective rhizobia** must be present; seed inoculation helps where they are scarce.
+- The plant limits nodule number through **autoregulation of nodulation**.</md></sn>
