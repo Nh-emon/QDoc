@@ -1,10 +1,107 @@
 
-  <sn></sn>
+  <sn><md>### Biological Nitrogen Fixation
+
+BNF is the reduction of atmospheric `N₂ to ammonia` by certain prokaryotes (**diazotrophs**) using the enzyme **nitrogenase**.
+
+Overall reaction:
+
+```
+N₂ + 8H⁺ + 8e⁻ + 16ATP → 2NH₃ + H₂ + 16ADP + 16Pi
+```
+
+
+Nitrogenase enzyme complex
+
+| Component | Other name | Features | Function |
+|---|---|---|---|
+| Fe protein | Dinitrogenase reductase | Dimer with a [4Fe–4S] cluster | Binds ATP and donates electrons |
+| MoFe protein | Dinitrogenase | α₂β₂ tetramer with P-cluster and FeMo-cofactor | Reduces N₂ to NH₃ |
+
+Electron flow:
+```
+Ferredoxin or flavodoxin → Fe protein → P-cluster → FeMo-cofactor → N₂
+```
+
+Nitrogenase is **irreversibly damaged by O₂**. It also reduces acetylene to ethylene, which is the basis of the **acetylene reduction assay**.
+</md></sn>
   <config>
     <tags>#01.symbiotic and non symbiotic</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Tue Dec 29 2026 09:25:03 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Tue Dec 29 2026 09:43:11 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-J9b3Be2eZg</id>
     <duration></duration>
   </config>
+<sn><md>### Symbiotic nitrogen fixation
+
+Here the microorganism lives in association with a host plant. The plant supplies carbon and energy, and the microbe supplies fixed nitrogen.
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20Biochemistry/Biological%20Nitrogen%20Fixation/assets/Screenshot%20From%202026-12-29%2009-30-06.png)
+
+| System | Microorganism | Host |
+|---|---|---|
+| Root nodules | *Rhizobium, Bradyrhizobium* | Pea, lentil, soybean |
+| Stem nodules | *Azorhizobium* | *Sesbania rostrata* |
+| Actinorhizal nodules | *Frankia* | *Casuarina, Alnus* |
+| Water fern | *Anabaena azollae* | *Azolla* |
+| Coralloid roots | *Nostoc, Anabaena* | *Cycas* |
+</md></sn><sn><md>### Steps of root nodule formation
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20Biochemistry/Biological%20Nitrogen%20Fixation/assets/Screenshot%20From%202026-12-29%2009-32-37.png)
+
+1. The legume root releases **flavonoids**.
+2. These activate the bacterial **nod genes**, which produce **Nod factors**.
+3. The root hair curls and traps the bacteria.
+4. An **infection thread** forms and grows into the cortex.
+5. Cortical cells divide to form a nodule.
+6. Bacteria are released into host cells and become **bacteroids**, enclosed in a peribacteroid membrane.
+7. **Leghaemoglobin** develops, and nitrogen fixation begins.
+
+**Leghaemoglobin** is a pink pigment that keeps free O₂ low, protecting nitrogenase, while still delivering O₂ for bacteroid respiration. Pink nodules are usually effective; white or greenish ones are usually ineffective or ageing.
+
+Assimilation of fixed nitrogen
+NH₄⁺ is assimilated through the **GS–GOGAT pathway**. It is then transported mainly as **amides** (in pea and clover) or **ureides** (in soybean and cowpea).
+</md></sn><sn><md>### Non-symbiotic 
+
+free-living nitrogen fixation
+
+These organisms fix N₂ independently, without forming nodules.
+
+![img](https://raw.githubusercontent.com/Nh-emon/QDoc/main/SES3/Soil%20Biochemistry/Biological%20Nitrogen%20Fixation/assets/Screenshot%20From%202026-12-29%2009-37-13.png)
+
+
+| Group | Examples |
+|---|---|
+| Aerobic bacteria | *Azotobacter, Beijerinckia* |
+| Facultative anaerobes | *Klebsiella* |
+| Anaerobes | *Clostridium, Desulfovibrio* |
+| Photosynthetic bacteria | *Rhodospirillum, Chromatium* |
+| Cyanobacteria | *Nostoc, Anabaena* |
+
+**Associative fixation** is an intermediate type. Bacteria such as *Azospirillum* live on or within roots of cereals and grasses without forming nodules.
+
+**O₂ protection strategies:**
+- *Azotobacter* uses a very high respiration rate to consume O₂.
+- *Anabaena* fixes N₂ in thick-walled **heterocysts**.
+- *Clostridium* lives in anaerobic conditions.
+</md></sn><sn><md>### Comparison
+
+| Feature | Symbiotic | Non-symbiotic |
+|---|---|---|
+| Host plant | Required | Not required |
+| Nodules | Usually formed | Absent |
+| Energy source | Host photosynthates | Soil organic matter, light or inorganic compounds |
+| O₂ protection | Leghaemoglobin (legumes) | Respiration, heterocysts, anaerobiosis |
+| N fixed (approx. kg/ha/year) | High, often 50–300 (legumes) | Low, often below 30 |
+| Fate of fixed N | Largely passed to the host | Used by the microbe, released after death |
+
+</md></sn><sn><md>### Factors affecting BNF
+
+- **High soil nitrate or ammonium** suppresses fixation.
+- **Soil acidity** reduces rhizobial survival and nodulation.
+- **Mo, Fe, S, P and Co** are needed.
+- **Temperature, moisture, aeration and carbon supply** also control the rate.
+
+**Importance**
+BNF reduces the need for urea, improves soil fertility and supports sustainable farming. In rice fields, *Azolla* and cyanobacteria are especially useful biofertilizers.
+</md></sn><sn></sn>
