@@ -1,0 +1,53 @@
+
+  <sn><md># Nomenclature of Enzymes
+
+Nomenclature is the system of **naming enzymes**. There are three main ways.
+
+## 1. Trivial (common) names
+
+These are old names that don't indicate the substrate or reaction.
+
+- **Examples:** pepsin, trypsin, ptyalin, rennin
+
+## 2. Recommended names
+
+These are short, convenient names for everyday use, usually ending in **-ase**.
+
+| Basis of naming | Example | Explanation |
+|---|---|---|
+| Substrate | Urease | Acts on urea |
+| Substrate | Lipase | Acts on lipids |
+| Type of reaction | Transaminase | Transfers an amino group |
+| Substrate + reaction | Lactate dehydrogenase | Removes hydrogen from lactate |
+| Product formed | ATP synthase | Forms ATP |
+
+## 3. Systematic (IUBMB) names
+
+This system gives a precise name showing the **substrate(s)** and the **type of reaction**, along with a four-digit **EC number**.
+
+**General form:** Substrate(s) + type of reaction + "-ase"
+
+**Example: Hexokinase**
+
+- **Reaction:** ATP + D-hexose → ADP + D-hexose 6-phosphate
+- **Systematic name:** ATP:D-hexose 6-phosphotransferase
+- **EC number:** 2.7.1.1
+  - **2:** class (transferase)
+  - **7:** subclass (transfers a phosphate group)
+  - **1:** sub-subclass (alcohol group is the acceptor)
+  - **1:** serial number
+
+## Main rules of the IUBMB system
+
+1. The name ends in **-ase**.
+2. It states the substrate(s) and the type of reaction.
+3. When there are two substrates, their names are separated by a **colon (:)**.
+4. Each enzyme gets a unique EC number.</md></sn>
+  <config>
+    <tags>#11.nomenclature</tags>
+    <thumbnail></thumbnail>
+    <heading></heading>
+    <udate>Thu Dec 31 2026 07:42:23 GMT+0600 (Bangladesh Standard Time)</udate>
+    <id>article-g38pSOi7sV</id>
+    <duration></duration>
+  </config>
