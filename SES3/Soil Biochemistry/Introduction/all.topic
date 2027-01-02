@@ -1,10 +1,59 @@
 
-  <sn></sn>
+  <sn><md>### Biochemistry
+
+**Biochemistry** is the study of the chemical `substances and reactions` in living organisms. **Soil and environmental biochemistry** looks at how those reactions, carried out mainly by microbes, plant roots and enzymes, transform matter in soil, water and air.
+
+---
+
+#### Basic biomolecules and their role in soil
+
+| Biomolecule | Building units | Role in soil |
+|---|---|---|
+| Carbohydrates (cellulose, hemicellulose) | Sugars | Main carbon and energy source for microbes |
+| Proteins | Amino acids | Major source of organic nitrogen |
+| Lipids (fats, waxes) | Mainly fatty acids and glycerol | Decompose fairly slowly; can make soil water-repellent |
+| Nucleic acids | Nucleotides | Source of nitrogen and phosphorus |
+| Lignin | Phenolic units | Resists decay and contributes to humus |
+
+---
+
+#### Role in soil
+
+- **Decomposition:** Microbes break down plant and animal residues into CO₂, water, mineral nutrients and new microbial biomass.
+- **Nutrient cycling:** Mineralization, nitrification, denitrification and nitrogen fixation control the forms and amounts of nutrients available to plants.
+- **Humus formation:** Decay products and microbial remains form stable organic matter, which improves water holding and cation exchange capacity.
+- **Soil structure:** Microbial polysaccharides and fungal products bind particles into aggregates.
+
+---
+
+#### Important soil enzymes
+
+| Enzyme | Action |
+|---|---|
+| Cellulase | Breaks down cellulose |
+| Protease | Proteins → peptides and amino acids |
+| Urease | Urea → NH₃ + CO₂ |
+| Phosphatase | Releases phosphate from organic P |
+| Sulfatase | Releases sulfate from organic S |
+| Dehydrogenase | Indicates overall microbial activity |
+
+---
+
+#### Role in the environment
+
+- **Carbon cycle:** Photosynthesis removes CO₂ from the air, and respiration and decomposition return it.
+- **Greenhouse gases:** Soil processes produce CO₂, CH₄ and N₂O. Some microbes also consume CH₄.
+- **Bioremediation:** Microbes degrade pesticides, oil and other organic pollutants.
+- **Heavy metals:** They cannot be degraded, but organisms can change their form, immobilize them or take them up.
+- **Water quality:** Denitrification removes excess nitrate, while nitrification can increase nitrate leaching.
+
+**In short:** biochemistry explains how nutrients are recycled, how soil fertility is maintained and how pollutants are transformed.
+</md></sn>
   <config>
     <tags>#all</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Jan 02 2027 07:12:46 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Jan 02 2027 07:13:21 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-epsTGcqMLl</id>
     <duration></duration>
   </config>
