@@ -18,7 +18,36 @@
     <tags>#03.cross inoculation groups</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Jan 02 2027 13:22:40 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Jan 02 2027 13:23:10 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-82HKJm6Gi6</id>
     <duration></duration>
   </config>
+<sn><md>A **cross-inoculation group** is a group of legume species that can be nodulated by the same kind of rhizobium. Bacteria isolated from the nodules of one member can generally nodulate the other members, but not legumes of other groups.
+
+| Group | *Rhizobium* species (current name) | Host legumes |
+|---|---|---|
+| Alfalfa | *Sinorhizobium (Ensifer) meliloti* | *Medicago* (alfalfa), *Melilotus* (sweet clover), *Trigonella* (fenugreek) |
+| Clover | *Rhizobium leguminosarum* bv. *trifolii* | *Trifolium* (clovers) |
+| Pea | *R. leguminosarum* bv. *viciae* | *Pisum* (pea), *Lens* (lentil), *Lathyrus* (grass pea), *Vicia* (faba bean, vetch) |
+| Bean | *R. leguminosarum* bv. *phaseoli*, *R. etli* | *Phaseolus* (French bean) |
+| Lupin | *Bradyrhizobium lupini* | *Lupinus* (lupin), *Ornithopus* (serradella) |
+| Soybean | *Bradyrhizobium japonicum* | *Glycine max* (soybean) |
+| Cowpea | *Bradyrhizobium* spp. | *Vigna* (cowpea, mung bean, black gram), *Arachis* (groundnut), *Cajanus* (pigeon pea), *Crotalaria* (sunn hemp) |
+
+Chickpea (*Cicer*), nodulated by *Mesorhizobium ciceri*, is often listed as an additional group.
+
+**Basis of host specificity**
+1. The legume root releases specific **flavonoids**.
+2. These activate the bacterial **NodD** protein, which switches on the *nod* genes.
+3. The bacteria produce **Nod factors** (lipo-chitooligosaccharides), whose side-chain modifications differ between rhizobia.
+4. Receptors on the root hair recognise the matching Nod factor, leading to root hair curling, infection thread formation and nodule development. Root lectins and bacterial surface polysaccharides also contribute.
+
+**Importance**
+- It guides the choice of the correct inoculant for a legume crop.
+- A soil may contain plenty of rhizobia but still give poor nodulation if none are compatible with the crop grown.
+
+**Limitations**
+- The groups are not watertight, as some rhizobia cross group boundaries.
+- Some hosts are **promiscuous** (e.g. *Phaseolus*), accepting many rhizobia.
+- Successful nodulation does not guarantee effective nitrogen fixation. Ineffective nodules are usually small, scattered and white or greenish inside, while effective ones are pink because of **leghaemoglobin**.
+- Modern classification of rhizobia relies on genetics (such as 16S rRNA and genome sequences) rather than host range alone.</md></sn>
