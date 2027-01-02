@@ -5,14 +5,7 @@
 
 অর্থাৎ, একটি গ্রুপের কোনো উদ্ভিদের নডিউল থেকে নেওয়া ব্যাকটেরিয়া সাধারণত ওই গ্রুপের অন্য উদ্ভিদেও নডিউল তৈরি করে, কিন্তু অন্য গ্রুপের উদ্ভিদে করে না।
 
-**উদাহরণ**
-
-| গ্রুপ | ব্যাকটেরিয়া | পোষক উদ্ভিদ |
-|---|---|---|
-| মটর (Pea) | *Rhizobium leguminosarum* bv. *viciae* | মটর, মসুর, খেসারি |
-| আলফালফা | *Sinorhizobium meliloti* | আলফালফা, মেথি |
-| সয়াবিন | *Bradyrhizobium japonicum* | সয়াবিন |
-| কাউপি (Cowpea) | *Bradyrhizobium* spp. | মুগ, মাষকলাই, চিনাবাদাম, বরবটি |
+---
 
 **কেন এই নির্দিষ্টতা?** এটি উদ্ভিদ ও ব্যাকটেরিয়ার রাসায়নিক সংকেত আদান-প্রদানের ওপর নির্ভর করে:
 
@@ -25,7 +18,7 @@
     <tags>#03.cross inoculation groups</tags>
     <thumbnail></thumbnail>
     <heading></heading>
-    <udate>Sat Jan 02 2027 13:22:19 GMT+0600 (Bangladesh Standard Time)</udate>
+    <udate>Sat Jan 02 2027 13:22:40 GMT+0600 (Bangladesh Standard Time)</udate>
     <id>article-82HKJm6Gi6</id>
     <duration></duration>
   </config>
